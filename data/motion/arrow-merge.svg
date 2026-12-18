@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-arrow-merge" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-arrow-merge-1{transform-origin:12px 21px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-merge-2{transform-origin:12px 21px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-merge-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-arrow-merge:hover .doc-arrow-merge-1,.i-arrow-merge.hover .doc-arrow-merge-1{transform:translate(0px,0px) rotate(0deg) scale(0.67,1.075);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-merge:hover .doc-arrow-merge-2,.i-arrow-merge.hover .doc-arrow-merge-2{transform:translate(0px,0px) rotate(0deg) scale(0.67,1.075);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-merge:hover .doc-arrow-merge-3,.i-arrow-merge.hover .doc-arrow-merge-3{transform:translate(0px,-1.35px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M8 7l4 -4l4 4" data-part="head" class="doc-arrow-merge-3" />
+    <path d="M12 3v5.394a6.737 6.737 0 0 1 -3 5.606a6.737 6.737 0 0 0 -3 5.606v1.394" data-part="l" class="doc-arrow-merge-1" />
+    <path d="M12 3v5.394a6.737 6.737 0 0 0 3 5.606a6.737 6.737 0 0 1 3 5.606v1.394" data-part="r" class="doc-arrow-merge-2" />
+  </g>
+</svg>

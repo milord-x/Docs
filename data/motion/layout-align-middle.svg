@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-layout-align-middle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-layout-align-middle-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}34%{transform:translate(0px,3.25px) rotate(0deg) scale(1,1)}83%{transform:translate(0px,-0.3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-layout-align-middle-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-layout-align-middle-2{0%{stroke-width:2}50%{stroke-width:2.7}100%{stroke-width:2}}
+.doc-layout-align-middle-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-layout-align-middle-3{0%{stroke-width:2}50%{stroke-width:2.7}100%{stroke-width:2}}
+.doc-layout-align-middle-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-layout-align-middle-4{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-layout-align-middle-4{transition:transform 150ms ease-out,fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-layout-align-middle:hover .doc-layout-align-middle-1,.i-layout-align-middle.hover .doc-layout-align-middle-1{animation:doc-layout-align-middle-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-layout-align-middle:hover .doc-layout-align-middle-2,.i-layout-align-middle.hover .doc-layout-align-middle-2{animation:doc-layout-align-middle-2 160ms cubic-bezier(.34,.06,.27,1) 60ms both;stroke-width:2;transition:none}
+.i-layout-align-middle:hover .doc-layout-align-middle-3,.i-layout-align-middle.hover .doc-layout-align-middle-3{animation:doc-layout-align-middle-3 160ms cubic-bezier(.34,.06,.27,1) 60ms both;stroke-width:2;transition:none}
+.i-layout-align-middle:hover .doc-layout-align-middle-4,.i-layout-align-middle.hover .doc-layout-align-middle-4{fill-opacity:0.13;transition:fill-opacity 165ms cubic-bezier(.28,.52,.28,1) 55ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 12l5 0" data-part="l1" class="doc-layout-align-middle-2" />
+    <path d="M15 12l5 0" data-part="l2" class="doc-layout-align-middle-3" />
+    <path d="M9 8a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -8" data-part="box" class="doc-layout-align-middle-1 doc-layout-align-middle-4" fill="currentColor" />
+  </g>
+</svg>

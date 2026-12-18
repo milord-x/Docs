@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-square-plus" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-square-plus-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.72,0.72)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.55,1.55)}}
+.doc-square-plus-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-square-plus-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.72,0.72)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.55,1.55)}}
+.doc-square-plus-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-square-plus-3{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-square-plus:hover .doc-square-plus-1,.i-square-plus.hover .doc-square-plus-1{animation:doc-square-plus-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1.55,1.55);transition:none}
+.i-square-plus:hover .doc-square-plus-2,.i-square-plus.hover .doc-square-plus-2{animation:doc-square-plus-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1.55,1.55);transition:none}
+.i-square-plus:hover .doc-square-plus-3,.i-square-plus.hover .doc-square-plus-3{fill-opacity:0.1;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M9 12h6" data-part="ph" class="doc-square-plus-1" />
+    <path d="M12 9v6" data-part="pv" class="doc-square-plus-2" />
+    <path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14" data-part="box" fill="currentColor" class="doc-square-plus-3" />
+  </g>
+</svg>

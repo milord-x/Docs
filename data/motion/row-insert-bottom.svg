@@ -1,0 +1,23 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-row-insert-bottom" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-row-insert-bottom-1{transform-origin:8px 8px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-row-insert-bottom-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.56,0.56)}100%{transform:translate(0px,0px) rotate(0deg) scale(0.87,0.87)}}
+.doc-row-insert-bottom-2{transform-origin:12px 17px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-row-insert-bottom-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.56,0.56)}100%{transform:translate(0px,0px) rotate(0deg) scale(0.87,0.87)}}
+.doc-row-insert-bottom-3{transform-origin:12px 17px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-row-insert-bottom-4{transform-origin:12px 17px;transform:scale(0);opacity:0;transition:all 125ms}
+@media (prefers-reduced-motion:no-preference){
+.i-row-insert-bottom:hover .doc-row-insert-bottom-1,.i-row-insert-bottom.hover .doc-row-insert-bottom-1{transform:translate(0px,-2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-row-insert-bottom:hover .doc-row-insert-bottom-2,.i-row-insert-bottom.hover .doc-row-insert-bottom-2{animation:doc-row-insert-bottom-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(0.87,0.87);transition:none}
+.i-row-insert-bottom:hover .doc-row-insert-bottom-3,.i-row-insert-bottom.hover .doc-row-insert-bottom-3{animation:doc-row-insert-bottom-3 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(0.87,0.87);transition:none}
+.i-row-insert-bottom:hover .doc-row-insert-bottom-4,.i-row-insert-bottom.hover .doc-row-insert-bottom-4{transform:scale(1);opacity:1;transition:transform 164ms cubic-bezier(.2,.8,.25,1.25) 36ms,opacity 80ms 36ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 6v4a1 1 0 0 1 -1 1h-14a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h14a1 1 0 0 1 1 1" data-part="row" class="doc-row-insert-bottom-1" />
+    <path d="M12 15l0 4" data-part="pv" class="doc-row-insert-bottom-3" />
+    <path d="M14 17l-4 0" data-part="ph" class="doc-row-insert-bottom-2" />
+    <path d="M4 13.6h16v6.8H4z" stroke-width="1.45" data-part="detail4" class="doc-row-insert-bottom-4" />
+  </g>
+</svg>

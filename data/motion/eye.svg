@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-eye" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-eye-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,0px) rotate(0deg) scale(1,0.17)}80%{transform:translate(0px,0px) rotate(0deg) scale(1,1.04)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-eye-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-eye-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,0px) rotate(0deg) scale(0.45,0.14)}87%{transform:translate(2px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(1.6px,0px) rotate(0deg) scale(1,1)}}
+.doc-eye-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-eye-3{0%{opacity:0}40%{opacity:1}65%{opacity:0}100%{opacity:0}}
+.doc-eye-3{opacity:0;transition:opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-eye:hover .doc-eye-1,.i-eye.hover .doc-eye-1{animation:doc-eye-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-eye:hover .doc-eye-2,.i-eye.hover .doc-eye-2{animation:doc-eye-2 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(1.6px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-eye:hover .doc-eye-3,.i-eye.hover .doc-eye-3{animation:doc-eye-3 220ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" data-part="pupil" class="doc-eye-2" />
+    <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" data-part="lid" class="doc-eye-1" />
+    <path d="M4 12q8 2 16 0" stroke-width="1.55" data-part="detail3" class="doc-eye-3" />
+  </g>
+</svg>

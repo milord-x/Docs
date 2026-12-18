@@ -1,0 +1,27 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-text-size" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-text-size-1{transform-origin:10px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-size-2{transform-origin:10px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-size-3{transform-origin:10px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-size-4{transform-origin:18px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-size-5{transform-origin:18px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-size-6{transform-origin:18px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-text-size:hover .doc-text-size-1,.i-text-size.hover .doc-text-size-1{transform:translate(0px,0px) rotate(0deg) scale(1,1.17);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-size:hover .doc-text-size-2,.i-text-size.hover .doc-text-size-2{transform:translate(0px,0px) rotate(0deg) scale(1,1.17);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-size:hover .doc-text-size-3,.i-text-size.hover .doc-text-size-3{transform:translate(0px,0px) rotate(0deg) scale(1,1.17);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-size:hover .doc-text-size-4,.i-text-size.hover .doc-text-size-4{transform:translate(0px,0px) rotate(0deg) scale(1,0.66);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-size:hover .doc-text-size-5,.i-text-size.hover .doc-text-size-5{transform:translate(0px,0px) rotate(0deg) scale(1,0.66);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-size:hover .doc-text-size-6,.i-text-size.hover .doc-text-size-6{transform:translate(0px,0px) rotate(0deg) scale(1,0.66);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 7v-2h13v2" data-part="bt" class="doc-text-size-1" />
+    <path d="M10 5v14" data-part="bs" class="doc-text-size-2" />
+    <path d="M12 19h-4" data-part="bf" class="doc-text-size-3" />
+    <path d="M15 13v-1h6v1" data-part="st" class="doc-text-size-4" />
+    <path d="M18 12v7" data-part="ss" class="doc-text-size-5" />
+    <path d="M17 19h2" data-part="sf" class="doc-text-size-6" />
+  </g>
+</svg>

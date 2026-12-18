@@ -1,0 +1,46 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-run" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-run-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(1px,0px) rotate(-19deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-run-1{transform-origin:12px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-run-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-run-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-run-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(39deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-run-3{transform-origin:10px 16px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-run-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(-14deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-run-4{transform-origin:12px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-run-5{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}46%{transform:translate(0.65px,-0.7px) rotate(0deg) scale(1,1)}100%{transform:translate(1.85px,0px) rotate(0deg) scale(1,1)}}
+.doc-run-5{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-run-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-run-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-run-7{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-run-7{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-run-8{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-run-8{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-run-9{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-run-9{opacity:0;transition:opacity 150ms ease-out}
+.doc-run-7{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+.doc-run-9{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-run:hover .doc-run-1,.i-run.hover .doc-run-1{animation:doc-run-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-run:hover .doc-run-2,.i-run.hover .doc-run-2{animation:doc-run-2 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-run:hover .doc-run-3,.i-run.hover .doc-run-3{animation:doc-run-3 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-run:hover .doc-run-4,.i-run.hover .doc-run-4{animation:doc-run-4 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-run:hover .doc-run-5,.i-run.hover .doc-run-5{animation:doc-run-5 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(1.85px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-run:hover .doc-run-6,.i-run.hover .doc-run-6{animation:doc-run-6 145ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-run:hover .doc-run-7,.i-run.hover .doc-run-7{animation:doc-run-7 145ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:1;transition:none}
+.i-run:hover .doc-run-8,.i-run.hover .doc-run-8{animation:doc-run-8 145ms cubic-bezier(.25,.05,.36,1) 45ms both;stroke-dashoffset:0;transition:none}
+.i-run:hover .doc-run-9,.i-run.hover .doc-run-9{animation:doc-run-9 145ms cubic-bezier(.32,.06,.34,1) 45ms both;opacity:1;transition:none}
+.i-run:hover .doc-run-7,.i-run.hover .doc-run-7{animation:doc-run-6 145ms cubic-bezier(.25,.05,.36,1) 0ms both,doc-run-7 145ms cubic-bezier(.32,.06,.34,1) 0ms both}
+.i-run:hover .doc-run-9,.i-run.hover .doc-run-9{animation:doc-run-8 145ms cubic-bezier(.25,.05,.36,1) 45ms both,doc-run-9 145ms cubic-bezier(.32,.06,.34,1) 45ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-run-5">
+    <path d="M13 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="head" class="doc-run-2" />
+    <path d="M4 17l5 1l.75 -1.5" data-part="back" class="doc-run-3" />
+    <path d="M15 21l0 -4l-4 -3l1 -6" data-part="front" class="doc-run-4" />
+    <path d="M7 12l0 -3l5 -1l3 3l3 1" data-part="arms" class="doc-run-1" />
+    <path d="M2 8h3" stroke-width="1.35" data-part="detail5" pathLength="1" class="doc-run-6 doc-run-7" />
+    <path d="M3 12h3" stroke-width="1.35" data-part="detail6" pathLength="1" class="doc-run-8 doc-run-9" />
+  </g>
+</svg>

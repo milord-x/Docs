@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-lock" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-lock-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-1.65px) rotate(-6deg) scale(1,1)}67%{transform:translate(0px,0.4px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-lock-1{transform-origin:8px 11px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-lock-2{0%{stroke-width:2}50%{stroke-width:3.8}100%{stroke-width:2}}
+.doc-lock-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-lock-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-lock:hover .doc-lock-1,.i-lock.hover .doc-lock-1{animation:doc-lock-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-lock:hover .doc-lock-2,.i-lock.hover .doc-lock-2{animation:doc-lock-2 136ms cubic-bezier(.34,.06,.27,1) 84ms both;stroke-width:2;transition:none}
+.i-lock:hover .doc-lock-3,.i-lock.hover .doc-lock-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 80ms,stroke-dashoffset 140ms cubic-bezier(.36,.02,.4,1) 80ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" data-part="body" />
+    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" data-part="hole" class="doc-lock-2" />
+    <path d="M8 11v-4a4 4 0 1 1 8 0v4" data-part="shackle" class="doc-lock-1" />
+    <path d="M12 16v2" stroke-width="1.55" data-part="detail4" pathLength="1" class="doc-lock-3" />
+  </g>
+</svg>

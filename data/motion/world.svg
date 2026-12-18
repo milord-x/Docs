@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-world" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-world-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}47%{transform:translate(0px,0px) rotate(0deg) scale(0.45,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(-1,1)}}
+.doc-world-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-world-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}47%{transform:translate(0px,0px) rotate(0deg) scale(-0.45,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(-1,1)}}
+.doc-world-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-world-3{0%{opacity:0}40%{opacity:0.8}100%{opacity:0}}
+.doc-world-3{opacity:0;transition:opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-world:hover .doc-world-1,.i-world.hover .doc-world-1{animation:doc-world-1 220ms linear 0ms both;transform:translate(0px,0px) rotate(0deg) scale(-1,1);transition:none}
+.i-world:hover .doc-world-2,.i-world.hover .doc-world-2{animation:doc-world-2 220ms linear 0ms both;transform:translate(0px,0px) rotate(0deg) scale(-1,1);transition:none}
+.i-world:hover .doc-world-3,.i-world.hover .doc-world-3{animation:doc-world-3 220ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" data-part="globe" />
+    <path d="M3.6 9h16.8" data-part="lat1" />
+    <path d="M3.6 15h16.8" data-part="lat2" />
+    <path d="M11.5 3a17 17 0 0 0 0 18" data-part="m1" class="doc-world-1" />
+    <path d="M12.5 3a17 17 0 0 1 0 18" data-part="m2" class="doc-world-2" />
+    <path d="M12 3Q-2 12 12 21" stroke-width="1.45" data-part="detail6" class="doc-world-3" />
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-file-type-pdf" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-file-type-pdf-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-file-type-pdf-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-file-type-pdf-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-file-type-pdf-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-file-type-pdf-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-file-type-pdf-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-file-type-pdf-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-file-type-pdf-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-file-type-pdf-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-file-type-pdf-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-file-type-pdf:hover .doc-file-type-pdf-1,.i-file-type-pdf.hover .doc-file-type-pdf-1{animation:doc-file-type-pdf-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-file-type-pdf:hover .doc-file-type-pdf-2,.i-file-type-pdf.hover .doc-file-type-pdf-2{animation:doc-file-type-pdf-2 216ms cubic-bezier(.34,.06,.27,1) 44ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-file-type-pdf:hover .doc-file-type-pdf-3,.i-file-type-pdf.hover .doc-file-type-pdf-3{animation:doc-file-type-pdf-3 172ms cubic-bezier(.34,.06,.27,1) 88ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-file-type-pdf:hover .doc-file-type-pdf-4,.i-file-type-pdf.hover .doc-file-type-pdf-4{animation:doc-file-type-pdf-4 172ms cubic-bezier(.34,.06,.27,1) 88ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-file-type-pdf:hover .doc-file-type-pdf-5,.i-file-type-pdf.hover .doc-file-type-pdf-5{transform:translate(0px,-0.8px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-file-type-pdf:hover .doc-file-type-pdf-6,.i-file-type-pdf.hover .doc-file-type-pdf-6{transform:translate(0px,-0.8px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" data-part="ear" class="doc-file-type-pdf-5" />
+    <path d="M5 12v-7a2 2 0 0 1 2 -2h7l5 5v4" data-part="top" class="doc-file-type-pdf-6" />
+    <path d="M5 18h1.5a1.5 1.5 0 0 0 0 -3h-1.5v6" data-part="p" class="doc-file-type-pdf-1" />
+    <path d="M17 18h2" data-part="f2" class="doc-file-type-pdf-4" />
+    <path d="M20 15h-3v6" data-part="f" class="doc-file-type-pdf-3" />
+    <path d="M11 15v6h1a2 2 0 0 0 2 -2v-2a2 2 0 0 0 -2 -2h-1z" data-part="d" class="doc-file-type-pdf-2" />
+  </g>
+</svg>

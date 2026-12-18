@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-note" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-note-1{d:path("M13 20v-6a1 1 0 0 1 1 -1h6v-7a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h7");transition:d 150ms ease-out}
+.doc-note-2{d:path("M13 20l7 -7");transition:d 150ms ease-out}
+.doc-note-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-note:hover .doc-note-1,.i-note.hover .doc-note-1{d:path("M16 20v-3a1 1 0 0 1 1 -1h3v-10a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10");transition:d 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-note:hover .doc-note-2,.i-note.hover .doc-note-2{d:path("M16 20l4 -4");transition:d 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-note:hover .doc-note-3,.i-note.hover .doc-note-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 43ms,stroke-dashoffset 157ms cubic-bezier(.36,.02,.4,1) 43ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M13 20l7 -7" data-part="fold" class="doc-note-2" />
+    <path d="M13 20v-6a1 1 0 0 1 1 -1h6v-7a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h7" data-part="note" class="doc-note-1" />
+    <path d="M8 9h8M8 12h4" stroke-width="1.5" data-part="detail3" pathLength="1" class="doc-note-3" />
+  </g>
+</svg>

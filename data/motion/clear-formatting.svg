@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-clear-formatting" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-clear-formatting-1{transform-origin:9px 19px;transition:transform 150ms}
+.doc-clear-formatting-2{transform-origin:19px 17px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-clear-formatting:hover .doc-clear-formatting-1,.i-clear-formatting.hover .doc-clear-formatting-1{transform:skewX(16deg);transition:transform 220ms}
+.i-clear-formatting:hover .doc-clear-formatting-2,.i-clear-formatting.hover .doc-clear-formatting-2{transform:translate(0px,0px) rotate(-90deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M17 15l4 4m0 -4l-4 4" data-part="x" class="doc-clear-formatting-2" />
+    <g data-part="t" class="doc-clear-formatting-1">
+      <path d="M7 6v-1h11v1" />
+      <path d="M7 19l4 0" />
+      <path d="M13 5l-4 14" />
+    </g>
+  </g>
+</svg>

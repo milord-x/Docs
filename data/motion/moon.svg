@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-moon" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-moon-1{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-moon-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-moon-3{transform-origin:17px 6px;transform:scale(0);opacity:0;transition:all 125ms}
+.doc-moon-4{transform-origin:21px 11px;transform:scale(0);opacity:0;transition:all 125ms}
+.doc-moon-2{transition:fill-opacity 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-moon:hover .doc-moon-1,.i-moon.hover .doc-moon-1{fill-opacity:0.65;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-moon:hover .doc-moon-2,.i-moon.hover .doc-moon-2{transform:translate(0px,0px) rotate(-16deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-moon:hover .doc-moon-3,.i-moon.hover .doc-moon-3{transform:scale(1);opacity:1;transition:transform 167ms cubic-bezier(.2,.8,.25,1.25) 33ms,opacity 80ms 33ms}
+.i-moon:hover .doc-moon-4,.i-moon.hover .doc-moon-4{transform:scale(1);opacity:1;transition:transform 119ms cubic-bezier(.2,.8,.25,1.25) 81ms,opacity 80ms 81ms}
+.i-moon:hover .doc-moon-2,.i-moon.hover .doc-moon-2{transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms,transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" data-part="p0" fill="currentColor" class="doc-moon-1 doc-moon-2" />
+    <path d="M17 3v6M14 6h6" stroke-width="1.55" data-part="detail2" class="doc-moon-3" />
+    <path d="M21 11h.01" stroke-width="2" data-part="detail3" class="doc-moon-4" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-layout-board" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-layout-board-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-layout-board-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-layout-board-3{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-layout-board:hover .doc-layout-board-1,.i-layout-board.hover .doc-layout-board-1{transform:translate(0px,4px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-layout-board:hover .doc-layout-board-2,.i-layout-board.hover .doc-layout-board-2{transform:translate(0px,-4px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-layout-board:hover .doc-layout-board-3,.i-layout-board.hover .doc-layout-board-3{fill-opacity:0.15;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" data-part="frame" fill="currentColor" class="doc-layout-board-3" />
+    <path d="M4 9h8" data-part="a" class="doc-layout-board-1" />
+    <path d="M12 15h8" data-part="b" class="doc-layout-board-2" />
+    <path d="M12 4v16" data-part="div" />
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-pin" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-pin-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-pin-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-pin-3{transform-origin:4.5px 19.5px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-pin-4{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-pin:hover .doc-pin-1,.i-pin.hover .doc-pin-1{transform:translate(-1.65px,1.65px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-pin:hover .doc-pin-2,.i-pin.hover .doc-pin-2{transform:translate(-1.65px,1.65px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-pin:hover .doc-pin-3,.i-pin.hover .doc-pin-3{transform:translate(0px,0px) rotate(0deg) scale(0.6333333333333333,0.6333333333333333);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-pin:hover .doc-pin-4,.i-pin.hover .doc-pin-4{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 80ms,stroke-dashoffset 120ms cubic-bezier(.36,.02,.4,1) 80ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M15 4.5l-4 4l-4 1.5l-1.5 1.5l7 7l1.5 -1.5l1.5 -4l4 -4" data-part="head" class="doc-pin-1" />
+    <path d="M9 15l-4.5 4.5" data-part="needle" class="doc-pin-3" />
+    <path d="M14.5 4l5.5 5.5" data-part="cap" class="doc-pin-2" />
+    <path d="M2 21h6" stroke-width="1.5" data-part="detail4" pathLength="1" class="doc-pin-4" />
+  </g>
+</svg>

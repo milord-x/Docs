@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-rhombus" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-rhombus-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(32deg) scale(0.84,0.84)}100%{transform:translate(0px,0px) rotate(90deg) scale(1,1)}}
+.doc-rhombus-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-rhombus-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-rhombus:hover .doc-rhombus-1,.i-rhombus.hover .doc-rhombus-1{animation:doc-rhombus-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(90deg) scale(1,1);transition:none}
+.i-rhombus:hover .doc-rhombus-2,.i-rhombus.hover .doc-rhombus-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 68ms,stroke-dashoffset 132ms cubic-bezier(.36,.02,.4,1) 68ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M2.586 10.586l8 -8a2 2 0 0 1 2.828 0l8 8a2 2 0 0 1 0 2.828l-8 8a2 2 0 0 1 -2.828 0l-8 -8a2 2 0 0 1 0 -2.828" data-part="p0" class="doc-rhombus-1" />
+    <path d="M7 12h10M12 7v10" stroke-width="1.3" data-part="detail2" pathLength="1" class="doc-rhombus-2" />
+  </g>
+</svg>

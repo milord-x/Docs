@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-rotate" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-rotate-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-rotate-2{opacity:0;transition:opacity 150ms ease-out}
+.doc-rotate-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-rotate-3{transition:opacity 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-rotate:hover .doc-rotate-1,.i-rotate.hover .doc-rotate-1{transform:translate(0px,0px) rotate(-90deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-rotate:hover .doc-rotate-2,.i-rotate.hover .doc-rotate-2{opacity:1;transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-rotate:hover .doc-rotate-3,.i-rotate.hover .doc-rotate-3{transform:translate(0px,0px) rotate(-90deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-rotate:hover .doc-rotate-3,.i-rotate.hover .doc-rotate-3{transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms,transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M19.95 11a8 8 0 1 0 -.5 4m.5 5v-5h-5" data-part="p0" class="doc-rotate-1" />
+    <path d="M10 9h4v6h-4z" stroke-width="1.45" data-part="detail2" class="doc-rotate-2 doc-rotate-3" />
+  </g>
+</svg>

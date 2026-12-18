@@ -1,0 +1,48 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-cloud-rain" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-cloud-rain-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-cloud-rain-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}48%{transform:translate(0px,4px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cloud-rain-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-cloud-rain-3{0%{opacity:1}28%{opacity:0.9}46%{opacity:0}53%{opacity:0}100%{opacity:1}}
+.doc-cloud-rain-3{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-cloud-rain-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}48%{transform:translate(0px,2.7px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cloud-rain-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-cloud-rain-5{0%{opacity:1}28%{opacity:0.9}46%{opacity:0}53%{opacity:0}100%{opacity:1}}
+.doc-cloud-rain-5{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-cloud-rain-6{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}48%{transform:translate(0px,3.5px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cloud-rain-6{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-cloud-rain-7{0%{opacity:1}28%{opacity:0.9}46%{opacity:0}53%{opacity:0}100%{opacity:1}}
+.doc-cloud-rain-7{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-cloud-rain-8{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}48%{transform:translate(0px,0.75px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cloud-rain-8{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-cloud-rain-9{0%{opacity:1}28%{opacity:0.9}46%{opacity:0}53%{opacity:0}100%{opacity:1}}
+.doc-cloud-rain-9{opacity:1;transition:opacity 150ms ease-out}
+.doc-cloud-rain-3{transition:transform 150ms ease-out,opacity 150ms ease-out}
+.doc-cloud-rain-5{transition:transform 150ms ease-out,opacity 150ms ease-out}
+.doc-cloud-rain-7{transition:transform 150ms ease-out,opacity 150ms ease-out}
+.doc-cloud-rain-9{transition:transform 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-cloud-rain:hover .doc-cloud-rain-1,.i-cloud-rain.hover .doc-cloud-rain-1{transform:translate(0px,-1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-cloud-rain:hover .doc-cloud-rain-2,.i-cloud-rain.hover .doc-cloud-rain-2{animation:doc-cloud-rain-2 200ms linear 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-3,.i-cloud-rain.hover .doc-cloud-rain-3{animation:doc-cloud-rain-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:1;transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-4,.i-cloud-rain.hover .doc-cloud-rain-4{animation:doc-cloud-rain-4 189ms linear 11ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-5,.i-cloud-rain.hover .doc-cloud-rain-5{animation:doc-cloud-rain-5 189ms cubic-bezier(.32,.06,.34,1) 11ms both;opacity:1;transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-6,.i-cloud-rain.hover .doc-cloud-rain-6{animation:doc-cloud-rain-6 178ms linear 22ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-7,.i-cloud-rain.hover .doc-cloud-rain-7{animation:doc-cloud-rain-7 178ms cubic-bezier(.32,.06,.34,1) 22ms both;opacity:1;transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-8,.i-cloud-rain.hover .doc-cloud-rain-8{animation:doc-cloud-rain-8 167ms linear 33ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-9,.i-cloud-rain.hover .doc-cloud-rain-9{animation:doc-cloud-rain-9 167ms cubic-bezier(.32,.06,.34,1) 33ms both;opacity:1;transition:none}
+.i-cloud-rain:hover .doc-cloud-rain-3,.i-cloud-rain.hover .doc-cloud-rain-3{animation:doc-cloud-rain-2 200ms linear 0ms both,doc-cloud-rain-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both}
+.i-cloud-rain:hover .doc-cloud-rain-5,.i-cloud-rain.hover .doc-cloud-rain-5{animation:doc-cloud-rain-4 189ms linear 11ms both,doc-cloud-rain-5 189ms cubic-bezier(.32,.06,.34,1) 11ms both}
+.i-cloud-rain:hover .doc-cloud-rain-7,.i-cloud-rain.hover .doc-cloud-rain-7{animation:doc-cloud-rain-6 178ms linear 22ms both,doc-cloud-rain-7 178ms cubic-bezier(.32,.06,.34,1) 22ms both}
+.i-cloud-rain:hover .doc-cloud-rain-9,.i-cloud-rain.hover .doc-cloud-rain-9{animation:doc-cloud-rain-8 167ms linear 33ms both,doc-cloud-rain-9 167ms cubic-bezier(.32,.06,.34,1) 33ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 18a4.6 4.4 0 0 1 0 -9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7" data-part="cloud" class="doc-cloud-rain-1" />
+    <path d="M11 13v2" data-part="rain" class="doc-cloud-rain-2 doc-cloud-rain-3" />
+    <path d="M11 18v2" stroke-width="2" data-part="detail3" class="doc-cloud-rain-4 doc-cloud-rain-5" />
+    <path d="M15 15v2" stroke-width="2" data-part="detail4" class="doc-cloud-rain-6 doc-cloud-rain-7" />
+    <path d="M15 20v2" stroke-width="2" data-part="detail5" class="doc-cloud-rain-8 doc-cloud-rain-9" />
+  </g>
+</svg>

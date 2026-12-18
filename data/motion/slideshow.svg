@@ -1,0 +1,45 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-slideshow" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-slideshow-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(-2px,0px) rotate(0deg) scale(0.78,1)}67%{transform:translate(2px,0px) rotate(0deg) scale(0.78,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-slideshow-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-slideshow-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(-2px,0px) rotate(0deg) scale(0.78,1)}67%{transform:translate(2px,0px) rotate(0deg) scale(0.78,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-slideshow-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-slideshow-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(-2px,0px) rotate(0deg) scale(0.78,1)}67%{transform:translate(2px,0px) rotate(0deg) scale(0.78,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-slideshow-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-slideshow-4{0%{opacity:1}50%{opacity:0.22}100%{opacity:1}}
+.doc-slideshow-4{opacity:1;transition:opacity 140ms ease-out}
+@keyframes doc-slideshow-5{0%{opacity:1}50%{opacity:0.22}100%{opacity:1}}
+.doc-slideshow-5{opacity:1;transition:opacity 140ms ease-out}
+@keyframes doc-slideshow-6{0%{opacity:1}50%{opacity:0.22}100%{opacity:1}}
+.doc-slideshow-6{opacity:1;transition:opacity 140ms ease-out}
+@keyframes doc-slideshow-7{0%{stroke-width:2}50%{stroke-width:3.5}100%{stroke-width:2}}
+.doc-slideshow-7{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-slideshow-8{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-slideshow-6{transition:transform 140ms ease-out,opacity 140ms ease-out}
+.doc-slideshow-4{transition:transform 140ms ease-out,opacity 140ms ease-out}
+.doc-slideshow-5{transition:transform 140ms ease-out,opacity 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-slideshow:hover .doc-slideshow-1,.i-slideshow.hover .doc-slideshow-1{animation:doc-slideshow-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-slideshow:hover .doc-slideshow-2,.i-slideshow.hover .doc-slideshow-2{animation:doc-slideshow-2 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-slideshow:hover .doc-slideshow-3,.i-slideshow.hover .doc-slideshow-3{animation:doc-slideshow-3 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-slideshow:hover .doc-slideshow-4,.i-slideshow.hover .doc-slideshow-4{animation:doc-slideshow-4 260ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+.i-slideshow:hover .doc-slideshow-5,.i-slideshow.hover .doc-slideshow-5{animation:doc-slideshow-5 260ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+.i-slideshow:hover .doc-slideshow-6,.i-slideshow.hover .doc-slideshow-6{animation:doc-slideshow-6 260ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+.i-slideshow:hover .doc-slideshow-7,.i-slideshow.hover .doc-slideshow-7{animation:doc-slideshow-7 260ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-slideshow:hover .doc-slideshow-8,.i-slideshow.hover .doc-slideshow-8{stroke-width:3.65;transition:stroke-width 176ms cubic-bezier(.28,.52,.28,1) 84ms}
+.i-slideshow:hover .doc-slideshow-6,.i-slideshow.hover .doc-slideshow-6{animation:doc-slideshow-3 260ms cubic-bezier(.34,.06,.27,1) 0ms both,doc-slideshow-6 260ms cubic-bezier(.34,.06,.27,1) 0ms both}
+.i-slideshow:hover .doc-slideshow-4,.i-slideshow.hover .doc-slideshow-4{animation:doc-slideshow-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both,doc-slideshow-4 260ms cubic-bezier(.34,.06,.27,1) 0ms both}
+.i-slideshow:hover .doc-slideshow-5,.i-slideshow.hover .doc-slideshow-5{animation:doc-slideshow-2 260ms cubic-bezier(.34,.06,.27,1) 0ms both,doc-slideshow-5 260ms cubic-bezier(.34,.06,.27,1) 0ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M15 6l.01 0" data-part="sun" class="doc-slideshow-3 doc-slideshow-6" />
+    <path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -8" data-part="frame" />
+    <path d="M3 13l4 -4a3 5 0 0 1 3 0l4 4" data-part="h1" class="doc-slideshow-1 doc-slideshow-4" />
+    <path d="M13 12l2 -2a3 5 0 0 1 3 0l3 3" data-part="h2" class="doc-slideshow-2 doc-slideshow-5" />
+    <path d="M8 21l.01 0" data-part="p1" class="doc-slideshow-7" />
+    <path d="M12 21l.01 0" data-part="p2" class="doc-slideshow-8" />
+    <path d="M16 21l.01 0" data-part="p3" />
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-calendar" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-calendar-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1.28px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-calendar-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-calendar-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1.28px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-calendar-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-calendar-3{transform-origin:12px 16px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-calendar-4{transform-origin:12px 16px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-calendar-5{opacity:1;transition:opacity 150ms ease-out}
+.doc-calendar-6{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-calendar-7{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-calendar-7{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-calendar-8{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-calendar-8{opacity:0;transition:opacity 150ms ease-out}
+.doc-calendar-5{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+.doc-calendar-6{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+.doc-calendar-8{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-calendar:hover .doc-calendar-1,.i-calendar.hover .doc-calendar-1{animation:doc-calendar-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-calendar:hover .doc-calendar-2,.i-calendar.hover .doc-calendar-2{animation:doc-calendar-2 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-calendar:hover .doc-calendar-3,.i-calendar.hover .doc-calendar-3{transform:translate(-1px,-1px) rotate(0deg) scale(0.68,0.68);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-calendar:hover .doc-calendar-4,.i-calendar.hover .doc-calendar-4{transform:translate(-1px,-1px) rotate(0deg) scale(0.68,0.68);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-calendar:hover .doc-calendar-5,.i-calendar.hover .doc-calendar-5{opacity:0;transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-calendar:hover .doc-calendar-6,.i-calendar.hover .doc-calendar-6{opacity:0;transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-calendar:hover .doc-calendar-7,.i-calendar.hover .doc-calendar-7{animation:doc-calendar-7 162ms cubic-bezier(.25,.05,.36,1) 58ms both;stroke-dashoffset:0;transition:none}
+.i-calendar:hover .doc-calendar-8,.i-calendar.hover .doc-calendar-8{animation:doc-calendar-8 162ms cubic-bezier(.32,.06,.34,1) 58ms both;opacity:1;transition:none}
+.i-calendar:hover .doc-calendar-5,.i-calendar.hover .doc-calendar-5{transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms,opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-calendar:hover .doc-calendar-6,.i-calendar.hover .doc-calendar-6{transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms,opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-calendar:hover .doc-calendar-8,.i-calendar.hover .doc-calendar-8{animation:doc-calendar-7 162ms cubic-bezier(.25,.05,.36,1) 58ms both,doc-calendar-8 162ms cubic-bezier(.32,.06,.34,1) 58ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z" data-part="page" />
+    <path d="M16 3v4" data-part="r2" class="doc-calendar-2" />
+    <path d="M8 3v4" data-part="r1" class="doc-calendar-1" />
+    <path d="M4 11h16" data-part="line" />
+    <path d="M11 15h1" data-part="n1" class="doc-calendar-3 doc-calendar-5" />
+    <path d="M12 15v3" data-part="n2" class="doc-calendar-4 doc-calendar-6" />
+    <path d="M9 16l2 2 4 -4" stroke-width="1.9" data-part="detail7" pathLength="1" class="doc-calendar-7 doc-calendar-8" />
+  </g>
+</svg>

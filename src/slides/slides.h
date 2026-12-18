@@ -1,0 +1,318 @@
+#pragma once
+#include "doc.h"
+#include "model.h"
+#include "render.h"
+#include "smart.h"
+#include "ui.h"
+
+typedef struct Sl Sl;
+typedef struct SlSmartUi SlSmartUi;
+typedef struct SlFind SlFind;
+typedef struct SlSpell SlSpell;
+
+typedef struct {
+  GPtrArray *slides;
+  int cur;
+  int sel;
+  GArray *sels;
+  double w, h, k, dx, dy;
+} SlSnapshot;
+
+struct Sl {
+  OdDoc *doc;
+  SlPres *pres;
+  const char *src_path;
+  int cur;
+
+  GtkWidget *root, *side_rev, *side_scroll, *side_area, *overlay, *canvas;
+  GtkWidget *notes_box, *notes_rev, *notes_view, *notes_btn;
+  int notes_open;
+  gboolean notes_loading, notes_typing;
+  struct SlAi *ai;
+  gboolean sidebar_wanted;
+
+  GHashTable *main_cache;
+  int main_px;
+  guint rerender_id, prerender_id;
+  GHashTable *thumbs;
+  guint thumb_idle;
+  int thumb_px;
+  int hover_thumb;
+  int drag_from, drag_to;
+  GArray *picked;
+  int pick_anchor;
+  gboolean pick_alone;
+  double drag_y0;
+  gboolean dragging;
+
+  gboolean presenting;
+  int inset;
+  struct SlShow *show;
+  struct SlPresenter *presenter;
+  GPtrArray *ink;
+  struct SlInplace *inplace;
+  struct SlAnimUi *anim;
+
+  struct SlFind *find;
+  struct SlSpell *spell;
+  char *find_text;
+  int hl_slide, hl_shape, hl_para, hl_start, hl_len;
+
+  int sel;
+  GArray *sels;
+  GArray *dup_ids;
+  double dup_x, dup_y;
+  int cell_r, cell_c;
+  int drag_mode;
+  int drag_handle;
+  double press_x, press_y;
+  double orig_x, orig_y, orig_w, orig_h;
+  gboolean drag_started;
+  GPtrArray *drag_orig;
+  SlRect drag_box;
+  double drag_angle;
+  gboolean drag_copy, drag_toggle, drag_alone;
+  double rub_x, rub_y;
+  GArray *rub_keep;
+  struct SlObjBar *objbar;
+  int crop;
+  int crop_path[8], crop_depth;
+  GtkWidget *text_view;
+  int edit_shape;
+  int edit_r, edit_c;
+  GHashTable *edit_tags;
+  gboolean edit_changed;
+  guint cursor_idle;
+  GPtrArray *undo, *redo;
+  SlSmartUi *smart;
+  gboolean updating_bar;
+  GtkWidget *bar, *b_undo, *b_redo, *b_size, *b_bold, *b_italic, *b_under, *b_color, *b_fill,
+      *b_left, *b_center, *b_right, *b_bg, *b_del_slide, *fmt_box, *b_para, *b_line, *b_arrange;
+};
+
+Sl      *sl_of(OdDoc *doc);
+
+void     sl_view_build(Sl *sl);
+void     sl_view_free(Sl *sl);
+void     sl_view_goto(Sl *sl, int index, gboolean animate);
+void     sl_view_changed(Sl *sl);
+void     sl_view_redraw(Sl *sl);
+void     sl_view_flush(Sl *sl);
+void     sl_view_geometry(Sl *sl, double *ox, double *oy, double *scale);
+void     sl_view_set_sidebar(Sl *sl, gboolean shown);
+void     sl_view_set_presenting(Sl *sl, gboolean on);
+gboolean sl_view_key(Sl *sl, GdkEventKey *e);
+SlSlide *sl_cur_slide(Sl *sl);
+void     sl_update_status(Sl *sl);
+void     sl_notes_reveal(Sl *sl);
+void     sl_view_show_current(Sl *sl);
+char    *sl_notes_selection(Sl *sl);
+
+typedef struct SlAi SlAi;
+const struct OdAiOps *sl_ai_ops(gboolean editable);
+gboolean sl_para_replace(SlPara *p, int start, int end, const char *text);
+void     sl_para_set_bullet(SlPara *p, SlBulletType type);
+void     sl_ai_free(Sl *sl);
+void     sl_ai_clear(Sl *sl);
+void     sl_ai_saved(Sl *sl);
+void     sl_ai_hook_notes(Sl *sl);
+void     sl_ai_draw(Sl *sl, cairo_t *cr, cairo_surface_t *slide, double ox, double oy, double scale);
+
+GtkWidget *sl_editor_bar(Sl *sl);
+void     sl_editor_set_editing(Sl *sl, gboolean on);
+void     sl_editor_draw(Sl *sl, cairo_t *cr, double ox, double oy, double scale);
+gboolean sl_editor_press(Sl *sl, GdkEventButton *e);
+gboolean sl_editor_motion(Sl *sl, GdkEventMotion *e);
+gboolean sl_editor_release(Sl *sl, GdkEventButton *e);
+gboolean sl_editor_key(Sl *sl, GdkEventKey *e);
+void     sl_editor_commit_text(Sl *sl);
+SlSlide *sl_editor_typed_slide(Sl *sl);
+void     sl_editor_slide_changed(Sl *sl);
+void     sl_editor_reorder(Sl *sl, int from, int to);
+const int *sl_side_list(Sl *sl, int *n);
+void     sl_side_pick(Sl *sl, const int *idx, int n, int cur);
+void     sl_editor_slides(Sl *sl, const char *action, const int *idx, int n);
+void     sl_editor_slides_move(Sl *sl, const int *idx, int n, int to);
+void      sl_editor_slides_insert(Sl *sl, GPtrArray *slides, int at);
+void     sl_editor_slide_action(Sl *sl, const char *action, int index);
+void     sl_editor_free(Sl *sl);
+void     sl_editor_swap_slides(Sl *sl, GPtrArray *slides, int cur);
+void     sl_editor_undo(Sl *sl);
+void     sl_editor_insert(Sl *sl, SlShape *sh, int next_id);
+void     sl_editor_insert_text(Sl *sl, const char *text);
+gboolean sl_editor_insert_file(Sl *sl, const char *path);
+gboolean sl_editor_drop_file(Sl *sl, const char *path, double wx, double wy);
+void     sl_editor_insert_image(Sl *sl, GBytes *data, const char *ext, const char *name, int w, int h);
+
+int       sl_sel_count(Sl *sl);
+const int *sl_sel_list(Sl *sl, int *n);
+gboolean  sl_sel_has(Sl *sl, int idx);
+void      sl_sel_set(Sl *sl, const int *idx, int n, int primary);
+void      sl_sel_toggle(Sl *sl, int idx);
+void      sl_sel_all(Sl *sl);
+gboolean  sl_sel_box(Sl *sl, SlRect *out);
+GPtrArray *sl_sel_edit(Sl *sl);
+SlRect    sl_shape_bounds(const SlShape *sh);
+gboolean  sl_shape_pickable(const SlShape *sh);
+gboolean  sl_shape_is_group(const SlShape *sh);
+int       sl_slide_group(SlSlide *s, const int *idx, int n, const char *name);
+int       sl_slide_ungroup(SlSlide *s, int i);
+void      sl_group_refit(SlShape *g);
+void      sl_member_unplace(const SlShape *g, SlRect *r, const SlShape *placed);
+void      sl_member_place(const SlShape *g, SlShape *c);
+gboolean  sl_obj_can_group(Sl *sl);
+gboolean  sl_obj_can_ungroup(Sl *sl);
+void      sl_obj_group(Sl *sl);
+void      sl_obj_ungroup(Sl *sl);
+void      sl_obj_delete(Sl *sl);
+void      sl_obj_duplicate(Sl *sl);
+void      sl_obj_clone(Sl *sl, double dx, double dy);
+void      sl_obj_order(Sl *sl, const char *order);
+void      sl_obj_align(Sl *sl, const char *where);
+void      sl_obj_distribute(Sl *sl, gboolean vert);
+void      sl_obj_lock(Sl *sl);
+gboolean  sl_style_has(void);
+void      sl_style_copy(Sl *sl);
+void      sl_style_paste(Sl *sl);
+void      sl_snap_begin(Sl *sl);
+void      sl_snap_box(SlRect *b, double tol, gboolean x, gboolean y);
+double    sl_snap_edge(double at, gboolean x, double tol);
+void      sl_snap_mark(const SlRect *b, gboolean x, gboolean y);
+void      sl_snap_clear(void);
+void      sl_snap_end(void);
+void      sl_snap_draw(cairo_t *cr, double ox, double oy, double sc);
+
+void      sl_objbar_sync(Sl *sl);
+void      sl_objbar_free(Sl *sl);
+void      sl_canvas_menu(Sl *sl, double wx, double wy);
+void      sl_object_menu(Sl *sl, double wx, double wy);
+void      sl_color_extras(Sl *sl, GtkWidget *button, OdColorCb cb, gpointer data);
+void      sl_alpha_each(SlShape *sh, double alpha);
+gboolean  sl_objbar_debug(Sl *sl, const char *cmd, const char *arg);
+void      sl_replace_picture(Sl *sl, const char *file);
+void      sl_crop_start(Sl *sl, int idx);
+void      sl_crop_start_at(Sl *sl, int idx, double x, double y);
+gboolean  sl_crop_in_group(const SlShape *g, double x, double y);
+SlShape  *sl_crop_shape(Sl *sl);
+void      sl_crop_end(Sl *sl);
+void      sl_crop_draw(Sl *sl, cairo_t *cr, double ox, double oy, double sc);
+gboolean  sl_crop_press(Sl *sl, double x, double y, int handle);
+void      sl_crop_drag(Sl *sl, double x, double y, gboolean keep);
+
+GPtrArray *sl_sel_leaves(Sl *sl, gboolean (*want)(const SlShape *));
+GPtrArray *sl_sel_leaves_more(Sl *sl, gboolean (*want)(const SlShape *));
+const SlShape *sl_sel_first(Sl *sl, gboolean (*want)(const SlShape *));
+gboolean  sl_want_text(const SlShape *sh);
+void      sl_editor_table_action(Sl *sl, const char *action);
+gboolean  sl_editor_can_type(Sl *sl);
+void      sl_editor_resize(Sl *sl, SlShape *sh, double x, double y, gboolean keep);
+void      sl_editor_fill(Sl *sl, const GdkRGBA *c);
+double    sl_preset_ratio(const char *prst);
+void      sl_shape_grid(GtkWidget *box, GCallback cb, gpointer data);
+gboolean  sl_pic_holds(const SlShape *sh);
+void      sl_pic_frame_from(SlShape *pic, const SlShape *shape);
+gboolean  sl_pic_framed(const SlShape *pic);
+void      sl_pic_into(Sl *sl);
+void      sl_pic_out(Sl *sl);
+void      sl_pic_cutout(Sl *sl);
+void      sl_pic_restore(Sl *sl);
+gboolean  sl_pic_cutting(Sl *sl);
+char     *sl_pic_cut_hold(Sl *sl);
+void      sl_pic_cut_release(Sl *sl, char *was);
+gboolean  sl_pic_cut_press(Sl *sl, GdkEventButton *e);
+gboolean  sl_pic_cut_key(Sl *sl, GdkEventKey *e);
+void      sl_pic_cut_stop(Sl *sl);
+void      sl_shape_grid_insert(GtkWidget *box, GCallback cb, gpointer data);
+extern gboolean sl_shape_hollow;
+typedef void (*SlCornerCb)(int corner, double pt, gpointer data);
+void      sl_corner_rows(GtkWidget *box, const SlShape *sh, SlCornerCb cb, gpointer data);
+gboolean  sl_shape_picture_place(const SlShape *sh);
+void      sl_icon_gallery(Sl *sl, GtkWidget *at);
+
+SlSlide *sl_editor_begin(Sl *sl, gboolean join);
+void     sl_editor_end(Sl *sl);
+void     sl_editor_push(Sl *sl);
+SlSlide *sl_editor_mut(Sl *sl, int idx);
+SlShape *sl_editor_selected(Sl *sl);
+gboolean sl_editor_has_text(Sl *sl);
+GPtrArray *sl_editor_texts(Sl *sl, SlShape *sh);
+void     sl_editor_text_changed(Sl *sl, SlShape *sh);
+void     sl_editor_update(Sl *sl);
+void     sl_editor_edit(Sl *sl, int idx, double wx, double wy);
+void     sl_editor_type(Sl *sl, int line, const char *s);
+void     sl_editor_caret(Sl *sl, int line, gboolean home);
+void     sl_editor_rescale(Sl *sl);
+int      sl_editor_para_index(GtkTextIter *it);
+
+typedef struct SlAnimUi SlAnimUi;
+void     sl_anim_pane(Sl *sl, gboolean on);
+gboolean sl_anim_open(Sl *sl);
+void     sl_anim_changed(Sl *sl);
+void     sl_anim_sync(Sl *sl);
+void     sl_anim_duplicated(Sl *sl, int id, int copy);
+gboolean sl_anim_draw(Sl *sl, cairo_t *cr, double ox, double oy, double scale);
+void     sl_anim_stop(Sl *sl);
+void     sl_anim_free(Sl *sl);
+void     sl_media_pick(Sl *sl);
+gboolean sl_media_insert(Sl *sl, const char *path);
+gboolean sl_anim_debug(Sl *sl, const char *cmd, const char *arg);
+
+gboolean sl_smart_editable(Sl *sl, const SlShape *sh);
+void     sl_smart_click(Sl *sl, double x, double y);
+void     sl_smart_unselect(Sl *sl);
+gboolean sl_smart_node(Sl *sl);
+int      sl_smart_node_index(Sl *sl, const SlShape *sh);
+int      sl_smart_child(SlPres *p, const SlSlide *s, const SlShape *sh, int node, int *para);
+gboolean sl_smart_rect(SlPres *p, const SlSlide *s, const SlShape *sh, int node, SlRect *out);
+gboolean sl_smart_key(Sl *sl, GdkEventKey *e);
+gboolean sl_smart_text_key(Sl *sl, GdkEventKey *e);
+void     sl_smart_typed(Sl *sl);
+double   sl_smart_fit(Sl *sl);
+gboolean sl_smart_text_area(const SlShape *sh, int child, double box[4]);
+int      sl_smart_edit_child(Sl *sl, const SlShape *sh, double x, double y, gboolean point);
+void     sl_smart_empty_run(const SlShape *sh, int child, SlRun *r);
+gboolean sl_smart_commit(Sl *sl, int idx, int child, const SlText *t, const int *para);
+void     sl_smart_typed_into(Sl *sl, SlSlide *s, SlShape *sh, int child, const SlText *t, const int *para);
+void     sl_smart_format(Sl *sl, const SlRun *like);
+void     sl_smart_align(Sl *sl, SlAlign a);
+void     sl_smart_fill(Sl *sl, const SlColor *c);
+const SlShape *sl_smart_sample(Sl *sl, int *para);
+void     sl_smart_resized(Sl *sl);
+void     sl_smart_hide(Sl *sl);
+void     sl_smart_draw(Sl *sl, cairo_t *cr, double ox, double oy, double sc);
+void     sl_smart_menu(Sl *sl, GtkWidget *pop);
+void     sl_smart_gallery(Sl *sl, GtkWidget *at);
+void     sl_smart_insert(Sl *sl, const SmBuiltin *b, const GArray *lines);
+void     sl_smart_pane(Sl *sl, gboolean on);
+gboolean sl_smart_pane_focus(Sl *sl);
+void     sl_smart_sync(Sl *sl);
+void     sl_smart_flush(Sl *sl);
+void     sl_smart_free(Sl *sl);
+gboolean sl_smart_debug(Sl *sl, const char *cmd, const char *arg);
+
+void       sl_set_size(Sl *sl, double w, double h);
+char      *sl_add_picture(Sl *sl, const char *file, int *w, int *h);
+void       sl_fill_picture(SlFill *f, const char *part);
+GtkWidget *sl_format_para_button(Sl *sl, GtkWidget *box);
+GtkWidget *sl_format_line_button(Sl *sl, GtkWidget *box);
+GtkWidget *sl_format_arrange_button(Sl *sl, GtkWidget *box);
+GtkWidget *sl_format_bg_button(Sl *sl, GtkWidget *box);
+GtkWidget *sl_format_page_button(Sl *sl, GtkWidget *box);
+GtkWidget *sl_format_layout_button(Sl *sl, GtkWidget *box);
+void       sl_format_arrange(GtkWidget *button, Sl *sl);
+void       sl_format_line(GtkWidget *button, Sl *sl);
+void       sl_format_bg(GtkWidget *button, Sl *sl);
+void       sl_format_sync(Sl *sl, GtkWidget *para, GtkWidget *line, GtkWidget *arrange);
+gboolean   sl_format_debug(Sl *sl, const char *cmd, const char *arg);
+
+gboolean sl_clip_copy(Sl *sl);
+void     sl_clip_paste(Sl *sl);  
+void      sl_clip_copy_slides(Sl *sl, const int *idx, int n);
+void     sl_clip_closed(Sl *sl);
+void     sl_editor_notes_typed(Sl *sl, const char *text);
+void     sl_shape_text_changed(SlPres *p, SlShape *sh);
+SlShape *sl_shape_duplicate(const SlShape *sh, SlSlide *from);
+SlSlide *sl_slide_duplicate(SlSlide *s);
+const SlText *sl_editor_hidden_text(Sl *sl);
+void sl_popover_closed(GtkWidget *pop, gpointer unused);
+

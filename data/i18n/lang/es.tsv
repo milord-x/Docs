@@ -1,0 +1,2201 @@
+@months	Enero|Febrero|Marzo|Abril|Mayo|Junio|Julio|Agosto|Septiembre|Octubre|Noviembre|Diciembre
+@months-of	enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre
+@mon	ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic
+@days	Domingo|Lunes|Martes|Miércoles|Jueves|Viernes|Sábado
+@day	Dom|Lun|Mar|Mié|Jue|Vie|Sáb
+Ответ оборван: достигнут предел длины. Его можно увеличить в настройках сервиса.	La respuesta se cortó: se alcanzó el límite de longitud. Puedes aumentarlo en los ajustes del servicio.
+Модель ничего не ответила. Попробуйте спросить иначе или выберите другую модель.	El modelo no devolvió nada. Prueba con otras palabras o elige otro modelo.
+Сначала подключите ИИ и выберите модель	Primero conecta una IA y elige un modelo
+Слишком много шагов подряд, остановился. Уточните задачу.	Demasiados pasos seguidos, se detuvo. Haz la tarea más concreta.
+Не получилось	No ha funcionado
+Модель повторяет одно и то же действие, остановился.	El modelo repite el mismo paso una y otra vez, se detuvo.
+Смотрю руководство	Leyendo el manual
+Показываю кнопку	Mostrando el botón
+Создаю документ	Creando un documento
+Читаю документ	Leyendo el documento
+Ищу «%s»	Buscando «%s»
+Показываю место	Mostrando el lugar
+Готовлю правку	Preparando un cambio
+Это место уже не найти: документ изменился	Este lugar ya no existe: el documento ha cambiado
+Подумал	Lo pensó
+Думал %d с	Pensó durante %d s
+Думаю…	Pensando…
+не вышло	error
+Изменения в документе	Cambios en el documento
+Ещё %d	%d más
+Отменено	Deshecho
+Документ уже менялся после этой правки. Используйте Ctrl+Z.	El documento ha cambiado desde este cambio. Usa Ctrl+Z.
+Применено	Aplicado
+Отклонено	Rechazado
+Отклонить	Rechazar
+Ещё раз	Reintentar
+Текст открытых документов будет уходить по домашней сети на %s. Подключайте только свой сервер.	El texto de los documentos abiertos viajará por tu red doméstica a %s. Conecta solo un servidor propio.
+Текст открытых документов будет уходить через интернет на %s. Владелец сервера сможет его прочитать. Не отправляйте так секретные файлы.	El texto de los documentos abiertos viajará por internet a %s. El dueño del servidor podrá leerlo. No envíes archivos secretos de esta forma.
+Разрешить	Permitir
+Отправлять документы этому сервису?	¿Enviar documentos a este servicio?
+Найти модель	Buscar un modelo
+Настройки ИИ	Ajustes de IA
+Подключите свой ИИ	Conecta tu IA
+Спросите о документе, попросите что-то найти или изменить	Pregunta sobre el documento o pide buscar o cambiar algo
+Спросите, как что-то сделать в Docs, или попросите создать документ	Pregunta cómo hacer algo en Docs o pide un documento nuevo
+Ollama, LM Studio и другие программы на этом компьютере работают без интернета. Ещё можно подключить свой сервер или сервис с ключом.	Ollama, LM Studio y otros programas de este equipo funcionan sin internet. También puedes conectar tu propio servidor o un servicio con clave.
+Подключить	Conectar
+Какие главные выводы из этой таблицы?	¿Cuáles son las conclusiones principales de esta tabla?
+Добавь строку с итогами	Añade una fila con los totales
+Найди ошибки и странные значения	Busca errores y valores extraños
+О чём эта презентация?	¿De qué trata esta presentación?
+Сделай заголовки короче и ярче	Acorta los títulos y hazlos más contundentes
+Напиши, что говорить на каждом слайде	Escribe qué decir en cada diapositiva
+Перескажи документ коротко	Resume brevemente el documento
+Где говорится о сроках и деньгах?	¿Dónde se habla de plazos y dinero?
+Найди и исправь ошибки в тексте	Busca y corrige los errores del texto
+Объясни эту страницу простыми словами	Explica esta página con palabras sencillas
+Создай таблицу расходов на месяц	Crea una tabla de gastos mensuales
+Что умеет Docs?	¿Qué puede hacer Docs?
+Как выделить текст маркером в PDF?	¿Cómo resalto texto en un PDF?
+Подключить ИИ	Conectar una IA
+Выбрать модель	Elegir un modelo
+Спросите что-нибудь	Pregunta lo que quieras
+Сервис не принял ключ	El servicio no aceptó la clave
+На счёте сервиса закончились средства	La cuenta del servicio se ha quedado sin fondos
+Адрес или модель не найдены	No se encontró la dirección o el modelo
+Запрос слишком большой для этой модели	La solicitud es demasiado grande para este modelo
+Слишком много запросов, подождите немного	Demasiadas solicitudes, espera un poco
+Сервер перенаправляет на другой адрес. Укажите конечный адрес.	El servidor redirige a otra dirección. Escribe la dirección final.
+Сервер сообщил об ошибке	El servidor informó de un error
+Сервер не принял запрос	El servidor no aceptó la solicitud
+Остановлено	Detenido
+Не удалось проверить сертификат сервера	No se pudo verificar el certificado del servidor
+%s не отвечает. Запущен ли сервер?	%s no responde. ¿Está en marcha el servidor?
+Адрес не найден. Проверьте его и подключение к сети.	No se encontró la dirección. Revísala y comprueba tu conexión de red.
+Сервер слишком долго не отвечает	El servidor tarda demasiado en responder
+Нет связи с сервером: %s	Sin conexión con el servidor: %s
+Сервис отказался отвечать (%s)	El servicio se negó a responder (%s)
+Сервер прислал пустой ответ	El servidor envió una respuesta vacía
+Связь оборвалась, ответ получен не полностью	Se cortó la conexión, la respuesta está incompleta
+Ответ сервера слишком большой	La respuesta del servidor es demasiado grande
+Неверный адрес сервера	Dirección de servidor no válida
+Сервер отвечает, но в нём нет ни одной модели	El servidor responde, pero no tiene modelos
+По этому адресу отвечает не ИИ-сервис	Lo que responde en esta dirección no es un servicio de IA
+Мой сервер	Mi servidor
+Ключ не найден в хранилище паролей. Введите его заново.	La clave no está en el almacén de contraseñas. Escríbela de nuevo.
+На устройстве	En este dispositivo
+Своя сеть	Red propia
+Интернет	Internet
+ИИ-сервер	Servidor de IA
+Ищу программы с ИИ…	Buscando programas de IA…
+Всё найденное уже подключено	Todo lo encontrado ya está conectado
+Запущенных программ не видно	No se encontraron programas en ejecución
+Docs узнаёт Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All и другие. В LM Studio и Jan нужно включить локальный сервер.	Docs reconoce Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All y otros. En LM Studio y Jan hay que activar el servidor local.
+Искать снова	Buscar de nuevo
+ИИ-помощник	Asistente de IA
+Docs не содержит своего ИИ. Подключите тот, что уже работает у вас: он будет искать по документам, объяснять и править их.	Docs no tiene IA propia. Conecta la que ya usas: buscará en tus documentos, los explicará y los editará.
+Подключено	Conectado
+модель не выбрана	ningún modelo elegido
+На этом устройстве	En este dispositivo
+Так безопаснее всего: документы не покидают компьютер.	La forma más segura: los documentos nunca salen del equipo.
+Через интернет или по сети	Por internet o por red
+Подключить по API	Conectar por API
+Текст документов уходит на чужой сервер и может утечь	El texto del documento va al servidor de otra persona y podría filtrarse
+Добавить	Añadir
+Поведение	Comportamiento
+Спрашивать перед правкой	Preguntar antes de editar
+Показывать, что изменится, и ждать вашего согласия	Muestra qué cambiará y espera tu consentimiento
+Помнить чаты	Recordar chats
+Хранится только на этом устройстве, не дольше 30 дней	Se guardan solo en este dispositivo, como máximo 30 días
+Не вижу здесь адреса сервера или ключа	No veo aquí ninguna dirección de servidor ni clave
+Файл с настройками	Archivo de ajustes
+Другой адрес	Otra dirección
+Вставьте что есть	Pega lo que tengas
+Дальше	Siguiente
+Адрес, ключ, строки из .env или команда curl	Dirección, clave, líneas de .env o un comando curl
+Из файла	Desde un archivo
+Docs сам найдёт адрес, ключ и модель и узнает сервис	Docs encuentra la dirección, la clave y el modelo, y reconoce el servicio
+Своя программа или домашний сервер	Programa propio o servidor doméstico
+Сервисы в интернете получают текст ваших документов. Данные могут утечь.	Los servicios de internet reciben el texto de tus documentos. Los datos pueden filtrarse.
+Ключ пойдёт по открытому соединению, его могут перехватить. Используйте адрес с https.	La clave viajará por una conexión abierta y puede ser interceptada. Usa una dirección https.
+Текст документов будет уходить на этот сервер. Данные могут утечь.	El texto del documento irá a este servidor. Los datos pueden filtrarse.
+Эта модель работает не на вашем компьютере, а в облаке её владельца.	Este modelo no se ejecuta en tu equipo, sino en la nube de su propietario.
+Данные идут по домашней сети без шифрования. Подключайте только свой сервер.	Los datos viajan por tu red doméstica sin cifrar. Conecta solo un servidor propio.
+Ключ сохранён в хранилище паролей	La clave se guarda en el almacén de contraseñas
+Работает. Найдено: %d %s	Funciona. Encontrado: %d %s
+Сервер найден. Ему нужен ключ.	Servidor encontrado. Necesita una clave.
+Введите ключ, чтобы проверить связь	Escribe la clave para comprobar la conexión
+Проверяю связь…	Comprobando la conexión…
+Подключено. Помощник открывается листком в верхней панели или Alt+A.	Conectado. Abre el asistente con la hojita de la barra superior o con Alt+A.
+Отключить	Desconectar
+Отключить «%s»?	¿Desconectar «%s»?
+Адрес, настройки и ключ будут удалены из Docs. Сам сервис не изменится.	La dirección, los ajustes y la clave se eliminarán de Docs. El servicio en sí no cambia.
+Свой сервер	Servidor propio
+Адрес	Dirección
+Обычно не нужен	Normalmente no hace falta
+Вставьте ключ	Pega la clave
+Получить ключ	Obtener una clave
+Ключ	Clave
+Выберите из списка или впишите	Elige de la lista o escribe
+Список	Lista
+Модель	Modelo
+Доверять серверу	Confiar en este servidor
+Проверить связь	Comprobar conexión
+Подробные настройки	Ajustes avanzados
+Ответы	Respuestas
+Авто	Automático
+Точнее	Preciso
+Обычно	Normal
+Свободнее	Libre
+Характер	Carácter
+Температура модели	Temperatura del modelo
+Выкл.	Desactivado
+Вкл.	Activado
+Размышления	Razonamiento
+Медленнее, но лучше на сложных вопросах	Más lento, pero mejor con preguntas difíciles
+Память на разговор	Memoria de la conversación
+Сколько текста помещается за раз. Больше нужно для длинных документов.	Cuánto texto cabe a la vez. Los documentos largos necesitan más.
+Длина ответа	Longitud de la respuesta
+Предел в токенах	Límite en tokens
+Ваши пожелания	Tus preferencias
+Например: отвечай коротко, обращайся на «ты»	Por ejemplo: respuestas cortas, palabras sencillas
+Соединение	Conexión
+Название	Nombre
+Протокол	Protocolo
+Docs определяет его сам	Docs lo detecta solo
+Родные	Nativo
+Текстом	Como texto
+Вызов инструментов	Llamadas a herramientas
+Как модель ищет и правит. «Текстом» подходит простым моделям.	Cómo busca y edita el modelo. «Como texto» sirve para modelos sencillos.
+1 мин	1 min
+3 мин	3 min
+10 мин	10 min
+30 мин	30 min
+Ждать ответа	Esperar la respuesta
+Большие модели долго загружаются	Los modelos grandes tardan en cargarse
+Заголовок для ключа	Encabezado de la clave
+Если сервер ждёт ключ не в обычном месте	Si el servidor espera la clave en un lugar poco habitual
+Дополнительные заголовки	Encabezados adicionales
+По одному в строке, «Имя: значение». Секреты сюда не пишите.	Uno por línea, «Nombre: valor». No escribas secretos aquí.
+Выделить маркером	Resaltar
+Подчеркнуть	Subrayar
+Зачеркнуть	Tachar
+Повернуть страницу	Girar página
+Основное	General
+Внешний вид	Apariencia
+Документы	Documentos
+Открытие файлов	Apertura de archivos
+Приватность	Privacidad
+Меню, подсказки и ответы программы	Menús, sugerencias y respuestas del programa
+Главная	Inicio
+Последний документ	Último documento
+При запуске	Al iniciar
+Что показать, если файл не выбран	Qué mostrar cuando no hay ningún archivo elegido
+Заставка при запуске	Pantalla de bienvenida
+Короткая анимация логотипа, она не задерживает открытие	Una breve animación del logotipo, no retrasa la apertura
+Сохранение	Guardado
+5 мин	5 min
+Автосохранение	Autoguardado
+Только для уже сохранённых файлов и только без потери данных	Solo para archivos ya guardados y solo cuando no se pierde nada
+Копия оригинала	Copia del original
+Перед первой записью Docs откладывает исходный файл и хранит его 30 дней	Antes de la primera escritura, Docs aparta el archivo original y lo conserva 30 días
+Отложенные оригиналы	Originales guardados
+Если правка не удалась, исходный файл лежит здесь	Si una edición salió mal, aquí está el archivo original
+Открыть папку	Abrir carpeta
+Оформление относится к программе. Документы сохраняют свой вид и свои шрифты.	Este es el aspecto del programa. Los documentos conservan su propio aspecto y sus fuentes.
+Размер интерфейса	Tamaño de la interfaz
+Текст меню, панелей и настроек	Texto de menús, paneles y ajustes
+Анимации	Animaciones
+Плавная прокрутка, движение иконок и появление текста	Desplazamiento suave, iconos en movimiento y texto que aparece
+Строка состояния	Barra de estado
+Размер файла, слова и выделение внизу окна	Tamaño del archivo, palabras y selección en la parte inferior de la ventana
+Чтение в темноте	Lectura en la oscuridad
+Книги	Libros
+Все страницы	Todas las páginas
+Тёмные страницы	Páginas oscuras
+Светлый текст на чёрном для книг, PDF и DjVu. Файл не меняется.	Texto claro sobre negro para libros, PDF y DjVu. El archivo no cambia.
+Открытие	Apertura
+Просмотра	Visualización
+Правки	Edición
+Открывать для	Abrir para
+PDF и книги всегда открываются для просмотра	Los archivos PDF y los libros siempre se abren para visualización
+Продолжать с места	Continuar donde lo dejé
+Возвращаться на страницу, где вы остановились	Volver a la página en la que estabas
+Боковая панель	Panel lateral
+Сразу показывать страницы, слайды и оглавление	Mostrar a la vez páginas, diapositivas e índice
+PDF и книги	PDF y libros
+Удобный	Cómodo
+По ширине	Ajustar al ancho
+Страница	Página
+Начальный масштаб	Zoom inicial
+Таблицы	Hojas de cálculo
+Презентации	Presentaciones
+PDF и страницы	PDF y páginas
+Комиксы	Cómics
+Письма и блокноты	Correo y cuadernos
+Веб-страницы	Páginas web
+Сначала установите Docs в систему	Primero instala Docs en el sistema
+Нет другой программы для этих файлов	Ningún otro programa para estos archivos
+Какие файлы система открывает в Docs двойным щелчком	Qué archivos abre el sistema en Docs con doble clic
+Включить для всех документов	Activar para todos los documentos
+Удалить эти данные?	¿Eliminar estos datos?
+Сами документы останутся на месте.	Los documentos en sí se quedan donde están.
+Удалено	Eliminado
+Docs не собирает статистику. Документ покидает программу только тогда, когда вы спрашиваете подключённого вами ИИ.	Docs no recopila estadísticas. Un documento sale del programa solo cuando preguntas a una IA que hayas conectado.
+Память программы	Memoria del programa
+Недавние документы	Documentos recientes
+Список и превью на главной	Lista y vistas previas en la pantalla de inicio
+История чатов с ИИ	Historial de chats de IA
+Спрашивать перед открытием ссылок	Preguntar antes de abrir enlaces
+Показывать адрес, прежде чем открыть его в браузере	Mostrar la dirección antes de abrirla en el navegador
+Что сохранено на этом устройстве	Guardado en este dispositivo
+Превью документов	Vistas previas de documentos
+Места в книгах и PDF	Posiciones en libros y PDF
+Чаты с ИИ	Chats de IA
+Копии оригиналов	Copias de originales
+Файл	Archivo
+Правка	Edición
+Жирный	Negrita
+Курсив	Cursiva
+Вид	Ver
+Открыть или закрыть чат	Abrir o cerrar el chat
+Отправить	Enviar
+Новая строка	Nueva línea
+Остановить ответ	Detener la respuesta
+Программа	Programa
+Работают в любой раскладке клавиатуры	Funcionan con cualquier distribución de teclado
+Окно и элементы управления	Ventana y controles
+Текст и рисование	Texto y dibujo
+Векторные рисунки	Imágenes vectoriales
+Чтение офисных форматов	Lectura de formatos de Office
+Связь с ИИ и хранение ключей	Conexión con IA y almacén de claves
+Иконки	Iconos
+Логотипы ИИ-сервисов	Logotipos de servicios de IA
+Документы, таблицы, презентации и книги в одном тихом окне	Documentos, hojas de cálculo, presentaciones y libros en una sola ventana tranquila
+Форматы	Formatos
+Из чего сделано	Creado con
+Docs распространяется по лицензии AGPL-3.0: программу можно свободно использовать, изучать и менять. Логотипы сервисов принадлежат их владельцам.	Docs se distribuye con la licencia AGPL-3.0: puedes usarlo, estudiarlo y modificarlo libremente. Los logotipos de los servicios pertenecen a sus propietarios.
+Скопировать сведения о системе	Copiar datos del sistema
+Автосохранение не удалось	Error de autoguardado
+Комикс	Cómic
+Веб-страница	Página web
+Пусто	Vacío
+Такую ссылку Docs не открывает	Docs no abre enlaces como este
+Письмо	Correo
+Блокнот Jupyter	Cuaderno de Jupyter
+Без темы	Sin asunto
+От	De
+Кому	Para
+Копия	Copiar
+Вложения	Archivos adjuntos
+Это не блокнот Jupyter	Esto no es un cuaderno de Jupyter
+[рисунок]	[imagen]
+Открыть ссылку?	¿Abrir el enlace?
+ничего не найдено	no se encontró nada
+Ключ действует, пока Docs открыт: хранилища паролей нет	La clave funciona mientras Docs esté abierto: no hay almacén de contraseñas
+Описания фигур и стилей таблиц	Definiciones de formas y estilos de tabla
+Запрещено	Denegado
+Разрешено до конца чата	Permitido hasta el final del chat
+Разрешено	Permitido
+Всегда	Siempre
+Запретить	Denegar
+%s запустится на этом компьютере в папке проекта и сможет читать её файлы. Текст документа и файлов уйдёт на сервер модели, которую вы там выбрали. Не отправляйте так секретные файлы.	%s se iniciará en este equipo, en la carpeta del proyecto, y podrá leer sus archivos. El texto del documento y de los archivos va al servidor del modelo que elegiste en él. No envíes archivos secretos de esta forma.
+Агент	Agente
+Усилие	Esfuerzo
+Сначала войдите в %s: выполните в терминале команду «%s».	Primero inicia sesión en %s: ejecuta «%s» en una terminal.
+%s неожиданно завершился: %.300s	%s terminó inesperadamente: %.300s
+%s неожиданно завершился	%s terminó inesperadamente
+%s хочет выполнить команду	%s quiere ejecutar un comando
+%s хочет изменить файлы	%s quiere modificar archivos
+%s хочет выйти в интернет	%s quiere usar internet
+%s хочет прочитать файлы	%s quiere leer archivos
+%s хочет использовать инструмент	%s quiere usar una herramienta
+Читает файлы	Leyendo archivos
+Правит файлы	Editando archivos
+Удаляет файлы	Eliminando archivos
+Переносит файлы	Moviendo archivos
+Ищет в проекте	Buscando en el proyecto
+Выполняет команду	Ejecutando un comando
+Смотрит в интернете	Buscando en la web
+Обдумывает	Pensando
+Использует инструмент	Usando una herramienta
+По умолчанию	Predeterminado
+%s просит больше прав	%s pide más permisos
+Модель отказалась отвечать на это.	El modelo se negó a responder.
+Ответ оборван: достигнут предел длины.	La respuesta se cortó: se alcanzó el límite de longitud.
+%s не отвечает	%s no responde
+Программа «%s» не найдена на этом компьютере	No se encontró el programa «%s» en este equipo
+Этой модели больше нет бесплатно (HTTP 404). Docs не переключается на платную: выберите другую модель с «:free».	Este modelo ya no es gratuito (HTTP 404). Docs no cambia al de pago: elige otro modelo que termine en «:free».
+Своя программа	Mi programa
+Программы с агентами	Programas con agentes
+Установлен на этом компьютере	Instalados en este equipo
+Другая программа	Otro programa
+opencode, Codex, Claude Code и другие: сеанс откроется в корне проекта, а общаться вы будете здесь	opencode, Codex, Claude Code y otros: la sesión se abre en la raíz del proyecto y hablas con ella aquí
+Запускаются у вас, но текст отправляют на сервер своей модели.	Se ejecutan en tu equipo, pero envían el texto al servidor de su modelo.
+Программа сможет без спроса менять файлы проекта и выполнять команды. Текст документов уйдёт на сервер выбранной в ней модели.	El programa podrá modificar archivos del proyecto y ejecutar comandos sin preguntar. El texto de los documentos va al servidor del modelo elegido en él.
+Программа работает на этом компьютере, но текст документов отправляет на сервер выбранной в ней модели.	El programa se ejecuta en este equipo, pero envía el texto de los documentos al servidor del modelo elegido en él.
+Готово к работе: %s	Listo: %s
+Запускаю и спрашиваю, что она умеет…	Iniciándolo y preguntando qué sabe hacer…
+Как в программе	Según el programa
+Кем программа работает: сборка, план или ваши агенты	El rol en el que trabaja: compilar, planificar o tus propios agentes
+Больше усилий, лучше ответ и дольше ждать	Más esfuerzo da mejores respuestas y esperas más largas
+Только читает файлы проекта. Команды и изменения запрещены.	Solo lee archivos del proyecto. Los comandos y los cambios están prohibidos.
+Читает сама, остальное спрашивает в чате.	Lee por sí mismo y pregunta en el chat por todo lo demás.
+Меняет файлы проекта и выполняет команды без вопросов.	Modifica archivos del proyecto y ejecuta comandos sin preguntar.
+Корень проекта, в котором лежит документ	La raíz del proyecto en el que está el documento
+Рабочая папка	Carpeta de trabajo
+Команда запуска	Comando de inicio
+Подойдёт любая программа, которая понимает Agent Client Protocol (ACP)	Sirve cualquier programa que hable el Agent Client Protocol (ACP)
+Что ей можно	Qué puede hacer
+Читать	Leer
+Спрашивать	Preguntar
+Всё самой	Todo
+Доступ к проекту	Acceso al proyecto
+Где открывать сеанс	Dónde abrir la sesión
+Её другие подключения	Sus otras conexiones
+Почта, мессенджеры, GitHub и всё, что к ней подключено. Документ с чужим текстом мог бы ими воспользоваться.	Correo, mensajería, GitHub y todo lo demás que tenga conectado. Un documento con texto ajeno podría aprovecharlas.
+Оставлять чаты в её истории	Conservar los chats en su historial
+Иначе сеанс удаляется вместе с чатом	Si no, la sesión se elimina junto con el chat
+Язык, запуск и сохранение	Idioma, inicio y guardado
+Как открываются файлы и с какого места	Cómo se abren los archivos y dónde continúa la lectura
+Что Docs помнит и что покидает компьютер	Qué recuerda Docs y qué sale de este equipo
+Читаю документы папки: %d из %d	Leyendo la carpeta: %d de %d
+Ищу в папке	Buscando en la carpeta
+Открываю «%s»	Abriendo «%s»
+Ищу в папке «%s»	Buscando «%s» en la carpeta
+Смотрю, что в папке	Examinando la carpeta
+Читаю «%s»	Leyendo «%s»
+Этого документа больше нет на прежнем месте	Este documento ya no está donde estaba
+модели, с которой работает %s	del modelo que usa %s
+Искать ответы в папке «%s»?	¿Buscar respuestas en la carpeta «%s»?
+Файлы читает и просматривает сам Docs на этом компьютере. Но отрывки, из которых складывается ответ, уйдут на сервер %s. Если в папке есть секретные документы, выберите другую.	Docs lee y busca por sí mismo en los archivos de este equipo. Pero los fragmentos con los que se arma una respuesta van al servidor %s. Si la carpeta tiene documentos secretos, elige otra.
+Папка для поиска	Carpeta de búsqueda
+Где искать ответы	Dónde buscar respuestas
+Только открытый документ	Solo el documento abierto
+Без папки	Sin carpeta
+Другая папка…	Otra carpeta…
+Прочитано %d из %d	%d de %d leídos
+Привет, я Листик	Hola, soy Hojita
+Спросите сразу обо всех документах папки «%s»	Pregunta a la vez sobre todos los documentos de la carpeta «%s»
+Найди ответ в папке документов	Encontrar una respuesta en una carpeta de documentos
+Какие документы здесь лежат и о чём они?	¿Qué documentos hay aquí y de qué tratan?
+Где в этих документах говорится о сроках?	¿Dónde mencionan estos documentos los plazos?
+Собери все суммы из документов в одну таблицу	Reúne todos los importes de los documentos en una tabla
+Листик	Hojita
+Листик складывается из пикселей. Открытие файла это не задерживает	Hojita está hecha de píxeles. Nunca retrasa la apertura de un archivo
+Реакции Листика	Reacciones de Hojita
+Выглядывает и радуется, когда документ сохранён	Se asoma y se alegra cuando se guarda un documento
+Тексты папок для поиска ИИ	Textos de la carpeta para la búsqueda con IA
+Чем помочь?	¿En qué puedo ayudarte?
+Помощник	Asistente
+Подключено. Помощник открывается звездой в верхней панели или Alt+A.	Conectado. Abre el asistente con la estrella de la barra superior o con Alt+A.
+ИИ в программе	IA en el programa
+Если выключить, из Docs исчезнут чат и все кнопки ИИ. Подключения сохранятся.	Si se desactiva, el chat y todos los botones de IA desaparecen de Docs. Tus conexiones se conservan.
+Косметика	Adornos
+Пиксельное оформление	Pixel art
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий чёрный вид, а у ИИ будет звезда.	La oficina de la pantalla de inicio, Hojita, la pantalla de bienvenida y las figuras. Si se desactiva, queda un aspecto negro sencillo y la IA muestra una estrella.
+Праздничное настроение	Ambiente festivo
+Docs не собирает статистику и никуда не отправляет документы.	Docs no recopila estadísticas ni envía tus documentos a ningún sitio.
+Перезапустить	Reiniciar
+Позже	Más tarde
+Перезапустить Docs?	¿Reiniciar Docs?
+Изменение вступит в силу после перезапуска. Открытые документы откроются снова.	El cambio se aplica tras reiniciar. Los documentos abiertos se volverán a abrir.
+Изменится при следующем запуске	Se aplica en el próximo inicio
+Тёмная	Oscuro
+Полночь	Medianoche
+Кофе	Café
+Светлая	Claro
+Бумага	Papel
+Лёд	Hielo
+Контраст	Contraste
+Всё меняется сразу. Документы при сохранении остаются прежними.	Todo cambia a la vez. Los documentos guardados se quedan como están.
+Тема	Tema
+Одна	Uno
+Как в системе	Como el sistema
+День и ночь	Día y noche
+Когда менять	Cuándo cambiar
+«Как в системе» и «День и ночь» берут одну светлую и одну тёмную тему: отметьте обе. Ночь наступает с заходом солнца.	«Como el sistema» y «Día y noche» usan un tema claro y uno oscuro: elige ambos. La noche empieza al ponerse el sol.
+Акцент	Color de énfasis
+Кнопки, переключатели и выбранное	Botones, interruptores y lo seleccionado
+Размер и шрифт	Tamaño y fuente
+Масштаб интерфейса	Escala de la interfaz
+Кнопки, значки и текст вместе	Botones, iconos y texto a la vez
+Размер текста	Tamaño del texto
+Только надписи меню, панелей и настроек	Solo las palabras de menús, paneles y ajustes
+Шрифт интерфейса	Fuente de la interfaz
+Показаны шрифты, где есть русские и английские буквы	Lista las fuentes que tienen letras rusas e inglesas
+Плотно	Compacta
+Просторно	Espaciosa
+Плотность	Densidad
+Отступы вокруг кнопок и строк	Espacio alrededor de botones y filas
+Чтение	Lectura
+Белые	Blanco
+Тёплые	Cálido
+Сепия	Sepia
+Цвет страниц	Color de página
+Для PDF, DjVu и книг. Файл не меняется.	Para PDF, DjVu y libros. El archivo no cambia.
+Светлый текст на тёмном для PDF, DjVu и книг. Файл не меняется.	Texto claro sobre oscuro para PDF, DjVu y libros. El archivo no cambia.
+Шрифт заметок	Fuente de las notas
+Markdown и простой текст	Markdown y texto sin formato
+Шрифт кода	Fuente de código
+Исходный текст и блоки кода	Texto fuente y bloques de código
+Размер текста заметок	Tamaño del texto de las notas
+Узкая	Estrecho
+Обычная	Normal
+Широкая	Ancho
+Во всё окно	Ventana completa
+Расстояние между строками	Interlineado
+Ширина колонки	Ancho de columna
+Окно	Ventana
+Вернуть	Restablecer
+Исходный вид	Aspecto original
+Найти шрифт	Buscar una fuente
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий вид, а у ИИ будет звезда.	La oficina de la pantalla de inicio, Hojita, la pantalla de bienvenida y las figuras. Si se desactiva, queda un aspecto sencillo y la IA muestra una estrella.
+Погода и время за окном	El tiempo y la hora de fuera
+Настоящая погода и свет вашего города. Раз в 15 минут Docs узнаёт погоду у Open-Meteo: передаётся только примерное место города.	El tiempo real y la luz de tu ciudad. Cada 15 minutos Docs consulta a Open-Meteo el tiempo y no envía más que la posición aproximada de la ciudad.
+Город	Ciudad
+По нему идут рассвет, закат и погода	La salida y la puesta del sol y el tiempo dependen de ella
+Температура	Temperatura
+Маленькие цифры в углу окна	Cifras pequeñas en la esquina de la ventana
+По часовому поясу компьютера	Según la zona horaria de este equipo
+Нет связи. Проверьте интернет и попробуйте ещё раз.	Sin conexión. Revisa internet e inténtalo de nuevo.
+Такого города не нашлось. Проверьте, как он написан.	No se encontró esa ciudad. Revisa la ortografía.
+Ищу…	Buscando…
+Название города	Nombre de la ciudad
+Какой город за окном?	¿Qué ciudad hay fuera?
+Погода и города, по данным GeoNames	El tiempo, y ciudades de GeoNames
+Для погоды за окном сервис Open-Meteo получает примерное место выбранного города, раз в 15 минут, пока открыта главная. Выключается в разделе «Внешний вид».	Para el tiempo de fuera, el servicio Open-Meteo recibe la posición aproximada de la ciudad elegida cada 15 minutos mientras la pantalla de inicio está abierta. Puedes desactivarlo en Apariencia.
+Нет	Desactivado
+Выбрать	Elegir
+%.2f × %.2f дюйма	%.2f × %.2f in
+24 часа	24 horas
+12 часов	12 horas
+По языку	Según el idioma
+Миллиметры	Milímetros
+Дюймы	Pulgadas
+Время	Hora
+20:41 или 8:41 PM	20:41 o 8:41 PM
+В списке недавних, строке состояния и правках	En la lista de recientes, la barra de estado y el control de cambios
+Размер страниц	Tamaño de página
+Для страниц не из ряда A3, A4, A5, Letter, Legal	Para páginas distintas de A3, A4, A5, Carta y Legal
+Сколько показывать	Cuántos mostrar
+Хеллоуин с 24 октября по 2 ноября и Новый год с 15 декабря по 14 января	Halloween del 24 de octubre al 2 de noviembre y Año Nuevo del 15 de diciembre al 14 de enero
+Жизнь за окном	Vida exterior
+Самолёты, воздушные шары, птицы на подоконнике, листопад и светлячки	Aviones, globos, pájaros en el alféizar, hojas que caen y luciérnagas
+Спокойный	Tranquilo
+Обычный	Normal
+Непоседа	Inquieto
+Характер Листика	Carácter de Hojita
+Как часто он находит себе занятие	Con qué frecuencia encuentra algo que hacer
+Сотни	Centenas
+Тысячи	Millares
+Десятки тысяч	Decenas de millar
+Сотни тысяч	Centenas de millar
+Миллионы	Millones
+Десятки миллионов	Decenas de millón
+Сотни миллионов	Centenas de millón
+Миллиарды	Miles de millones
+Триллионы	Billones
+В диаграмме нет области построения	El gráfico no tiene área de trazado
+Нет данных для диаграммы	No hay datos para este gráfico
+Увеличение	Aumento
+Уменьшение	Disminución
+Итог	Total
+Повреждённая диаграмма	Gráfico dañado
+Название оси	Título del eje
+Ряд%d	Serie%d
+Линейная	Lineal
+Экспоненциальная	Exponencial
+Логарифмическая	Logarítmica
+Степенная	Potencial
+Полиномиальная	Polinómica
+Линейный фильтр	Media móvil
+Название диаграммы	Título del gráfico
+январь	Enero
+февраль	Febrero
+март	Marzo
+апрель	Abril
+май	Mayo
+июнь	Junio
+июль	Julio
+август	Agosto
+сентябрь	Septiembre
+октябрь	Octubre
+ноябрь	Noviembre
+декабрь	Diciembre
+января	enero
+февраля	febrero
+марта	marzo
+апреля	abril
+мая	mayo
+июня	junio
+июля	julio
+августа	agosto
+сентября	septiembre
+октября	octubre
+ноября	noviembre
+декабря	diciembre
+янв	ene
+фев	feb
+мар	mar
+апр	abr
+июн	jun
+июл	jul
+авг	ago
+сен	sep
+окт	oct
+ноя	nov
+дек	dic
+воскресенье	Domingo
+понедельник	Lunes
+вторник	Martes
+среда	Miércoles
+четверг	Jueves
+пятница	Viernes
+суббота	Sábado
+Вс	Dom
+Пн	Lun
+Вт	Mar
+Ср	Mié
+Чт	Jue
+Пт	Vie
+Сб	Sáb
+Накопленный процент	Porcentaje acumulado
+Этот вид диаграммы не поддерживается	Este tipo de gráfico no es compatible
+Названия регионов не найдены на карте	No se encontraron los nombres de regiones en el mapa
+Выделить	Seleccionar
+Маркер	Resaltador
+Перо	Lápiz
+Текст	Texto
+Ластик	Borrador
+Удалить	Eliminar
+Поворот	Girar
+Нельзя удалить единственную страницу	No puedes eliminar la única página
+Удалить страницу	Eliminar página
+Страница удалена	Página eliminada
+Здесь нет пометок	Aquí no hay anotaciones
+Проведите по тексту	Arrastra sobre el texto
+Нельзя заменить файл	No se pudo reemplazar el archivo
+Ошибка записи PDF	No se pudo escribir el PDF
+Тонкое	Fino
+Среднее	Medio
+Толстое	Grueso
+Повернуть	Girar
+только что	ahora mismo
+%d мин назад	hace %d min
+сегодня, %s	hoy, %s
+вчера, %s	ayer, %s
+Убрать из недавних	Quitar de recientes
+Документы, таблицы, презентации и книги	Documentos, hojas de cálculo, presentaciones y libros
+Открыть файл	Abrir archivo
+Создать	Crear
+Документ	Documento
+Таблица	Hoja de cálculo
+Презентация	Presentación
+Заметка	Nota
+Недавние	Recientes
+Скопировано	Copiado
+%.0f × %.0f мм	%.0f × %.0f mm
+Этот формат нельзя сохранить	Este formato no se puede guardar
+Страницы	Páginas
+Содержание	Esquema
+Документ защищён паролем	Este documento está protegido con contraseña
+%s  ·  ещё не сохранён	%s  ·  aún sin guardar
+Сохранить изменения в «%s»?	¿Guardar los cambios de «%s»?
+Сохранить	Guardar
+Не сохранять	No guardar
+Отмена	Cancelar
+Если не сохранить, изменения будут потеряны.	Si no los guardas, se perderán los cambios.
+Не удалось открыть «%s»	No se pudo abrir «%s»
+Этот формат не поддерживается.	Este formato no es compatible.
+Новый документ	Documento sin título
+Новая таблица	Hoja de cálculo sin título
+Новая презентация	Presentación sin título
+Новая заметка	Nota sin título
+Все документы	Todos los documentos
+Все файлы	Todos los archivos
+Открыть документ	Abrir documento
+Открыть	Abrir
+Сохранить как	Guardar como
+Сохранено	Guardado
+Не удалось сохранить	No se pudo guardar
+Не найдено	Sin resultados
+Режим правки	Modo de edición
+Отменить	Deshacer
+Повторить	Rehacer
+Найти	Buscar
+Следующее совпадение	Siguiente coincidencia
+Полный экран	Pantalla completa
+Увеличить	Acercar
+Уменьшить	Alejar
+Реальный размер	Tamaño real
+По размеру окна	Ajustar a la ventana
+Соседний файл	Archivo anterior / siguiente
+На главную	Pantalla de inicio
+Закрыть окно	Cerrar ventana
+Понятно	Entendido
+Горячие клавиши	Atajos de teclado
+Версия %s	Versión %s
+Построено на GTK, MuPDF, DjVuLibre и Pango.\nЛицензия AGPL-3.0. Иконки — Tabler (MIT).	Creado con GTK, MuPDF, DjVuLibre y Pango.\nLicencia AGPL-3.0. Iconos de Tabler (MIT).
+Закрыть	Cerrar
+О программе	Acerca de Docs
+Настройки	Ajustes
+Язык	Idioma
+Готово	Listo
+Открыть…	Abrir…
+Сохранить как…	Guardar como…
+Показать в папке	Mostrar en la carpeta
+Открыть в другой программе	Abrir con otra aplicación
+Найти в документе	Buscar en el documento
+Открыть другой файл	Abrir otro archivo
+Отпустите, чтобы открыть	Suelta para abrir
+Нет цвета	Sin color
+Не удалось открыть архив: %s	No se pudo abrir el archivo comprimido: %s
+Файл повреждён или это не документ	El archivo está dañado o no es un documento
+Ошибка записи: %s	Error de escritura: %s
+Нельзя записать файл: %s	No se pudo escribir el archivo: %s
+Нельзя заменить файл %s	No se pudo reemplazar el archivo %s
+Для этого формата нужен LibreOffice	Este formato necesita LibreOffice
+Файл не найден	Archivo no encontrado
+LibreOffice не смог преобразовать файл	LibreOffice no pudo convertir el archivo
+Б	B
+КБ	KB
+МБ	MB
+ГБ	GB
+ТБ	TB
+Файл DjVu повреждён	El archivo DjVu está dañado
+Документ DjVu	Documento DjVu
+В документе нет страниц	El documento no tiene páginas
+Ссылка	Enlace
+текст ссылки	texto del enlace
+| Столбец 1 | Столбец 2 | Столбец 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n	| Columna 1 | Columna 2 | Columna 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n
+Строка %d, столбец %d  ·  %s  ·  %s	Línea %d, columna %d  ·  %s  ·  %s
+%d %s  ·  ≈ %d мин чтения	%d %s  ·  ≈ %d min de lectura
+Обычный текст	Texto normal
+Заголовок 1	Título 1
+Заголовок 2	Título 2
+Заголовок 3	Título 3
+Просмотр	Vista previa
+Перенос строк	Ajuste de línea
+Моноширинный	Monoespaciada
+Файл слишком большой для текстового режима (%s)	El archivo es demasiado grande para el modo de texto (%s)
+Документ Markdown	Documento Markdown
+Текстовый файл	Archivo de texto
+PDF документ	Documento PDF
+Книга EPUB	Libro EPUB
+Книга FB2	Libro FB2
+Книга MOBI	Libro MOBI
+Документ XPS	Documento XPS
+Комикс CBZ	Cómic CBZ
+MuPDF не запустился	No se pudo iniciar MuPDF
+Файл повреждён или формат не распознан (%s)	El archivo está dañado o no se reconoció su formato (%s)
+Часть оформления не сохранится	Parte del contenido no se guardará
+Пароль	Contraseña
+Пароль не подходит. Проверьте раскладку и Caps Lock.	La contraseña no es correcta. Revisa la distribución del teclado y las mayúsculas.
+Проверяю пароль…	Comprobando la contraseña…
+Без пароля документ не открыть.	El documento no se puede abrir sin su contraseña.
+Пароли не совпадают	Las contraseñas no coinciden
+Сменить	Cambiar
+Установить	Establecer
+Убрать пароль	Quitar contraseña
+«%s» открывается только с паролем. Изменения начнут действовать после сохранения.	«%s» solo se abre con contraseña. Los cambios se aplican al guardar.
+«%s» будет открываться только с паролем. Он начнёт действовать после сохранения.	«%s» solo se abrirá con contraseña. Se aplica al guardar.
+Защитить документ паролем	Proteger el documento con contraseña
+Новый пароль	Contraseña nueva
+Пароль ещё раз	Repite la contraseña
+Запишите пароль в надёжном месте. Если его забыть, документ не откроет никто: восстановить пароль нельзя.	Apunta la contraseña en un lugar seguro. Si la olvidas, nadie podrá abrir el documento: una contraseña no se puede recuperar.
+Пароль не подходит	La contraseña no es correcta
+Защищённый файл повреждён	El archivo protegido está dañado
+Такая защита не поддерживается: %s	Esta protección no es compatible: %s
+Файл слишком большой, чтобы защитить его паролем	El archivo es demasiado grande para protegerlo con contraseña
+Не удалось зашифровать файл	No se pudo cifrar el archivo
+Не хватает памяти	No hay suficiente memoria
+«%s» защищён паролем	«%s» está protegido con contraseña
+У формата .%s нет защиты паролем: такой файл откроет любой.	El formato .%s no admite protección con contraseña: cualquiera puede abrir un archivo así.
+Сохранить без пароля	Guardar sin contraseña
+Сохранить без пароля?	¿Guardar sin contraseña?
+Пароль начнёт действовать после сохранения	La contraseña se aplica al guardar
+Пароль исчезнет после сохранения	La contraseña se quitará al guardar
+Пароль…	Contraseña…
+Ввести пароль	Introduce la contraseña
+Двоичная книга Excel	Libro binario de Excel
+Не хватает памяти, чтобы открыть книгу	No hay suficiente memoria para abrir el libro
+листы макросов (останутся значения)	hojas de macros (se conservan sus valores)
+сводные таблицы (останутся значения)	tablas dinámicas (se conservan sus valores)
+спарклайны, срезы, элементы управления и подключения к данным	minigráficos, segmentaciones, controles y conexiones de datos
+В файл .xlsx не попадут: %s. Исходная книга .xlsb останется как есть.	El archivo .xlsx no contendrá: %s. El libro .xlsb original no se modifica.
+Docs неожиданно закрылся	Docs se cerró inesperadamente
+«Дом» и «дом» станут разными словами	«Casa» y «casa» se consideran palabras distintas
+«кот» не найдётся внутри «который»	«gato» no se encuentra dentro de «categoría»
+Белый экран	Pantalla en blanco
+В новый файл	En un archivo nuevo
+В прошлый раз программа сломалась и закрылась. Можно работать дальше.	La última vez el programa falló y se cerró. Puedes seguir trabajando.
+В прошлый раз программа сломалась и закрылась. Он уже приходит в себя, можно работать дальше.	La última vez el programa falló y se cerró. Ya se está recuperando, puedes seguir trabajando.
+Ведите по тексту	Arrastra sobre el texto
+Видео или звук	Vídeo o sonido
+Включает панель с инструментами	Muestra la barra de herramientas
+Вперёд	Adelante
+Время с нуля	Reiniciar el temporizador
+Все листы	Todas las hojas
+Выбор	Selección
+Выделение цветом	Resaltado
+Выйти из полного экрана	Salir de pantalla completa
+Выше	Arriba
+Длинный текст займёт несколько строк ячейки	Un texto largo ocupa varias líneas de la celda
+Закончить показ	Finalizar la presentación
+Закрепить	Inmovilizar
+Заливка	Relleno
+Замена	Reemplazar
+Заметки крупнее	Notas más grandes
+Заметки мельче	Notas más pequeñas
+Заметки, время и следующий слайд	Notas, hora y la siguiente diapositiva
+Зачёркнутый	Tachado
+Изменения видны другим, их можно принять или отклонить	Los demás ven los cambios y pueden aceptarlos o rechazarlos
+Искать в папке	Buscar en la carpeta
+Картинка	Imagen
+Картинка, рисунок или имя	Una imagen, un dibujo o tu nombre
+Код	Código
+Копия слайда	Duplicar diapositiva
+Листик прочитает все документы рядом	Hojita lee todos los documentos que hay junto a este
+Листик упал в обморок	A Hojita le ha dado un desmayo
+Межстрочный интервал	Interlineado
+Меню	Menú
+Надпись	Cuadro de texto
+Назад	Atrás
+Название, клавиша и пара слов, когда курсор задержался на кнопке	El nombre, la tecla y unas palabras cuando el puntero se detiene sobre un botón
+Несохранённое цело: %d %s. Ждёт на главной.	Tu trabajo sin guardar está a salvo: %d %s. Te espera en la pantalla de inicio.
+Ниже	Abajo
+Новый лист	Hoja nueva
+Новый чат	Chat nuevo
+Нумерованный список	Lista numerada
+Обновить	Actualizar
+Ответить ещё раз	Responder de nuevo
+Открыть в браузере	Abrir en el navegador
+Отчёт никуда не отправлен. В нём нет документов, их имён и вашего текста.	El informe no se envió a ningún sitio. No contiene documentos, nombres de archivo ni nada de lo que escribiste.
+Отчёт скопирован	Informe copiado
+Перенос текста	Ajustar texto
+Переставить, повернуть, добавить, разделить	Reordenar, girar, añadir, dividir
+Переходы и появление объектов	Transiciones y cómo aparecen los objetos
+Печать, сохранение в PDF, пароль, настройки	Imprimir, guardar como PDF, contraseña, ajustes
+По левому краю	Alinear a la izquierda
+По правому краю	Alinear a la derecha
+По центру	Centrar
+Повернуть влево	Girar a la izquierda
+Повернуть вправо	Girar a la derecha
+Подсказки у кнопок	Sugerencias de botones
+Подчёркнутый	Subrayado
+Показать введённое	Mostrar lo que se escribe
+Показывает только нужные строки	Muestra solo las filas que necesitas
+Поля формы	Campos de formulario
+Поменять экраны местами	Intercambiar las pantallas
+После этого скан можно искать и копировать	Después se podrá buscar y copiar en el escaneo
+Посмотреть	Vista previa
+Предлагать правки	Sugerir cambios
+Предыдущий файл	Archivo anterior
+Прикрепить	Adjuntar
+Примечание внизу страницы	Una nota al pie de la página
+Продолжить	Continuar
+Продолжить работу	Seguir trabajando
+Процессы, циклы, иерархии	Procesos, ciclos, jerarquías
+Прошлые чаты	Chats anteriores
+Разделитель	Separador
+Разделить	Dividir
+Разрыв страницы	Salto de página
+Раньше	Antes
+Распознать текст	Reconocer texto
+Рисуйте прямо на странице	Dibuja directamente en la página
+Скопировать отчёт	Copiar el informe
+Скрыть	Ocultar
+Следующий файл	Archivo siguiente
+Соседний документ в той же папке	El documento vecino de esta carpeta
+Список дел	Lista de tareas
+Список с точками	Lista con viñetas
+Страницы из другого PDF или картинки	Páginas de otro PDF o imágenes
+Страницы, слайды и оглавление	Páginas, diapositivas e índice
+Строится по выделенным ячейкам	Se crea con las celdas seleccionadas
+Текст останется, стиль станет обычным	El texto se queda, el estilo pasa a normal
+Только целые слова	Palabras completas
+Убрать оформление	Borrar formato
+Увеличить отступ	Aumentar sangría
+Уменьшить отступ	Disminuir sangría
+Учитывать регистр	Coincidir mayúsculas y minúsculas
+Фильтр	Filtro
+Фон слайда	Fondo de diapositiva
+Цитата	Cita
+Что внутри отчёта	Qué contiene el informe
+Шапка таблицы остаётся на месте при прокрутке	El encabezado de la tabla se queda fijo al desplazarte
+Щёлкните пометку, чтобы изменить её	Haz clic en una marca para cambiarla
+Щёлкните там, где её оставить	Haz clic donde quieras dejarla
+Щёлкните там, где нужен текст	Haz clic donde debe ir el texto
+Язык программы	Idioma del programa
+Подпись	Firma
+Не открывать	No abrir
+Всё равно открыть	Abrir de todos modos
+Этот файл опасно открывать	No es seguro abrir este archivo
+Docs проверил его отдельно от всего, и проверка сломалась. Так бывает у повреждённых файлов и у тех, что сделаны, чтобы навредить.	Docs lo comprobó aparte de todo lo demás y la comprobación falló. Esto ocurre con archivos dañados y con archivos creados para hacer daño.
+Защита	Protección
+Проверять незнакомые файлы	Comprobar archivos desconocidos
+Новый файл сначала открывается отдельно: без сети и без доступа к вашим документам	Un archivo nuevo se abre primero aislado: sin red y sin acceso a tus documentos
+Файл слишком большой для формата ODS	El archivo es demasiado grande para el formato ODS
+Не удалось разобрать исходный файл	No se puede analizar el archivo original
+Не удалось собрать файл ODS из исходного	No se puede construir el archivo ODS a partir del original
+цифровая подпись	firma digital
+журнал изменений	control de cambios
+диаграммы (станут картинками)	gráficos (se convertirán en imágenes)
+оформление таблиц	estilos de tabla
+часть условий фильтра	algunas condiciones de filtro
+Файл повреждён: в нём нет таблиц (content.xml)	El archivo está dañado: no contiene tablas (content.xml)
+Файл повреждён: не удалось прочитать таблицы	El archivo está dañado: no se pueden leer sus tablas
+макросы	macros
+диаграммы	gráficos
+листы-диаграммы	hojas de gráfico
+сводные таблицы	tablas dinámicas
+элементы управления	controles de formulario
+вложенные объекты	objetos incrustados
+часть фигур	algunas formas
+часть изображений	algunas imágenes
+часть формул (останутся значения)	algunas fórmulas (se conservan sus valores)
+ссылки на другие файлы	vínculos a otros archivos
+шкалы и значки условного форматирования	escalas de color e iconos del formato condicional
+строки после 65536-й и столбцы после IV	filas posteriores a la 65536 y columnas posteriores a IV
+сценарии	escenarios
+внешние запросы	consultas externas
+представления листов	vistas de hoja
+часть проверок данных	algunas reglas de validación de datos
+Автоматический	Automático
+Число	Número
+Процент	Porcentaje
+Валюта	Moneda
+Дата	Fecha
+Другой	Otro
+%s · Сумма: %s · Среднее: %s · Количество: %ld	%s · Suma: %s · Promedio: %s · Recuento: %ld
+%s · Количество: %ld	%s · Recuento: %ld
+Нельзя изменить часть массива	No puedes cambiar parte de una matriz
+Значение не соответствует правилу проверки данных	El valor no cumple la regla de validación de datos
+Вырезано	Cortado
+Нельзя сортировать диапазон с объединёнными ячейками	No se puede ordenar un rango con celdas combinadas
+Фильтр доступен в режиме редактирования	Activa la edición para usar el filtro
+Место, на которое ведёт ссылка, не найдено	No se encontró el lugar al que apunta este enlace
+Открыть файл по ссылке?	¿Abrir el archivo vinculado?
+Ссылка такого вида не открывается	Los enlaces de este tipo no se pueden abrir
+Не удалось открыть ссылку	No se pudo abrir el enlace
+Адрес ссылки	Dirección del enlace
+Не удалось загрузить лист	No se pudo cargar la hoja
+Копировать	Copiar
+Вырезать	Cortar
+Вставить	Pegar
+Очистить	Borrar
+Открыть ссылку	Abrir enlace
+Изменить ссылку	Editar enlace
+Вставить ссылку	Insertar enlace
+Создать фильтр	Crear un filtro
+Убрать фильтр	Quitar filtro
+Вставить строку выше	Insertar fila arriba
+Вставить столбец слева	Insertar columna a la izquierda
+Удалить строку	Eliminar fila
+Удалить столбец	Eliminar columna
+Сортировать А → Я	Ordenar A → Z
+Сортировать Я → А	Ordenar Z → A
+Сортировать от А до Я	Ordenar de A a Z
+Сортировать от Я до А	Ordenar de Z a A
+Сохранение в формат .%s не поддерживается — выберите .xlsx	No se admite guardar como .%s. Elige .xlsx
+Таблица Excel	Hoja de cálculo de Excel
+Таблица Excel 97–2003	Hoja de cálculo de Excel 97–2003
+Таблица OpenDocument	Hoja de cálculo OpenDocument
+Таблица TSV	Tabla TSV
+Таблица CSV	Tabla CSV
+Диаграмма этого типа не поддерживается	Este tipo de gráfico no es compatible
+Рисунок EMF/WMF	Imagen EMF/WMF
+Рисунок	Imagen
+Рисунок %d	Imagen %d
+Без условия	Sin condición
+Содержит	Contiene
+Не содержит	No contiene
+Начинается с	Empieza por
+Заканчивается на	Termina en
+Равно	Igual a
+Не равно	Distinto de
+Больше	Mayor que
+Больше или равно	Mayor o igual que
+Меньше	Menor que
+Меньше или равно	Menor o igual que
+(Пустые)	(Vacías)
+Показано %d из %d — уточните поиск	Se muestran %d de %d. Acota la búsqueda
+Значение	Valor
+Поиск значений	Buscar valores
+Выбрать все	Seleccionar todo
+Сбросить	Restablecer
+Применить	Aplicar
+Столбец%u	Columna%u
+Столбец%d	Columna%d
+Лист1	Hoja1
+Лист%u	Hoja%u
+Не удалось открыть файл: %s	No se pudo abrir el archivo: %s
+Это не файл Excel 97–2003 (повреждён или другой формат)	No es un archivo de Excel 97–2003 (está dañado o es de otro formato)
+Это не файл Excel 97–2003	No es un archivo de Excel 97–2003
+В файле нет книги Excel	El archivo no contiene ningún libro de Excel
+Не удалось прочитать книгу Excel	No se pudo leer el libro de Excel
+Файлы Excel 2.x–4.x не поддерживаются	Los archivos de Excel 2.x–4.x no son compatibles
+Файл защищён паролем	El archivo está protegido con contraseña
+Ошибка записи файла	No se pudo escribir el archivo
+Лист «%s» не найден в файле	No se encontró la hoja «%s» en el archivo
+Это не таблица Excel или файл повреждён	No es una hoja de cálculo de Excel o el archivo está dañado
+Файл повреждён: не читается workbook.xml	El archivo está dañado: no se puede leer workbook.xml
+В книге нет листов	El libro no tiene hojas
+Этот формат не сохранил: %s	No se conserva en este formato: %s
+рисунки внутри ячеек	imágenes en celdas
+таблицы данных «что если» (останутся значения)	tablas de datos de análisis de hipótesis (se conservan los valores)
+связанные типы данных в ячейках	tipos de datos vinculados en celdas
+жирный	negrita
+не жирный	sin negrita
+курсив	cursiva
+без курсива	sin cursiva
+подчёркнутый	subrayado
+без подчёркивания	sin subrayado
+зачёркнутый	tachado
+без зачёркивания	sin tachado
+перенос по словам	ajustar texto
+без переноса	sin ajuste
+размер %g	tamaño %g
+нет	ninguno
+цвет текста	color de texto
+заливка	relleno
+по левому краю	alineado a la izquierda
+по центру	centrado
+по правому краю	alineado a la derecha
+по ширине	justificado
+обычное выравнивание	alineación predeterminada
+формат %s	formato %s
+обычный	general
+ширина по содержимому	ancho ajustado al contenido
+ширина %g	ancho %g
+новый лист	hoja nueva
+сортировка: %s	ordenar: %s
+вставить строк: %d	insertar filas: %d
+вставить столбцов: %d	insertar columnas: %d
+удалить строк: %d	eliminar filas: %d
+удалить столбцов: %d	eliminar columnas: %d
+обычное оформление	formato predeterminado
+… и ещё ячеек: %d	… y %d celdas más
+Линия	Línea
+Фигура	Forma
+Фигура с текстом	Forma con texto
+Изображение	Imagen
+Изображения	Imágenes
+Вставить изображение	Insertar imagen
+Вставить рисунок	Insertar dibujo
+Не удалось открыть изображение	No se pudo abrir la imagen
+Изменить текст	Editar texto
+Дублировать	Duplicar
+На передний план	Traer al frente
+На задний план	Enviar al fondo
+Вставить строку ниже	Insertar fila debajo
+Вставить столбец справа	Insertar columna a la derecha
+Прямоугольник	Rectángulo
+Скруглённый прямоугольник	Rectángulo redondeado
+Эллипс	Elipse
+Треугольник	Triángulo
+Стрелка	Flecha
+Новый слайд	Diapositiva nueva
+Переместить вверх	Subir
+Переместить вниз	Bajar
+Удалить слайд	Eliminar diapositiva
+ · %s %.0f × %.0f пт	 · %s %.0f × %.0f pt
+Слайд %d из %d · %s%s	Diapositiva %d de %d · %s%s
+Слайд %d из %d%s	Diapositiva %d de %d%s
+Заметки докладчика	Notas del orador
+Нажмите, чтобы добавить заголовок	Haz clic para añadir un título
+Нажмите, чтобы добавить подзаголовок	Haz clic para añadir un subtítulo
+Нажмите, чтобы добавить текст	Haz clic para añadir texto
+Сохранять можно только в формате .pptx	Las presentaciones solo se pueden guardar como .pptx
+Сохранение доступно только для .pptx	Solo se puede guardar en archivos .pptx
+Презентация PowerPoint	Presentación de PowerPoint
+Презентация OpenDocument	Presentación de OpenDocument
+Презентация PowerPoint 97–2003	Presentación de PowerPoint 97–2003
+Это не презентация PowerPoint	No es una presentación de PowerPoint
+Презентация защищена паролем	Esta presentación está protegida con contraseña
+Старый формат .ppt: показаны текст, фигуры и рисунки без оформления. Установите LibreOffice для точного отображения.	Archivo .ppt antiguo: el texto, las formas y las imágenes se muestran sin el formato completo. Instala LibreOffice para verlo con precisión.
+Старый формат .ppt: показан только текст слайдов. Установите LibreOffice для точного отображения.	Archivo .ppt antiguo: solo se muestra el texto de las diapositivas. Instala LibreOffice para verlo con precisión.
+Повреждённый слайд: %s	Diapositiva dañada: %s
+Повреждённый пакет презентации	El archivo de la presentación está dañado
+Файл повреждён или не является презентацией OpenDocument%s%s	El archivo está dañado o no es una presentación de OpenDocument%s%s
+Файл не является презентацией OpenDocument	No es una presentación de OpenDocument
+В презентации нет слайдов	Esta presentación no tiene diapositivas
+Таблица на слайде	Tabla
+Диаграмма	Gráfico
+Группа	Grupo
+%g пт	%g pt
+%+g пт	%+g pt
+цвет %s	color %s
+шрифт %s	fuente %s
+сверху	arriba
+посередине	centro
+снизу	abajo
+нумерованный список	lista numerada
+маркированный список	lista con viñetas
+без маркеров	sin viñetas
+уровень %d	nivel %d
+контур	esquema
+новый слайд	diapositiva nueva
+копия	copia
+копия слайда	copia de la diapositiva
+слайд	diapositiva
+место %d: %s	posición %d: %s
+место %d	posición %d
+новая строка	fila nueva
+таблица %d × %d	tabla %d × %d
+Нажмите, чтобы добавить заметки	Haz clic para añadir notas
+У этого слайда нет заметок	Esta diapositiva no tiene notas
+Не удалось вставить объект	No se pudo pegar el objeto
+Списки	Listas
+Процессы	Procesos
+Циклы	Ciclos
+Иерархия	Jerarquía
+Связи и доли	Relaciones y partes
+Блоки	Bloques
+Список с заголовками	Lista con encabezados
+Колонки	Columnas
+Строки	Filas
+Процесс	Proceso
+Шевроны	Galones
+Шаги сверху вниз	Pasos hacia abajo
+Длинный процесс	Proceso largo
+Путь к цели	Camino hacia la meta
+Лента времени	Línea de tiempo
+Цикл	Ciclo
+Центр и лучи	Centro y radios
+Оргструктура	Organigrama
+Дерево	Árbol
+Уровни	Niveles
+Пересечение	Venn
+Круг в круге	Círculos anidados
+Матрица	Matriz
+Пирамида	Pirámide
+Воронка	Embudo
+Акцент 1	Énfasis 1
+Акцент 2	Énfasis 2
+Акцент 3	Énfasis 3
+Акцент 4	Énfasis 4
+Акцент 5	Énfasis 5
+Акцент 6	Énfasis 6
+Разноцветная	Multicolor
+Переход цветов	Mezcla
+Оттенки	Tonos
+Контур	Contorno
+В этом виде столько элементов не помещается	Este diseño no admite tantos elementos
+Идея	Idea
+План	Plan
+Проект	Proyecto
+Запуск	Lanzamiento
+Клиенты	Clientes
+Команда	Equipo
+Рынок	Mercado
+Бюджет	Presupuesto
+Не удалось вставить схему	No se pudo insertar el diagrama
+Добавить после	Añadir después
+Добавить перед	Añadir antes
+Добавить уровнем выше	Añadir arriba
+Добавить уровнем ниже	Añadir abajo
+Добавить помощника	Añadir asistente
+Удалить элемент	Eliminar elemento
+Сбросить оформление	Restablecer formato
+Преобразовать в фигуры	Convertir en formas
+Цвета	Colores
+Текст схемы	Texto del diagrama
+Схема	Diagrama
+Макет	Diseño
+Появление	Aparecer
+Проявление	Desvanecer
+Вылет снизу	Entrada desde abajo
+Открытие слева	Barrido desde la izquierda
+Увеличение из точки	Ampliar
+Пульсация	Pulso
+Рост	Crecer
+Вращение	Girar
+Исчезновение	Desaparecer
+Угасание	Atenuar
+Вылет вниз	Salida hacia abajo
+Сжатие в точку	Reducir
+Воспроизвести	Reproducir
+Вылет	Vuelo
+Жалюзи	Persianas
+Шахматы	Tablero de ajedrez
+Круг	Círculo
+Ромб	Rombo
+Растворение	Disolver
+Плюс	Cruz
+Случайные полосы	Barras aleatorias
+Раскол	Dividir
+Ступени	Tiras
+Клин	Cuña
+Колесо	Rueda
+Закрытие	Barrido de salida
+Масштаб	Zoom
+Отскок	Rebote
+Рост с поворотом	Crecer y girar
+Подъём	Ascender
+Спуск	Descender
+Цвет заливки	Color de relleno
+Цвет текста	Color de texto
+Цвет линии	Color de línea
+Прозрачность	Transparencia
+Качание	Balanceo
+Мигание	Parpadeo
+Пауза	Pausa
+Остановить	Detener
+Вход	Entrada
+Выход	Salida
+Движение по пути	Trayectoria de movimiento
+Выделение	Énfasis
+Без перехода	Sin transición
+Через чёрный	A través de negro
+Морф	Transformación
+Сдвиг	Empujar
+Наезд	Cubrir
+Отъезд	Descubrir
+Куб	Cubo
+Двери	Puertas
+Галерея	Galería
+Файл «%s» нельзя прочитать	No se puede leer el archivo «%s»
+Проигрыватель остановился: файл повреждён.	El reproductor se detuvo: el archivo está dañado.
+Для этого видео или звука нет декодера.	No hay decodificador para este vídeo o sonido.
+Этот файл нельзя воспроизвести.	Este archivo no se puede reproducir.
+Связанный файл не найден рядом с документом.	El archivo vinculado no está junto al documento.
+Проигрыватель не установлен.	El reproductor no está instalado.
+Проигрыватель не запустился.	El reproductor no se inició.
+Не удалось прочитать вставленное видео или звук	No se pudo leer el vídeo o sonido insertado
+Конец показа	Fin de la presentación
+Щёлкните, чтобы выйти	Haz clic para salir
+Скрыть при показе	Ocultar en la presentación
+Вернуть в показ	Volver a mostrar en la presentación
+К этому объекту эффект добавить нельзя	No se pueden añadir efectos a este objeto
+%s с	%s s
+Переход применён ко всем слайдам	Transición aplicada a todas las diapositivas
+Объект	Objeto
+По клику: %s	Al hacer clic en: %s
+По щелчку	Al hacer clic
+Вместе с предыдущим	Con la anterior
+После предыдущего	Después de la anterior
+Длительность	Duración
+Задержка	Retraso
+Выберите объект на слайде и добавьте эффект	Selecciona un objeto de la diapositiva y añade un efecto
+Другой переход	Otra transición
+Анимация	Animación
+Переход к слайду	Transición a esta diapositiva
+Дальше сам через	Avanzar automáticamente tras
+Ко всем слайдам	Aplicar a todas las diapositivas
+Эффекты	Efectos
+По абзацам	Por párrafo
+Вставить видео или звук	Insertar un vídeo o sonido
+Видео и звук	Vídeo y sonido
+Показ с первого слайда	Presentación desde la primera diapositiva
+Показ с текущего слайда	Presentación desde la diapositiva actual
+Заменить файл?	¿Reemplazar el archivo?
+Не удалось поставить подпись	No se pudo colocar la firma
+Переместить	Mover
+Щёлкните там, где нужна подпись	Haz clic donde debe ir la firma
+Нет места для временного файла	No hay espacio para un archivo temporal
+Поле формы	Campo de formulario
+Часть полей считает сценарий, который Docs не запускает: проверьте итоги	Algunos campos los calcula un script que Docs no ejecuta: revisa los totales
+Это поле не получилось изменить	No se pudo cambiar este campo
+Дата нужна в виде %s	La fecha debe tener este aspecto: %s
+Здесь нужно число	Aquí hace falta un número
+Docs не отправляет формы в сеть: сохраните файл и передайте его сами	Docs no envía formularios por la red: guarda el archivo y envíalo tú
+Автор файла запретил заполнять форму	El autor del archivo no permite rellenar el formulario
+Здесь уже есть цифровая подпись	Aquí ya hay una firma digital
+Очистить форму?	¿Borrar el formulario?
+Все поля станут такими, как в пустом бланке. Это можно отменить: Ctrl+Z.	Todos los campos vuelven a como están en el formulario en blanco. Puedes deshacerlo con Ctrl+Z.
+Очистить форму	Borrar el formulario
+%s (заполнено)	%s (rellenado)
+Сохранить копию без полей	Guardar una copia sin campos
+Копия сохранена: поля стали обычным текстом	Copia guardada: los campos ahora son texto normal
+В документе есть поля для заполнения	Este documento tiene campos por rellenar
+В документе есть форма, но автор файла запретил её заполнять	Este documento tiene un formulario, pero su autor no permite rellenarlo
+Заполнить	Rellenar
+Копия без полей	Copia sin campos
+Это форма XFA: она работает только в Adobe Acrobat. Здесь видна лишь страница-заглушка. Попросите у автора обычный PDF.	Es un formulario XFA: solo funciona en Adobe Acrobat. Aquí solo ves una página provisional. Pide al autor un PDF normal.
+Распишитесь здесь мышью или пером	Firma aquí con el ratón o con un lápiz
+Картинка с подписью	Imagen de una firma
+Картинки	Imágenes
+Белый фон стал прозрачным	El fondo blanco ahora es transparente
+На картинке не видно подписи	No se ve ninguna firma en esta imagen
+Удалить подпись?	¿Eliminar la firma?
+Файл с ней исчезнет с этого компьютера. В документах, где она уже стоит, ничего не изменится.	Su archivo desaparecerá de este equipo. No cambia nada en los documentos que ya la tienen.
+Чёрная	Negro
+Синяя	Azul
+Поставить	Colocar
+Это картинка вашей подписи, а не заверенная цифровая подпись: она не доказывает, кто подписал файл.	Esta es una imagen de tu firma, no una firma digital certificada: no demuestra quién firmó el archivo.
+Стереть	Borrar
+Выбрать картинку	Elegir una imagen
+Фото или скан подписи на белой бумаге	Una foto o un escaneo de una firma sobre papel blanco
+Сохранённые	Guardada
+Нарисовать	Dibujar
+Из картинки	Desde una imagen
+Напечатать	Escribir
+Сохранить для следующих документов. Только на этом компьютере, в файле, который можете прочитать лишь вы.	Consérvala para otros documentos. Solo en este equipo, en un archivo que solo tú puedes leer.
+Подпись не удалось сохранить	No se pudo guardar la firma
+%s, выбрано %d	%s, %d seleccionadas
+Готовлю… %d из %d	Trabajando… %d de %d
+Готовлю…	Trabajando…
+%s (страницы)	%s (páginas)
+Сохранить выбранные страницы	Guardar las páginas seleccionadas
+Этот файл сейчас открыт	Este archivo está abierto ahora
+Выберите другое имя: страницы берутся из него.	Elige otro nombre: las páginas se toman de él.
+Сохранено: %s	Guardado: %s
+Добавить страницы из файлов	Añadir páginas de archivos
+PDF и картинки	PDF e imágenes
+Получится файлов: %d	Archivos que se crearán: %d
+Выбрать папку…	Elegir una carpeta…
+Поровну	Partes iguales
+По номерам	Por números
+По закладкам	Por marcadores
+Разделить на файлы	Dividir en archivos
+Открытый документ останется как есть.	El documento abierto se queda como está.
+Страниц в каждом файле	Páginas en cada archivo
+Каждая глава верхнего уровня станет файлом со своим названием.	Cada capítulo de primer nivel se convierte en un archivo con su propio nombre.
+Куда сложить файлы	Dónde guardar los archivos
+Готово, файлов: %d	Listo, archivos: %d
+Не применять	Descartar
+Вернуться	Volver
+Закрыть без изменений?	¿Cerrar sin cambios?
+То, что вы сделали со страницами, не попадёт в документ.	Lo que hiciste con las páginas no pasará al documento.
+Программа Tesseract не справилась со страницей	El programa Tesseract no pudo leer la página
+Читаю страницу %d из %d	Leyendo la página %d de %d
+Читаю страницу	Leyendo la página
+Текста на страницах не нашлось	No se encontró texto en las páginas
+Готово: текст можно искать, выделять и копировать	Listo: puedes buscar, seleccionar y copiar el texto
+Готово, страниц с текстом: %d. Его можно искать, выделять и копировать	Listo, páginas con texto: %d. Puedes buscarlo, seleccionarlo y copiarlo
+Сохранить как PDF с текстом	Guardar como PDF con texto
+Сохраняю…	Guardando…
+Пакет обычно называется tesseract или tesseract-ocr, языки ставятся отдельно.	El paquete suele llamarse tesseract o tesseract-ocr; los idiomas se instalan por separado.
+Например, так, в терминале:	Por ejemplo, así, en una terminal:
+Распознавание уже идёт	El texto ya se está reconociendo
+Docs прочитает скан прямо на этом компьютере, в интернет ничего не уходит.	Docs lee el escaneo en este mismo equipo, nada va a internet.
+Программа Tesseract есть, но к ней не поставлено ни одного языка.	El programa Tesseract está aquí, pero no tiene ningún idioma instalado.
+Читать сканы умеет бесплатная программа Tesseract. На этом компьютере её пока нет.	Los escaneos los lee el programa gratuito Tesseract. Todavía no está en este equipo.
+Распознать	Reconocer
+Языки в документе	Idiomas del documento
+Язык «%s» к программе Tesseract ещё не поставлен.	El idioma «%s» aún no está instalado para Tesseract.
+Только эта	Solo este
+Страницы, где текст уже есть, останутся как были.	Las páginas que ya tienen texto se quedan como están.
+Похоже, это скан: текст в нём пока не выделить и не найти	Parece un escaneo: aún no se puede seleccionar ni buscar su texto
+На этой странице нет текста, только картинка: искать в ней пока негде	Esta página no tiene texto, solo una imagen: todavía no hay nada que buscar
+Столбцы	Columnas
+Полосы	Barras
+Линии	Líneas
+Области	Áreas
+Круговая	Circular
+Кольцо	Anillo
+Точки	Dispersión
+В этой диаграмме есть особые настройки: её можно двигать и удалять, но не менять	Este gráfico tiene ajustes especiales: puedes moverlo y eliminarlo, pero no cambiarlo
+Данные	Datos
+Ячейки из разных мест	Celdas de distintos lugares
+Строки ↔ столбцы	Filas ↔ columnas
+Первая строка — названия	La primera fila tiene nombres
+Первый столбец — названия	La primera columna tiene nombres
+Рядом	Agrupadas
+Друг на друге	Apiladas
+Доли, %	Proporciones, %
+Снизу	Abajo
+Справа	Derecha
+Сверху	Arriba
+Легенда	Leyenda
+Подписать значения	Mostrar valores
+Выделите ячейки с числами, по ним построится диаграмма	Selecciona celdas con números para crear un gráfico con ellas
+сложные диаграммы (станут картинками)	gráficos complejos (se convertirán en imágenes)
+Этот лист	Esta hoja
+Вся книга	Todo el libro
+Выделенные ячейки	Celdas seleccionadas
+В книге ничего нет	El libro está vacío
+На этом листе ничего нет	Esta hoja está vacía
+Закрепить первую строку	Inmovilizar la primera fila
+Закрепить первый столбец	Inmovilizar la primera columna
+Закрепить всё выше %s	Inmovilizar todo lo que hay encima de %s
+Закрепить всё левее %s	Inmovilizar todo lo que hay a la izquierda de %s
+Закрепить всё выше и левее %s	Inmovilizar todo lo que hay encima y a la izquierda de %s
+Открепить	Movilizar paneles
+Изменить диаграмму	Editar gráfico
+Построить диаграмму	Crear un gráfico
+Диаграмма %d	Gráfico %d
+Слайды с заметками	Diapositivas con notas
+Раздатка: по 2 слайда	Folleto: 2 diapositivas
+Раздатка: по 3 с линейками	Folleto: 3 diapositivas con líneas
+Раздатка: по 6 слайдов	Folleto: 6 diapositivas
+Все слайды скрыты, печатать нечего	Todas las diapositivas están ocultas, no hay nada que imprimir
+Выделить всё	Seleccionar todo
+Второй экран отключён, показ продолжается здесь	La segunda pantalla ya no está, la presentación continúa aquí
+Подключён экран %s	Pantalla %s conectada
+Подключён второй экран	Hay una segunda pantalla conectada
+Показать на нём	Mostrar en ella
+У зрителей чёрный экран	El público ve una pantalla negra
+У зрителей белый экран	El público ve una pantalla blanca
+Шаг %d из %d	Paso %d de %d
+Сейчас	Ahora
+Далее	Siguiente
+Далее: шаг %d	Siguiente: paso %d
+Далее: слайд %d	Siguiente: diapositiva %d
+Экран докладчика	Vista del presentador
+Завершить показ	Finalizar la presentación
+Заметки	Notas
+Идёт показ слайдов	Hay una presentación en marcha
+Слайды	Diapositivas
+Текст пуст, печатать нечего	El texto está vacío, no hay nada que imprimir
+Нет вариантов	Sin sugerencias
+Добавить в словарь	Añadir al diccionario
+Пропускать	Omitir
+Удалить черновик?	¿Eliminar el borrador?
+Несохранённые изменения пропадут, сам документ останется как был.	Los cambios sin guardar se perderán; el documento en sí se queda como estaba.
+Не сохранено в прошлый раз	No se guardó la última vez
+Восстановить	Restaurar
+новый документ	documento nuevo
+Печатать нечего	No hay nada que imprimir
+Напишите номера так: 1-3, 5, 8-	Escribe los números así: 1-3, 5, 8-
+%d из %d	%d de %d
+Печатать	Imprimir
+Сохранить PDF	Guardar PDF
+Файл PDF	Archivo PDF
+Куда	A
+Принтеры не найдены. Подключите принтер в настройках системы, и он появится здесь.	No se encontraron impresoras. Añade una impresora en los ajustes del sistema y aparecerá aquí.
+Этот принтер сейчас не принимает задания.	Esta impresora no acepta trabajos por el momento.
+Принтер на паузе: задание подождёт в очереди.	La impresora está en pausa: el trabajo esperará en la cola.
+Что	Qué
+Все	Todo
+Текущая	Actual
+Копии	Copias
+Как в документе	Como en el documento
+Книжная	Vertical
+Альбомная	Horizontal
+Ориентация	Orientación
+Страниц на листе	Páginas por hoja
+Вписать в лист	Ajustar a la hoja
+По длинному краю	Borde largo
+По короткому	Borde corto
+Двусторонняя	A doble cara
+Цветная	Color
+Чёрно-белая	Blanco y negro
+Печать	Imprimir
+Не удалось напечатать	No se pudo imprimir
+Отправлено на печать	Enviado a la impresora
+Сохранить как PDF	Guardar como PDF
+%s (копия).pdf	%s (copia).pdf
+Этот файл сейчас открыт. Выберите другое имя.	Este archivo está abierto ahora mismo. Elige otro nombre.
+PDF сохранён	PDF guardado
+Не удалось сохранить PDF	No se pudo guardar el PDF
+Изменения восстановлены. Исходный файл с тех пор менялся, Docs спросит имя при сохранении	Cambios restaurados. El archivo original ha cambiado desde entonces, Docs pedirá un nombre al guardar
+Изменения восстановлены, осталось сохранить	Cambios restaurados, ahora guárdalos
+Удалить черновик	Eliminar el borrador
+В прошлый раз Docs закрылся раньше, чем вы сохранили этот документ. Изменения остались в черновике: %s.	La última vez Docs se cerró antes de que guardaras este documento. Los cambios están en un borrador: %s.
+Вернуть несохранённые изменения?	¿Recuperar los cambios sin guardar?
+Печать…	Imprimir…
+Сохранить как PDF…	Guardar como PDF…
+Заменить на	Reemplazar por
+Заменить	Reemplazar
+Заменить всё	Reemplazar todo
+Восстановление после сбоя	Recuperación tras un fallo
+Несохранённое каждые несколько секунд откладывается в черновик и ждёт вас на главной	El trabajo sin guardar pasa a un borrador cada pocos segundos y te espera en la pantalla de inicio
+Ни один язык не выбран	No se ha elegido ningún idioma
+Словари не найдены. Docs берёт словари Hunspell, установленные в системе	No se encontraron diccionarios. Docs usa los diccionarios Hunspell instalados en tu sistema
+Языки проверки	Idiomas que revisar
+Правописание	Ortografía
+Проверять при правке	Revisar mientras escribes
+Волнистая линия под ошибкой, варианты по правому клику. Всё на этом компьютере	Una línea ondulada bajo el error y sugerencias con clic derecho. Todo se queda en este equipo
+Найти и заменить	Buscar y reemplazar
+Выбрать…	Elegir…
+Цвет	Color
+Черновики после сбоя	Borradores tras un fallo
+Казахский словарь	Diccionario de kazajo
+Если подключён второй экран: показ идёт на нём, а у вас заметки, время и следующий слайд	Con una segunda pantalla, la presentación se ejecuta en ella y tú ves tus notas, la hora y la siguiente diapositiva
+Показ слайдов	Presentación
+Все слайды	Todas las diapositivas
+Стереть рисунки	Borrar dibujos
+Указка	Puntero
+Чёрный экран	Pantalla negra
+Файл не похож на документ Word 97–2003	Esto no parece un documento de Word 97–2003
+В файле нет текста документа	El archivo no contiene texto de documento
+Неизвестный формат документа Word	Formato de documento de Word desconocido
+Документы Word 6/95 не поддерживаются без LibreOffice	Los documentos de Word 6/95 solo se pueden abrir con LibreOffice instalado
+Документ повреждён	El documento está dañado
+Сноску можно поставить только в основном тексте	Las notas al pie solo se pueden añadir al texto principal
+Заголовок	Título
+Файл не похож на документ RTF	Esto no parece un documento RTF
+Верхний колонтитул	Encabezado
+Нижний колонтитул	Pie de página
+Удалить объект	Eliminar objeto
+Сноска	Nota al pie
+Концевая сноска	Nota final
+Объединить ячейки	Combinar celdas
+Разделить ячейку	Dividir celda
+Удалить строки	Eliminar filas
+Удалить столбцы	Eliminar columnas
+Удалить таблицу	Eliminar tabla
+Документ Word	Documento de Word
+Документ Word 97–2003	Documento de Word 97–2003
+Документ OpenDocument	Texto de OpenDocument
+Документ RTF	Documento RTF
+Не удалось прочитать документ	No se pudo leer el documento
+комментарии	comentarios
+фигуры и размещение надписей	formas y la posición de los cuadros de texto
+часть рисунков	algunas imágenes
+встроенные объекты	objetos incrustados
+колонки внутри страницы	columnas en parte de una página
+история правок	control de cambios
+Документ будет сохранён как новый файл DOCX. В него не попадут: %s.	El documento se guardará como un archivo DOCX nuevo. No incluirá: %s.
+таблица	tabla
+разрыв страницы	salto de página
+после	después
+перед	antes
+полужирный	negrita
+без полужирного	sin negrita
+стиль	estilo
+цвет	color
+выделение цветом	resaltado
+новый столбец	columna nueva
+Вставлено	Insertado
+Перемещено	Movido
+Изменён формат	Formato cambiado
+Принять изменение	Aceptar cambio
+Отклонить изменение	Rechazar cambio
+Принять все изменения	Aceptar todos los cambios
+Отклонить все изменения	Rechazar todos los cambios
+Следующее изменение	Cambio siguiente
+Предыдущее изменение	Cambio anterior
+Комментарий	Comentario
+Новый комментарий	Comentario nuevo
+Ответ	Respuesta
+Ответить	Responder
+Открыть снова	Reabrir
+Отметить решённым	Marcar como resuelto
+Удалить комментарий	Eliminar comentario
+Ваше имя	Tu nombre
+Подпись у предложенных правок и комментариев	Se muestra en las ediciones sugeridas y en los comentarios
+Правки и комментарии	Ediciones y comentarios
+Предложения	Sugerencias
+Исходный	Original
+Автор	Autor
+Строка вставлена	Fila insertada
+Строка удалена	Fila eliminada
+Столбец вставлен	Columna insertada
+Столбец удалён	Columna eliminada
+Изменён абзац	Párrafo cambiado
+Принять	Aceptar
+С правками	Todos los cambios
+Чтобы править текст, выберите вид «С правками»	Para editar el texto, elige la vista «Todos los cambios»
+Итоговый	Final
+Записывать правки в Word	Registrar ediciones en Word
++место	lugar|lugares
++документ	documento|documentos
++модель	modelo|modelos
++%d страница	%d página|%d páginas
++Заменено: %d место	Reemplazado en %d lugar|Reemplazado en %d lugares
++файл	archivo|archivos
++слово	palabra|palabras
++строка	línea|líneas
++изменение	cambio|cambios
++страница	página|páginas
+Внутри файла слишком много данных. Похоже, он сделан, чтобы занять всю память.	El archivo contiene demasiados datos. Parece creado para llenar toda la memoria.
+Привет, я Листик, я буду помогать вам с документами	Hola, soy Hojita y te ayudaré con tus documentos
+Привет, %s!	¡Hola, %s!
+Пиксельные буквы	Letras de píxeles
+Лицензия	Licencia
+Сведения о системе	Datos del sistema
+Домик Листика	La casita de Hojita
+Эта кнопка сейчас не на экране	Este botón no está en pantalla ahora
+Показать снова	Mostrar de nuevo
+Сделай презентацию на пять слайдов о моём проекте	Haz una presentación de cinco diapositivas sobre mi proyecto
+Напиши заявление на отпуск	Escribe una solicitud de vacaciones
+Как поставить пароль на документ?	¿Cómo pongo una contraseña a un documento?
+Как сохранить документ в PDF?	¿Cómo guardo un documento como PDF?
+Сделай план дел на неделю в таблице	Haz un plan semanal de tareas en una hoja de cálculo
+Как сменить тему оформления?	¿Cómo cambio el tema?
+Составь резюме: я расскажу о себе	Haz mi currículum: te hablaré de mí
+Какие горячие клавиши самые полезные?	¿Qué atajos de teclado son los más útiles?
+Сделай текст проще и понятнее	Haz el texto más sencillo y claro
+Переведи документ на английский	Traduce el documento al inglés
+Составь план по заголовкам	Haz un esquema a partir de los títulos
+Сделай страницы альбомными	Pon las páginas en horizontal
+Какие главные мысли в документе?	¿Cuáles son las ideas principales del documento?
+Найди все даты и суммы	Encuentra todas las fechas e importes
+Составь список главных терминов	Haz una lista de los términos clave
+Задай мне пять вопросов по тексту	Hazme cinco preguntas sobre el texto
+Построй диаграмму по этим данным	Haz un gráfico con estos datos
+Отсортируй по самому большому значению	Ordena por el valor más alto
+Посчитай среднее по каждому столбцу	Calcula la media de cada columna
+Закрепи первую строку	Inmoviliza la primera fila
+Добавь слайд с выводами	Añade una diapositiva con las conclusiones
+Проверь ошибки на всех слайдах	Revisa los errores de todas las diapositivas
+Как показать презентацию на весь экран?	¿Cómo muestro la presentación a pantalla completa?
+Найди противоречия между документами	Encuentra contradicciones entre los documentos
+Какие сроки истекают скоро?	¿Qué plazos vencen pronto?
+Без названия	Sin título
+Здесь появятся ваши разговоры с ИИ	Aquí aparecerán tus conversaciones con la IA
+Чаты не сохраняются: так выбрано в настройках	Los chats no se guardan: así está elegido en los ajustes
+Тёмная сепия	Sepia oscuro
+Голубая	Azul
+Тёмно-синяя	Azul oscuro
+Высокий контраст	Alto contraste
+Светлая или тёмная тема, как в системе, обычный размер и шрифты. Косметика останется как есть.	Tema claro u oscuro como en el sistema, tamaño y fuentes habituales. Los adornos se quedan como están.
+Новогоднее и хеллоуинское; на Наурыз внизу главной появится кнопка	Año Nuevo y Halloween; en Nauryz aparece un botón abajo en la pantalla de inicio
+Сегодня	Hoy
+Вчера	Ayer
+Последние 7 дней	Últimos 7 días
+Последние 30 дней	Últimos 30 días
+сейчас открыт	abierto ahora
+Переименовать	Cambiar nombre
+Удалить чат	Eliminar chat
+Спросит ещё раз прямо в строке	Vuelve a preguntar en la misma fila
+Ничего не нашлось	No se encontró nada
+Удалить все	Eliminar todo
+Удалить все чаты?	¿Eliminar todos los chats?
+Все разговоры с ИИ будут удалены с этого компьютера. Вернуть их будет нельзя.	Todas las conversaciones con la IA se eliminarán de este equipo. No se podrán recuperar.
+Назад к чату	Volver al chat
+История чатов	Historial de chats
+Поиск по чатам	Buscar en los chats
+Чаты хранятся только на этом компьютере	Los chats se guardan solo en este equipo
+Все разговоры: поиск, переименование и удаление	Todas las conversaciones: buscar, renombrar y eliminar
+Все страницы вправо	Todas las páginas a la derecha
+Все страницы влево	Todas las páginas a la izquierda
+Все страницы книжные	Todas las páginas en vertical
+Все страницы альбомные	Todas las páginas en horizontal
+Все страницы уже альбомные	Todas las páginas ya están en horizontal
+Все страницы уже книжные	Todas las páginas ya están en vertical
+Перевернуть на 180°	Girar 180°
+Повёрнуто страниц: %d	Páginas giradas: %d
+Подчёркивание	Subrayado
+Зачёркивание	Tachado
+Заметка удалена	Nota eliminada
+Пустая страница	Página en blanco
+альбомная	horizontal
+книжная	vertical
+UTF-8 с BOM	UTF-8 con BOM
+LF — Linux и macOS	LF — Linux y macOS
+CRLF — Windows	CRLF — Windows
+Кодировка при сохранении	Codificación al guardar
+Концы строк	Finales de línea
+В кодировке %s нет некоторых букв этого текста	%s no puede guardar algunos caracteres de este texto
+Слова — в строке, несколько строк — блоком	Palabras en línea, varias líneas como bloque
+Размер слайда	Tamaño de diapositiva
+Широкоэкранный 16:9	Panorámica 16:9
+Стандартный 4:3	Estándar 4:3
+Экран 16:10	Pantalla 16:10
+Лист A4	Papel A4
+Свой размер	Tamaño personalizado
+Свой размер, см	Tamaño personalizado, cm
+Содержимое слайдов масштабируется под новый размер.	El contenido de las diapositivas se ajusta al nuevo tamaño.
+%.1f × %.1f см	%.1f × %.1f cm
+Изображение…	Imagen…
+Изображение для фона	Imagen de fondo
+Сбросить фон	Restablecer fondo
+Применить ко всем слайдам	Aplicar a todas las diapositivas
+Фон применён ко всем слайдам	Fondo aplicado a todas las diapositivas
+Интервал перед абзацем и после, пт	Espacio antes y después del párrafo, pt
+Маркеры	Viñetas
+Нумерация	Numeración
+Текст по вертикали	Alineación vertical
+Цвет контура	Color del contorno
+Толщина, пт	Grosor, pt
+Штрих	Guiones
+Сплошной	Sólido
+Пунктир	Discontinuo
+Порядок	Orden
+Переместить вперёд	Traer adelante
+Переместить назад	Enviar atrás
+Выровнять на слайде	Alinear en la diapositiva
+Повернуть и отразить	Girar y voltear
+Новый слайд с макетом	Nueva diapositiva con diseño
+межстрочный интервал %g	interlineado %g
+перед абзацем %g пт	%g pt antes del párrafo
+после абзаца %g пт	%g pt después del párrafo
+пт	pt
+сплошной	sólido
+пунктир	discontinuo
+точки	punteado
+штрихпунктир	guion-punto
+длинный пунктир	guion largo
+изображение	imagen
+градиент	degradado
+фон макета	fondo del diseño
+поворот	giro
+отражено по горизонтали	volteado horizontalmente
+отражено по вертикали	volteado verticalmente
+на передний план	al frente
+на задний план	al fondo
+вперёд	adelante
+назад	atrás
+Заголовок, два столбца, пустой и другие макеты темы	Título, dos columnas, en blanco y otros diseños del tema
+Абзац	Párrafo
+Межстрочный интервал, отступы, список, текст по вертикали	Interlineado, espaciado, listas, alineación vertical
+Цвет, толщина и штрих	Color, grosor y guiones
+Расположение	Organizar
+Порядок, выравнивание на слайде, поворот и отражение	Orden, alineación en la diapositiva, giro y volteo
+Цвет, изображение, для всех слайдов	Color, imagen, para todas las diapositivas
+16:9, 4:3, A4, книжная или альбомная	16:9, 4:3, A4, vertical u horizontal
+К левому краю слайда	Al borde izquierdo de la diapositiva
+По центру слайда	Centrar en la diapositiva
+К правому краю слайда	Al borde derecho de la diapositiva
+К верхнему краю слайда	Al borde superior de la diapositiva
+По середине слайда	En el centro vertical de la diapositiva
+К нижнему краю слайда	Al borde inferior de la diapositiva
+Повернуть влево на 90°	Girar 90° a la izquierda
+Повернуть вправо на 90°	Girar 90° a la derecha
+Отразить по горизонтали	Voltear horizontalmente
+Отразить по вертикали	Voltear verticalmente
+Обычные	Normales
+Узкие	Estrechos
+Широкие	Anchos
+ГОСТ	GOST
+Поля слишком большие для этой страницы	Los márgenes son demasiado grandes para esta página
+Размер бумаги	Tamaño del papel
+Верхнее	Superior
+Нижнее	Inferior
+Левое	Izquierdo
+Правое	Derecho
+см	cm
+Поля	Márgenes
+Применить к	Aplicar a
+Этот раздел	Esta sección
+Весь документ	Todo el documento
+Вверху	Arriba
+Внизу	Abajo
+Слева	Izquierda
+Номера страниц	Números de página
+Одинарный	Sencillo
+Двойной	Doble
+Добавить интервал перед абзацем	Agregar espacio antes del párrafo
+Убрать интервал перед абзацем	Quitar espacio antes del párrafo
+Добавить интервал после абзаца	Agregar espacio después del párrafo
+Убрать интервал после абзаца	Quitar espacio después del párrafo
+Отступ первой строки	Sangría de primera línea
+Надстрочный	Superíndice
+Подстрочный	Subíndice
+ВСЕ ПРОПИСНЫЕ	MAYÚSCULAS
+все строчные	minúsculas
+Каждое Слово С Прописной	Tipo Título
+обычный текст	texto normal
+надстрочный	superíndice
+подстрочный	subíndice
+интервал	interlineado
+перед абзацем	antes del párrafo
+после абзаца	después del párrafo
+отступ первой строки	sangría de primera línea
+Раздел	Sección
+Параметры страницы	Configurar página
+Ориентация, бумага, поля, колонки, номера страниц	Orientación, papel, márgenes, columnas, números de página
+Интервалы	Espaciado
+Между строками и абзацами, отступ первой строки	Entre líneas y párrafos, sangría de primera línea
+Оформление текста	Formato de texto
+Зачёркнутый, надстрочный, подстрочный, регистр букв	Tachado, superíndice, subíndice, mayúsculas y minúsculas
+Без поворота	Sin giro
+Вертикально	Vertical
+Выделите несколько ячеек, чтобы объединить их	Seleccione varias celdas para combinarlas
+Двойная	Doble
+Закрепите строки заголовка кнопкой с булавкой, и они будут печататься на каждой странице.	Inmovilice las filas de encabezado con el botón de chincheta y se imprimirán en cada página.
+Линии сетки	Líneas de cuadrícula
+Лист с таким названием уже есть	Ya existe una hoja con este nombre
+Название листа	Nombre de la hoja
+Название: до 31 знака, без [ ] : * ? / \\	Nombre: hasta 31 caracteres, sin [ ] : * ? / \\
+Наклон вверх	Inclinar hacia arriba
+Наклон вниз	Inclinar hacia abajo
+Объединить	Combinar
+Объединить ячейки?	¿Combinar celdas?
+Обычный (100 %)	Normal (100 %)
+Останется только значение из левой верхней ячейки, остальные будут удалены.	Solo se conservará el valor de la celda superior izquierda; los demás se eliminarán.
+По верхнему краю	Arriba
+По высоте страницы	Ajustar al alto de página
+По нижнему краю	Abajo
+По середине	En medio
+По центру страницы	Centrar en la página
+По ширине страницы	Ajustar al ancho de página
+Повернуть вверх	Girar hacia arriba
+Повернуть вниз	Girar hacia abajo
+Повторять закреплённые строки и столбцы	Repetir filas y columnas inmovilizadas
+Показать скрытые столбцы	Mostrar columnas ocultas
+Показать скрытые строки	Mostrar filas ocultas
+Скрыть столбец	Ocultar columna
+Скрыть столбцы	Ocultar columnas
+Скрыть строки	Ocultar filas
+Скрыть строку	Ocultar fila
+Средняя	Media
+Страниц: %d × %d	Páginas: %d × %d
+Толстая	Gruesa
+Тонкая	Fina
+Уместить на странице	Ajustar a una página
+Цвет ярлыка	Color de pestaña
+Штрихи	Discontinua
+Эти ячейки нельзя объединить: в них таблица или формула массива	Estas celdas no se pueden combinar: contienen una tabla o una fórmula matricial
+без границ	sin bordes
+вертикальные границы	bordes verticales
+внешние границы	bordes exteriores
+внутренние границы	bordes interiores
+все границы	todos los bordes
+высота строк %g	alto de fila %g
+высота строк по содержимому	alto de fila según el contenido
+горизонтальные границы	bordes horizontales
+граница сверху	borde superior
+граница слева	borde izquierdo
+граница снизу	borde inferior
+граница справа	borde derecho
+закрепить: строк %d, столбцов %d	inmovilizar: %d filas, %d columnas
+ничего не закреплено	nada inmovilizado
+объединить ячейки	combinar celdas
+по верхнему краю	alineado arriba
+по нижнему краю	alineado abajo
+по середине	alineado en medio
+поворот %d°	giro %d°
+показать столбцы	mostrar columnas
+показать строки	mostrar filas
+разъединить ячейки	separar celdas
+скрыть столбцы	ocultar columnas
+скрыть строки	ocultar filas
+страница: %s	página: %s
+текст вертикально	texto vertical
+цвет ярлыка #%06X	color de pestaña #%06X
+ярлык без цвета	pestaña sin color
+Выравнивание и поворот	Alineación y giro
+По вертикали в ячейке, наклон и поворот текста	Posición vertical en la celda, texto inclinado y girado
+Границы	Bordes
+Линии вокруг и внутри выделенных ячеек	Líneas alrededor y dentro de las celdas seleccionadas
+Нажмите ещё раз, чтобы разъединить	Pulse de nuevo para separar
+Настройка страницы	Configurar página
+Ориентация, бумага, поля и масштаб для печати и PDF	Orientación, papel, márgenes y escala para imprimir y PDF
+Внутренние	Interiores
+Горизонтальные	Horizontales
+Вертикальные	Verticales
+Внешние	Exteriores
+Убрать границы	Quitar bordes
+Нет сети. Город можно найти, когда компьютер подключится к интернету.	Sin red. Podrás buscar una ciudad cuando el equipo se conecte a internet.
+Нет сети. За окном погода из прошлого раза, свежая придёт с интернетом.	Sin red. Por la ventana se ve el tiempo de la última vez; el actual llegará con internet.
+Нет сети. Погода появится, когда компьютер подключится к интернету.	Sin red. El tiempo aparecerá cuando el equipo se conecte a internet.
+Нет сети. %s обычно работает через интернет и сейчас может не ответить.	Sin red. %s suele funcionar por internet y puede que ahora no responda.
+Нет сети. %s в домашней сети сейчас недоступен.	Sin red. %s en la red de casa no está disponible ahora.
+Нет сети. %s работает через интернет: отправить вопрос можно, когда сеть вернётся.	Sin red. %s funciona por internet: podrás enviar preguntas cuando vuelva la red.
+Нет сети: вопрос не отправлен, он остался в поле	Sin red: la pregunta no se envió, sigue en el campo
+Сеть пропала, ответ получен не полностью. Когда она вернётся, нажмите «Ещё раз».	Se perdió la red y la respuesta llegó incompleta. Cuando vuelva, pulsa «Otra vez».
+Сеть пропала. Когда она вернётся, нажмите «Ещё раз».	Se perdió la red. Cuando vuelva, pulsa «Otra vez».
+Сеть просит сначала войти: откройте браузер и пройдите страницу входа Wi-Fi.	La red pide iniciar sesión primero: abre el navegador y completa la página de acceso al Wi-Fi.
+Наурыз	Nauryz
+Встретить весну по-казахски	Recibir la primavera al estilo kazajo
+Вернуть обычный день	Volver a un día normal
+С праздником Наурыз!	¡Feliz Nauryz!
+Новогоднее, хеллоуинское и Наурыз: в его дни внизу главной появится шанырак	Año Nuevo, Halloween y Nauryz: en sus días aparece un shanyrak abajo en la pantalla de inicio
+Новые встают первыми, самые старые уходят	Los nuevos primero, los más antiguos se quitan
+Лимит на 5 часов	Límite de 5 horas
+Лимит на неделю	Límite semanal
+Лимит на %d ч	Límite de %d h
+Лимит подписки	Límite del plan
+через %d ч %d мин	en %d h %d min
+через %d ч	en %d h
+через %d мин	en %d min
+Обновится в %s, %s	Se renueva a las %s, %s
+Обновится %s в %s, %s	Se renueva el %s a las %s, %s
+%s: %d%%	%s: %d %%
+Как слайды	Como diapositivas
+Редактировать как презентацию	Editar como presentación
+Превращаю страницы в слайды…	Convirtiendo páginas en diapositivas…
+Превращаю страницы в слайды: %d из %d	Convirtiendo en diapositivas: %d de %d
+Не получилось сделать слайды: %s	No se pudieron crear las diapositivas: %s
+Похоже на презентацию: её можно править как слайды — менять текст, двигать блоки и картинки	Parece una presentación: puede editarla como diapositivas — cambiar el texto, mover bloques e imágenes
+Слайды готовы (%d): текст и картинки можно править.	Diapositivas listas (%d): puede editar el texto y las imágenes.
+В презентацию вошли первые %d страниц.	La presentación incluye las primeras %d páginas.
+Сканы без текста стали картинками: %d.	Los escaneos sin texto pasaron a ser imágenes: %d.
+Нет шрифтов %s, взяты похожие.	Faltan las fuentes %s; se usan otras parecidas.
+Файл повреждён или это не PDF	El archivo está dañado o no es un PDF
+PDF становится слайдами: текст, картинки и блоки можно править и двигать. Кнопка «Как слайды» в режиме правки PDF или меню ⋮	El PDF se convierte en diapositivas: texto, imágenes y bloques se pueden editar y mover. Botón «Como diapositivas» en el modo de edición del PDF o menú ⋮
+Формула	Fórmula
+$x^2$ внутри строки, $$ … $$ отдельной строкой	$x^2$ dentro de la línea, $$ … $$ en una línea aparte
+Примечание	Nota
+Совет	Consejo
+Важно	Importante
+Внимание	Advertencia
+Осторожно	Precaución
+Схема Mermaid этого вида не показывается, виден её текст	Este tipo de diagrama Mermaid no se dibuja; se muestra su texto
+Схема Mermaid слишком большая, виден её текст	El diagrama Mermaid es demasiado grande; se muestra su texto
+Схема Mermaid пустая	El diagrama Mermaid está vacío
+В схеме Mermaid ошибка в строке %d, виден её текст	El diagrama Mermaid tiene un error en la línea %d; se muestra su texto
+В схеме Mermaid ошибка, виден её текст	El diagrama Mermaid tiene un error; se muestra su texto
+Править	Editar
+Размер	Tamaño
+Заменить картинку	Reemplazar imagen
+Не удалось открыть картинку	No se pudo abrir la imagen
+Презентация PowerPoint (.pptx)	Presentación de PowerPoint (.pptx)
+Сохранено как презентация: %s	Guardado como presentación: %s
+Щёлкните текст на странице и печатайте прямо в нём. Блоки и картинки можно перетаскивать, углы картинки меняют размер, Delete удаляет	Haga clic en un texto de la página y escriba directamente en él. Arrastre bloques e imágenes, las esquinas de una imagen cambian su tamaño, Supr elimina
+Другая картинка встанет на место этой, в тех же границах	Otra imagen ocupa su lugar, dentro de los mismos límites
+Убрать выбранный текст или картинку со страницы	Quitar de la página el texto o la imagen elegidos
+Локальный ИИ не запущен	La IA local no está en marcha
+Все найденные локальные ИИ уже подключены	Todas las IA locales encontradas ya están conectadas
+Запустите на этом компьютере Ollama, LM Studio, Jan или другую программу для локальных моделей — Docs найдёт её сам. В LM Studio и Jan включите локальный сервер.	Inicie en este equipo Ollama, LM Studio, Jan u otra aplicación de modelos locales y Docs la encontrará. En LM Studio y Jan, active el servidor local.
+Ищу локальный ИИ…	Buscando IA local…
+Новый PDF	Nuevo PDF
+Выберите размер страницы. Текст, картинки и фигуры добавите в самом документе.	Elija un tamaño de página. Añadirá texto, imágenes y formas en el propio documento.
+Размер страницы	Tamaño de página
+Плакат A3	Póster A3
+Пост 1:1	Publicación 1:1
+История 9:16	Historia 9:16
+Слайд 16:9	Diapositiva 16:9
+в миллиметрах	en milímetros
+Ширина, мм	Ancho, mm
+Высота, мм	Alto, mm
+Вставить картинку	Insertar imagen
+Картинка…	Imagen…
+Фигуры	Formas
+Подзаголовок	Subtítulo
+Размер шрифта	Tamaño de fuente
+Толщина линии	Grosor de línea
+Заголовок, текст, картинка или фигура на эту страницу	Un título, texto, imagen o forma en esta página
+Цвет внутри фигуры	Color dentro de la forma
+Цвет контура или линии	Color del contorno o la línea
+Цвет букв всего блока	Color de todas las letras del bloque
+Shift — сразу поверх всех	Mayús: directamente encima de todo
+Shift — сразу под все	Mayús: directamente debajo de todo
+Копия рядом с этим объектом	Una copia junto a este objeto
+Щёлкните объект, чтобы выбрать его: тяните, меняйте размер за углы, поворачивайте круглой ручкой. Второй щелчок по тексту — печатать в нём. Delete удаляет	Haga clic en un objeto para elegirlo: arrástrelo, cambie su tamaño por las esquinas, gírelo con el asa redonda. Un segundo clic en un texto para escribir en él. Supr elimina
+Другой цвет	Otro color
+Другой цвет…	Otro color…
+Скругление	Redondeo
+Тень	Sombra
+Рамка	Marco
+Шрифт	Fuente
+Выравнивание	Alineación
+Выровнять	Alinear
+Сгруппировать	Agrupar
+Разгруппировать	Desagrupar
+Отразить	Voltear
+Без рамки	Sin marco
+Скруглённая	Redondeado
+Распределить и отразить	Distribuir y voltear
+Значок	Icono
+Значок…	Icono…
+Значки	Iconos
+Фон страницы	Fondo de página
+Фон страницы…	Fondo de página…
+Картинка для фона	Imagen de fondo
+Для всех страниц	Para todas las páginas
+Без фона	Sin fondo
+Фото в рамке…	Foto en marco…
+Фото в круге…	Foto en círculo…
+Таблица…	Tabla…
+Выберите размер страницы и шаблон. Всё на странице можно менять в самом документе.	Elija un tamaño de página y una plantilla. Todo lo que hay en la página se puede cambiar en el documento.
+Шаблон	Plantilla
+Контакты	Contacto
+name@example.com\n+7 700 000 00 00\nАлматы	name@example.com\n+7 700 000 00 00\nAlmatý
+Навыки	Habilidades
+Дизайн интерфейсов\nИсследования\nПрототипы\nРабота в команде	Diseño de interfaces\nInvestigación\nPrototipos\nTrabajo en equipo
+Языки	Idiomas
+Казахский\nРусский\nАнглийский	Kazajo\nRuso\nInglés
+Анна Иванова	Anna Ivanova
+Дизайнер интерфейсов	Diseñadora de interfaces
+Опыт	Experiencia
+Образование	Formación
+2021 — сейчас · Студия «Север»\nВела дизайн мобильного банка: от исследований до готовых экранов.\n\n2018 — 2021 · Агентство «Точка»\nСайты и приложения для магазинов и школ.	2021 – actualidad · Estudio Norte\nDiseño de un banco móvil, desde la investigación hasta las pantallas finales.\n\n2018 – 2021 · Agencia Punto\nSitios y aplicaciones para tiendas y escuelas.
+2014 — 2018 · Университет\nБакалавр, графический дизайн	2014 – 2018 · Universidad\nGrado en diseño gráfico
+Летняя\nярмарка	Feria\nde verano
+Еда, музыка и мастер-классы для всей семьи	Comida, música y talleres para toda la familia
+Когда	Cuándo
+20 июля, 12:00	20 de julio, 12:00
+Где	Dónde
+Центральный парк	Parque Central
+Вход свободный	Entrada libre
+СЕРТИФИКАТ	CERTIFICADO
+настоящим подтверждается, что	por la presente se certifica que
+Имя Фамилия	Nombre Apellido
+успешно прошёл(а) курс «Основы дизайна» и освоил(а) все его темы	ha completado con éxito el curso «Fundamentos del diseño» y domina todos sus temas
+СЧЁТ № 001	FACTURA N.º 001
+от 1 июля 2026	1 de julio de 2026
+ТОО «Ваша компания»\nг. Астана, ул. Примерная, 1\nБИН 000000000000	Su empresa S. L.\nCalle Ejemplo 1, Astaná\nBIN 000000000000
+Покупатель: ТОО «Клиент»	Cliente: Cliente S. L.
+Наименование	Concepto
+Кол-во	Cant.
+Цена	Precio
+Сумма	Importe
+Дизайн логотипа	Diseño de logotipo
+Фирменный стиль	Identidad visual
+Печать визиток	Impresión de tarjetas
+Итого: 430 000 ₸	Total: 430 000 ₸
+Оплата в течение 5 рабочих дней. Спасибо за работу с нами!	Pago en un plazo de 5 días hábiles. ¡Gracias por su confianza!
+кофейня у дома	la cafetería del barrio
+Капучино	Capuchino
+Латте	Latte
+Раф	Café raf
+Чай с травами	Té de hierbas
+Чизкейк	Tarta de queso
+Круассан	Cruasán
+Приглашение	Invitación
+Айгерим и Тимур	Aigerim y Timur
+приглашают вас разделить с ними радость этого дня	les invitan a compartir la alegría de este día
+12 сентября 2026, 17:00\nРесторан «Сад», ул. Цветочная, 5	12 de septiembre de 2026, 17:00\nRestaurante Jardín, calle de las Flores 5
+Пустой	En blanco
+Резюме	Currículum
+Флаер	Folleto
+Сертификат	Certificado
+Счёт	Factura
+Заголовок, текст, картинка, таблица, значок, фигура или фон страницы	Título, texto, imagen, tabla, icono, forma o fondo de página
+Мягкая тень под объектом	Una sombra suave bajo el objeto
+Порядок и выравнивание	Orden y alineación
+Выше или ниже других объектов, по краю или по центру, зеркально	Por encima o por debajo de otros objetos, al borde o al centro, en espejo
+Выбранное двигается вместе. Ctrl+Shift+G — разгруппировать	Lo elegido se mueve junto. Ctrl+Mayús+G desagrupa
+Объект не сдвинется и не изменится случайно	El objeto no se moverá ni cambiará por accidente
+%.1f см	%.1f cm
+Линия со стрелкой	Línea con flecha
+Начало и конец линии	Inicio y fin de la línea
+Положение и размер, см	Posición y tamaño, cm
+Выровнять между собой	Alinear entre sí
+Одинаковые промежутки	Espaciado uniforme
+Одинаковые промежутки по горизонтали	Espaciado horizontal uniforme
+Одинаковые промежутки по вертикали	Espaciado vertical uniforme
+Цвета документа	Colores del documento
+Рамка картинки	Marco de la imagen
+Другая фигура	Cambiar forma
+Мягкая	Suave
+Глубокая	Profunda
+Резкая	Nítida
+Скругление углов, пт	Redondeo de esquinas, pt
+Показать всю картинку	Mostrar toda la imagen
+Обрезать	Recortar
+Двойной щелчок по картинке. Тяните края, а саму картинку двигайте внутри рамки	Haga doble clic en una imagen. Arrastre los bordes y mueva la imagen dentro del marco
+Форма	Forma
+Другая фигура или рамка картинки	Otra forma o marco de imagen
+Цвет, толщина, штрих и концы линии	Color, grosor, guiones y extremos
+Прозрачность, тень и скругление углов	Transparencia, sombra y esquinas redondeadas
+Порядок, выравнивание, размер	Orden, alineación, tamaño
+Выше или ниже других объектов, по краю или по центру, точные числа	Encima o debajo de otros objetos, al borde o al centro, valores exactos
+Ещё раз Ctrl+D повторит и сдвиг	Ctrl+D otra vez repite también el desplazamiento
+Дублировать слайд	Duplicar diapositiva
+Копировать стиль	Copiar estilo
+Вставить стиль	Pegar estilo
+Таблицы и схемы нельзя сгруппировать	Las tablas y los esquemas no se pueden agrupar
+Объект заблокирован	El objeto está bloqueado
+Заблокировать	Bloquear
+Разблокировать	Desbloquear
+Стиль скопирован	Estilo copiado
+Удалить слайды	Eliminar diapositivas
+ · выделено: %d, %.0f × %.0f пт	 · seleccionados: %d, %.0f × %.0f pt
+Щёлкните по нужному цвету на странице	Haga clic en el color deseado de la página
+Взять со страницы	Tomar de la página
+Переход цвета	Degradado
+Строки и столбцы	Filas y columnas
+Границы ячеек можно тянуть мышью, Tab переходит к следующей ячейке	Arrastre los bordes de las celdas con el ratón; Tab pasa a la celda siguiente
+Одинаковые столбцы	Columnas iguales
+X %.0f  Y %.0f мм	X %.0f  Y %.0f mm
+%.0f мм	%.0f mm
+Ширина	Ancho
+Высота	Alto
+Угол	Ángulo
+мм	mm
+Вставить сюда	Pegar aquí
+Добавить текст	Añadir texto
+Добавить картинку…	Añadir imagen…
+Написать текст	Escribir texto
+Размер и положение…	Tamaño y posición…
+Новая страница	Página nueva
+Дублировать страницу	Duplicar página
+Переместить страницу	Mover página
+Страница добавлена	Página añadida
+Страница скопирована	Página duplicada
+Страница перемещена	Página movida
+Переместить выше	Mover hacia arriba
+Переместить ниже	Mover hacia abajo
+Ничего не найдено	No se encontró nada
+Найти значок	Buscar un icono
+Все страницы…	Todas las páginas…
+Не удалось вставить слайды	No se pudieron pegar las diapositivas
+Выберите формат слайдов и оформление. Текст, фигуры и картинки потом можно менять как угодно.	Elija el formato y el diseño. Después podrá cambiar el texto, las formas y las imágenes a su gusto.
+Формат слайда	Formato de diapositiva
+Слайды внутри	Diapositivas incluidas
+Направление	Dirección
+Куда падает тень. Alt — поворот без шага	Hacia dónde cae la sombra. Alt gira sin saltos
+Размытие, пт	Desenfoque, pt
+Расстояние, пт	Distancia, pt
+Свободно	Libre
+Как у картинки	Como la imagen
+Обрезать картинку	Recortar la imagen
+Нажмите, чтобы добавить картинку	Haga clic para añadir una imagen
+Отчёт о работе	Informe de trabajo
+Отдел или компания	Departamento o empresa
+Имя докладчика	Nombre del ponente
+Главное за период	Lo principal del periodo
+новых клиентов	clientes nuevos
+рост выручки	aumento de ingresos
+средняя оценка	valoración media
+Самый важный результат одним предложением	El resultado más importante en una frase
+Что на него повлияло	Qué influyó en él
+Что это значит для следующего периода	Qué significa para el próximo periodo
+Выручка растёт третий квартал подряд	Los ingresos crecen por tercer trimestre
+%d кв.	T%d
+Вывод	Conclusión
+Одна мысль, которую должен запомнить слушатель. Напишите её простыми словами.	La idea que el público debe recordar. Escríbala con palabras sencillas.
+План и факт	Plan y resultado
+Показатель	Indicador
+Факт	Real
+Выручка	Ingresos
+Расходы	Gastos
+Прибыль	Beneficio
+Новые клиенты	Clientes nuevos
+Подпись к таблице: период, единицы и источник данных	Pie de tabla: periodo, unidades y fuente de datos
+Что помогло и что мешало	Qué ayudó y qué lo dificultó
+Помогло	Ayudó
+Решение, которое сработало	Una decisión que funcionó
+Сильная сторона команды	Un punto fuerte del equipo
+Внешние условия	Condiciones externas
+Мешало	Dificultó
+Чего не хватило	Qué faltó
+Где потеряли время	Dónde se perdió tiempo
+Что изменим	Qué cambiaremos
+Следующие шаги	Próximos pasos
+Подготовка	Preparación
+Проверка	Revisión
+Итоги	Resultados
+Что делаем, кто отвечает и к какому сроку	Qué, quién y para cuándo
+Название продукта	Nombre del producto
+Одной фразой: что это и для кого	En una frase: qué es y para quién
+Люди тратят часы на то, что можно сделать за минуту	La gente dedica horas a lo que podría hacerse en un minuto
+Проблема, которую мы решаем	El problema que resolvemos
+Наше решение	Nuestra solución
+Быстро	Rápido
+Просто	Sencillo
+Выгодно	Rentable
+Одно-два предложения о том, что получает клиент	Una o dos frases sobre lo que obtiene el cliente
+Весь рынок	Todo el mercado
+Доступный нам	A nuestro alcance
+Цель на три года	Meta a tres años
+%s млн	%s M
+Мы растём	Estamos creciendo
+за полгода выросло число пользователей	más usuarios en medio año
+Основатель	Fundador
+Продукт	Producto
+Разработка	Desarrollo
+Продажи	Ventas
+Давайте сделаем это вместе	Hagámoslo juntos
+Что нам нужно и на что пойдут средства	Qué necesitamos y en qué se usará el dinero
+Тема урока	Tema de la clase
+Предмет, класс, имя учителя	Asignatura, curso, nombre del docente
+План урока	Plan de la clase
+Вспомним прошлую тему	Repasar el tema anterior
+Узнаем новое	Aprender algo nuevo
+Решим задачи вместе	Resolver ejercicios juntos
+Проверим себя	Comprobar lo aprendido
+%d мин	%d min
+Новое понятие	Un concepto nuevo
+Определение	Definición
+Объясните новое слово одной короткой фразой	Explique la palabra nueva en una frase corta
+Пример из жизни	Un ejemplo de la vida diaria
+Где это пригодится	Dónde resulta útil
+Сравним	Comparemos
+Сходства	Semejanzas
+Первый признак	Primer rasgo
+Второй признак	Segundo rasgo
+Третий признак	Tercer rasgo
+Различия	Diferencias
+Проверьте себя	Compruebe lo aprendido
+Напишите здесь вопрос. Правильный ответ только один.	Escriba aquí la pregunta. Solo una respuesta es correcta.
+Вариант %d	Opción %d
+Домашнее задание	Deberes
+Прочитать параграф и ответить на вопросы	Leer el capítulo y responder a las preguntas
+Решить две задачи на выбор	Resolver dos ejercicios a elegir
+Придумать свой пример	Inventar un ejemplo propio
+Срок сдачи и куда прислать работу	Fecha de entrega y adónde enviar el trabajo
+Чем вы занимаетесь	A qué se dedica
+Обо мне	Sobre mí
+Опыт и образование	Experiencia y formación
+Что вы умеете лучше всего	Lo que mejor sabe hacer
+С кем уже работали	Con quién ha trabajado
+Избранные работы	Trabajos destacados
+Проект %d	Proyecto %d
+Что сделано и для кого	Qué se hizo y para quién
+Название проекта	Nombre del proyecto
+Задача, ваше решение и результат. Двух-трёх предложений достаточно: остальное расскажет картинка.	El encargo, su solución y el resultado. Bastan dos o tres frases: la imagen cuenta el resto.
+«Отзыв клиента, которым вы гордитесь»	«Una opinión de un cliente que le enorgullece»
+Имя клиента, компания	Nombre del cliente, empresa
+Почта	Correo
+Телефон	Teléfono
+Сайт	Sitio web
+Название события	Nombre del evento
+Коротко о том, зачем прийти	En breve: por qué venir
+Дата, время и место	Fecha, hora y lugar
+Встреча гостей	Recepción de invitados
+Открытие и первое выступление	Apertura y primera charla
+Мастер-классы	Talleres
+Музыка и общение	Música y conversación
+Кто выступает	Quién interviene
+Чем известен и о чём расскажет	Por qué se le conoce y de qué hablará
+Событие в цифрах	El evento en cifras
+гостей	invitados
+выступлений	charlas
+площадки	escenarios
+вечер, который запомнится	noche para recordar
+Как добраться	Cómo llegar
+Улица, дом, вход	Calle, número, entrada
+Ближайшая остановка	Parada más cercana
+Где оставить машину	Dónde aparcar
+Ждём вас!	¡Le esperamos!
+Как зарегистрироваться и до какого числа	Cómo inscribirse y hasta cuándo
+Название презентации	Título de la presentación
+Одна мысль на слайд. Так её услышат.	Una idea por diapositiva. Así se escucha.
+Пояснение, если оно нужно	Una explicación, si hace falta
+Три причины	Tres razones
+Первая причина	Primera razón
+Вторая причина	Segunda razón
+Третья причина	Tercera razón
+Короткое объяснение в две-три строки	Una explicación breve de dos o tres líneas
+Главная цифра	La cifra clave
+Что показывает эта цифра	Qué muestra esta cifra
+Объясните, почему она важна, и сравните с чем-то знакомым слушателю.	Explique por qué importa y compárela con algo que el público conozca.
+Было и стало	Antes y después
+Было	Antes
+Как всё устроено сейчас	Cómo funciona todo ahora
+Что в этом неудобно	Qué resulta incómodo
+Стало	Después
+Что изменится	Qué cambiará
+Какой будет результат	Cuál será el resultado
+Спасибо!	¡Gracias!
+Вопросы?	¿Preguntas?
+С чего всё началось	Cómo empezó todo
+Что мы узнали	Qué hemos aprendido
+Что предлагаем	Qué proponemos
+Что дальше	Qué viene ahora
+Какой вопрос стоял перед нами	Qué pregunta teníamos delante
+Почему он важен именно сейчас	Por qué importa precisamente ahora
+Кого он касается	A quién afecta
+Что уже пробовали сделать	Qué se ha intentado ya
+Источник данных и число ответов	Fuente de datos y número de respuestas
+Суть предложения в одном абзаце.	La propuesta en un párrafo.
+Картинка справа показывает, как это будет выглядеть.	La imagen de la derecha muestra cómo quedará.
+«Цитата, которая объясняет всё лучше нас»	«Una cita que lo explica mejor que nosotros»
+Автор цитаты	Autor de la cita
+Решение, которое нужно принять сегодня	La decisión que hay que tomar hoy
+Пустая	En blanco
+Отчёт	Informe
+Питч	Pitch
+Урок	Clase
+Портфолио	Portafolio
+Событие	Evento
+Минимализм, тёмная	Minimalista, oscuro
+Минимализм, светлая	Minimalista, claro
+Номер слайда	Número de diapositiva
+Титульный слайд	Diapositiva de título
+Заголовок и текст	Título y texto
+Две колонки	Dos columnas
+Начало раздела	Inicio de sección
+Картинка и текст	Imagen y texto
+Большая картинка	Imagen grande
+Три картинки	Tres imágenes
+Главная мысль	Idea principal
+Только заголовок	Solo título
+Пустой слайд	Diapositiva en blanco
+Скругление %g пт	Redondeo %g pt
+Все углы	Todas las esquinas
+Каждый угол	Cada esquina
+С заливкой	Con relleno
+Только контур	Solo contorno
+Точка у угла скругляет только его. То же даёт Alt	El punto de una esquina redondea solo esa esquina. Alt hace lo mismo
+Вынуть картинку из фигуры	Sacar la imagen de la forma
+Поместить картинку в фигуру	Poner una imagen en la forma
+Убрать фон	Quitar el fondo
+Восстановить фон	Restaurar el fondo
+Допуск цвета	Tolerancia de color
+Оставить	Conservar
+Щёлкните по месту на картинке, чтобы оставить или стереть его	Haga clic en una zona de la imagen para conservarla o borrarla
+Фон этой картинки убрать нельзя	No se puede quitar el fondo de esta imagen
+Любая фигура. Перетащите картинку на фигуру или вставьте её, когда фигура выбрана	Cualquier forma. Arrastre una imagen a una forma o péguela con la forma seleccionada
+На этом компьютере, без сети. Щелчками по картинке можно поправить	En este equipo, sin red. Haga clic en la imagen para corregir
+Файлы с паролем	Archivos con contraseña
+Карта мира в диаграммах	Mapa mundial en los gráficos
+Принтер…	Impresora…
+Программы по умолчанию выбираются в настройках системы: Docs уже есть в списке для документов, таблиц, презентаций и PDF.	Las aplicaciones predeterminadas se eligen en la configuración del sistema: Docs ya está en la lista para documentos, hojas de cálculo, presentaciones y PDF.
+Открыть настройки системы	Abrir la configuración del sistema
+Шрифты, совместимые с Office	Fuentes compatibles con Office

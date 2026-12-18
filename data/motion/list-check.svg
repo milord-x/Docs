@@ -1,0 +1,42 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-list-check" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-list-check-1{0%{opacity:0.2}74%{opacity:0.2}100%{opacity:0}}
+.doc-list-check-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-list-check-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-list-check-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-list-check-3{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-list-check-4{0%{opacity:0.2}74%{opacity:0.2}100%{opacity:0}}
+.doc-list-check-4{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-list-check-5{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-list-check-5{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-list-check-6{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-list-check-7{0%{opacity:0.2}74%{opacity:0.2}100%{opacity:0}}
+.doc-list-check-7{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-list-check-8{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-list-check-8{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-list-check-9{opacity:1;transition:opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-list-check:hover .doc-list-check-1,.i-list-check.hover .doc-list-check-1{animation:doc-list-check-1 142ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-list-check:hover .doc-list-check-2,.i-list-check.hover .doc-list-check-2{animation:doc-list-check-2 142ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-list-check:hover .doc-list-check-3,.i-list-check.hover .doc-list-check-3{opacity:0.46;transition:opacity 212ms cubic-bezier(.28,.52,.28,1) 48ms}
+.i-list-check:hover .doc-list-check-4,.i-list-check.hover .doc-list-check-4{animation:doc-list-check-4 142ms cubic-bezier(.32,.06,.34,1) 59ms both;opacity:0;transition:none}
+.i-list-check:hover .doc-list-check-5,.i-list-check.hover .doc-list-check-5{animation:doc-list-check-5 142ms cubic-bezier(.25,.05,.36,1) 59ms both;stroke-dashoffset:0;transition:none}
+.i-list-check:hover .doc-list-check-6,.i-list-check.hover .doc-list-check-6{opacity:0.46;transition:opacity 153ms cubic-bezier(.28,.52,.28,1) 107ms}
+.i-list-check:hover .doc-list-check-7,.i-list-check.hover .doc-list-check-7{animation:doc-list-check-7 142ms cubic-bezier(.32,.06,.34,1) 118ms both;opacity:0;transition:none}
+.i-list-check:hover .doc-list-check-8,.i-list-check.hover .doc-list-check-8{animation:doc-list-check-8 142ms cubic-bezier(.25,.05,.36,1) 118ms both;stroke-dashoffset:0;transition:none}
+.i-list-check:hover .doc-list-check-9,.i-list-check.hover .doc-list-check-9{opacity:0.46;transition:opacity 94ms cubic-bezier(.28,.52,.28,1) 166ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3.5 5.5l1.5 1.5l2.5 -2.5" stroke-width="2" data-part="guide7" class="doc-list-check-1" />
+    <path d="M3.5 5.5l1.5 1.5l2.5 -2.5" data-part="c1" pathLength="1" class="doc-list-check-2" />
+    <path d="M3.5 11.5l1.5 1.5l2.5 -2.5" stroke-width="2" data-part="guide8" class="doc-list-check-4" />
+    <path d="M3.5 11.5l1.5 1.5l2.5 -2.5" data-part="c2" pathLength="1" class="doc-list-check-5" />
+    <path d="M3.5 17.5l1.5 1.5l2.5 -2.5" stroke-width="2" data-part="guide9" class="doc-list-check-7" />
+    <path d="M3.5 17.5l1.5 1.5l2.5 -2.5" data-part="c3" pathLength="1" class="doc-list-check-8" />
+    <path d="M11 6l9 0" data-part="l1" class="doc-list-check-3" />
+    <path d="M11 12l9 0" data-part="l2" class="doc-list-check-6" />
+    <path d="M11 18l9 0" data-part="l3" class="doc-list-check-9" />
+  </g>
+</svg>

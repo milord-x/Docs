@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-crop" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-crop-1{transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-crop-2{transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-crop-3{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-crop:hover .doc-crop-1,.i-crop.hover .doc-crop-1{transform:translate(1.5px,-1.5px);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-crop:hover .doc-crop-2,.i-crop.hover .doc-crop-2{transform:translate(-1.5px,1.5px);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-crop:hover .doc-crop-3,.i-crop.hover .doc-crop-3{fill-opacity:0.22;transition:fill-opacity 170ms cubic-bezier(.28,.52,.28,1) 30ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M9.5 9.5h5v5h-5z" fill="currentColor" stroke="none" data-part="kept" class="doc-crop-3" />
+    <path d="M8 5v10a1 1 0 0 0 1 1h10" data-part="a" class="doc-crop-1" />
+    <path d="M5 8h10a1 1 0 0 1 1 1v10" data-part="b" class="doc-crop-2" />
+  </g>
+</svg>

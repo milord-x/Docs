@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-line-height" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-line-height-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-line-height-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-line-height-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-line-height-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-line-height-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-line-height:hover .doc-line-height-1,.i-line-height.hover .doc-line-height-1{transform:translate(0px,-2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-line-height:hover .doc-line-height-2,.i-line-height.hover .doc-line-height-2{transform:translate(0px,2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-line-height:hover .doc-line-height-3,.i-line-height.hover .doc-line-height-3{transform:translate(0px,0px) rotate(0deg) scale(1,1.2857142857142858);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-line-height:hover .doc-line-height-4,.i-line-height.hover .doc-line-height-4{transform:translate(0px,-2px) rotate(0deg) scale(1,1);transition:transform 162ms cubic-bezier(.28,.52,.28,1.16) 38ms}
+.i-line-height:hover .doc-line-height-5,.i-line-height.hover .doc-line-height-5{transform:translate(0px,2px) rotate(0deg) scale(1,1);transition:transform 162ms cubic-bezier(.28,.52,.28,1.16) 38ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 8l3 -3l3 3" data-part="uh" class="doc-line-height-1" />
+    <path d="M3 16l3 3l3 -3" data-part="dh" class="doc-line-height-2" />
+    <path d="M6 5l0 14" data-part="shaft" class="doc-line-height-3" />
+    <path d="M13 6l7 0" data-part="t1" class="doc-line-height-4" />
+    <path d="M13 12l7 0" data-part="t2" />
+    <path d="M13 18l7 0" data-part="t3" class="doc-line-height-5" />
+  </g>
+</svg>

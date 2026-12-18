@@ -1,0 +1,2201 @@
+@months	Yanvar|Fevral|Mart|Aprel|May|Iyun|Iyul|Avgust|Sentyabr|Oktyabr|Noyabr|Dekabr
+@months-of	yanvar|fevral|mart|aprel|may|iyun|iyul|avgust|sentyabr|oktyabr|noyabr|dekabr
+@mon	yan|fev|mar|apr|may|iyn|iyl|avg|sen|okt|noy|dek
+@days	Yakshanba|Dushanba|Seshanba|Chorshanba|Payshanba|Juma|Shanba
+@day	Yak|Dush|Sesh|Chor|Pay|Jum|Shan
+Ответ оборван: достигнут предел длины. Его можно увеличить в настройках сервиса.	Javob uzilib qoldi: uzunlik chegarasiga yetildi. Uni xizmat sozlamalarida oshirishingiz mumkin.
+Модель ничего не ответила. Попробуйте спросить иначе или выберите другую модель.	Model hech narsa yubormadi. Boshqa soʻzlar bilan urinib koʻring yoki boshqa model tanlang.
+Сначала подключите ИИ и выберите модель	Avval SI ulang va model tanlang
+Слишком много шагов подряд, остановился. Уточните задачу.	Ketma-ket juda koʻp qadam, toʻxtatildi. Vazifani aniqroq yozing.
+Не получилось	Oʻxshamadi
+Модель повторяет одно и то же действие, остановился.	Model bir xil qadamni takrorlayveradi, toʻxtatildi.
+Смотрю руководство	Qoʻllanma oʻqilmoqda
+Показываю кнопку	Tugma koʻrsatilmoqda
+Создаю документ	Hujjat yaratilmoqda
+Читаю документ	Hujjat oʻqilmoqda
+Ищу «%s»	“%s” qidirilmoqda
+Показываю место	Joy koʻrsatilmoqda
+Готовлю правку	Oʻzgartirish tayyorlanmoqda
+Это место уже не найти: документ изменился	Bu joy endi yoʻq: hujjat oʻzgargan
+Подумал	Oʻylab koʻrdi
+Думал %d с	%d s oʻyladi
+Думаю…	Oʻylamoqda…
+не вышло	xato
+Изменения в документе	Hujjatdagi oʻzgarishlar
+Ещё %d	yana %d ta
+Отменено	Bekor qilindi
+Документ уже менялся после этой правки. Используйте Ctrl+Z.	Bu oʻzgartirishdan keyin hujjat oʻzgargan. Ctrl+Z dan foydalaning.
+Применено	Qoʻllandi
+Отклонено	Rad etildi
+Отклонить	Rad etish
+Ещё раз	Qayta urinish
+Текст открытых документов будет уходить по домашней сети на %s. Подключайте только свой сервер.	Ochiq hujjatlar matni uy tarmogʻingiz orqali %s ga yuboriladi. Faqat oʻzingizning serveringizni ulang.
+Текст открытых документов будет уходить через интернет на %s. Владелец сервера сможет его прочитать. Не отправляйте так секретные файлы.	Ochiq hujjatlar matni internet orqali %s ga yuboriladi. Server egasi uni oʻqiy oladi. Maxfiy fayllarni bunday yubormang.
+Разрешить	Ruxsat berish
+Отправлять документы этому сервису?	Hujjatlar ushbu xizmatga yuborilsinmi?
+Найти модель	Model topish
+Настройки ИИ	SI sozlamalari
+Подключите свой ИИ	SI ni ulang
+Спросите о документе, попросите что-то найти или изменить	Hujjat haqida soʻrang yoki biror narsani topishni yoki oʻzgartirishni soʻrang
+Спросите, как что-то сделать в Docs, или попросите создать документ	Docs da biror ishni qanday qilishni soʻrang yoki yangi hujjat soʻrang
+Ollama, LM Studio и другие программы на этом компьютере работают без интернета. Ещё можно подключить свой сервер или сервис с ключом.	Ushbu kompyuterdagi Ollama, LM Studio va boshqa dasturlar internetsiz ishlaydi. Oʻz serveringizni yoki kalitli xizmatni ham ulashingiz mumkin.
+Подключить	Ulash
+Какие главные выводы из этой таблицы?	Bu jadvaldagi asosiy xulosalar qanday?
+Добавь строку с итогами	Jami qatorini qoʻshing
+Найди ошибки и странные значения	Xato va gʻalati qiymatlarni toping
+О чём эта презентация?	Bu taqdimot nima haqida?
+Сделай заголовки короче и ярче	Sarlavhalarni qisqaroq va kuchliroq qiling
+Напиши, что говорить на каждом слайде	Har bir slaydda nima deyish kerakligini yozing
+Перескажи документ коротко	Hujjatni qisqacha bayon qiling
+Где говорится о сроках и деньгах?	Muddatlar va pul haqida qayerda gap boradi?
+Найди и исправь ошибки в тексте	Matndagi xatolarni toping va tuzating
+Объясни эту страницу простыми словами	Bu sahifani oddiy soʻzlar bilan tushuntiring
+Создай таблицу расходов на месяц	Oylik xarajatlar jadvalini yarating
+Что умеет Docs?	Docs nimalarga qodir?
+Как выделить текст маркером в PDF?	PDF da matnni qanday ajratib koʻrsataman?
+Подключить ИИ	SI ulash
+Выбрать модель	Model tanlash
+Спросите что-нибудь	Istalgan narsani soʻrang
+Сервис не принял ключ	Xizmat kalitni qabul qilmadi
+На счёте сервиса закончились средства	Xizmat hisobidagi mablagʻ tugagan
+Адрес или модель не найдены	Manzil yoki model topilmadi
+Запрос слишком большой для этой модели	Soʻrov bu model uchun juda katta
+Слишком много запросов, подождите немного	Soʻrovlar juda koʻp, biroz kuting
+Сервер перенаправляет на другой адрес. Укажите конечный адрес.	Server boshqa manzilga yoʻnaltiryapti. Yakuniy manzilni kiriting.
+Сервер сообщил об ошибке	Server xato haqida xabar berdi
+Сервер не принял запрос	Server soʻrovni qabul qilmadi
+Остановлено	Toʻxtatildi
+Не удалось проверить сертификат сервера	Server sertifikatini tekshirib boʻlmadi
+%s не отвечает. Запущен ли сервер?	%s javob bermayapti. Server ishlayaptimi?
+Адрес не найден. Проверьте его и подключение к сети.	Manzil topilmadi. Uni va tarmoq ulanishingizni tekshiring.
+Сервер слишком долго не отвечает	Server juda uzoq javob beryapti
+Нет связи с сервером: %s	Server bilan aloqa yoʻq: %s
+Сервис отказался отвечать (%s)	Xizmat javob berishdan bosh tortdi (%s)
+Сервер прислал пустой ответ	Server boʻsh javob yubordi
+Связь оборвалась, ответ получен не полностью	Aloqa uzildi, javob toʻliq emas
+Ответ сервера слишком большой	Server javobi juda katta
+Неверный адрес сервера	Server manzili notoʻgʻri
+Сервер отвечает, но в нём нет ни одной модели	Server javob beryapti, lekin unda modellar yoʻq
+По этому адресу отвечает не ИИ-сервис	Bu manzilda javob berayotgan narsa SI xizmati emas
+Мой сервер	Mening serverim
+Ключ не найден в хранилище паролей. Введите его заново.	Kalit parollar omborida yoʻq. Uni qaytadan kiriting.
+На устройстве	Shu qurilmada
+Своя сеть	Oʻz tarmogʻi
+Интернет	Internet
+ИИ-сервер	SI serveri
+Ищу программы с ИИ…	SI dasturlari qidirilmoqda…
+Всё найденное уже подключено	Topilgan hamma narsa allaqachon ulangan
+Запущенных программ не видно	Ishlab turgan dasturlar topilmadi
+Docs узнаёт Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All и другие. В LM Studio и Jan нужно включить локальный сервер.	Docs Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All va boshqalarni taniydi. LM Studio va Jan da lokal serverni yoqish kerak.
+Искать снова	Qayta qidirish
+ИИ-помощник	SI yordamchisi
+Docs не содержит своего ИИ. Подключите тот, что уже работает у вас: он будет искать по документам, объяснять и править их.	Docs ning oʻz SI si yoʻq. Oʻzingiz ishlatadiganini ulang: u hujjatlaringizdan qidiradi, ularni tushuntiradi va tahrirlaydi.
+Подключено	Ulangan
+модель не выбрана	model tanlanmagan
+На этом устройстве	Shu qurilmada
+Так безопаснее всего: документы не покидают компьютер.	Eng xavfsiz usul: hujjatlar kompyuterdan hech qachon chiqmaydi.
+Через интернет или по сети	Internet yoki tarmoq orqali
+Подключить по API	API orqali ulash
+Текст документов уходит на чужой сервер и может утечь	Hujjat matni birovning serveriga yuboriladi va sizib chiqishi mumkin
+Добавить	Qoʻshish
+Поведение	Xulq-atvor
+Спрашивать перед правкой	Tahrirlashdan oldin soʻrash
+Показывать, что изменится, и ждать вашего согласия	Nima oʻzgarishini koʻrsatadi va roziligingizni kutadi
+Помнить чаты	Suhbatlarni eslab qolish
+Хранится только на этом устройстве, не дольше 30 дней	Faqat shu qurilmada, koʻpi bilan 30 kun saqlanadi
+Не вижу здесь адреса сервера или ключа	Bu yerda server manzili ham, kalit ham koʻrinmayapti
+Файл с настройками	Sozlamalar fayli
+Другой адрес	Boshqa manzil
+Вставьте что есть	Borini qoʻying
+Дальше	Keyingisi
+Адрес, ключ, строки из .env или команда curl	Manzil, kalit, .env qatorlari yoki curl buyrugʻi
+Из файла	Fayldan
+Docs сам найдёт адрес, ключ и модель и узнает сервис	Docs manzil, kalit va modelni topadi, xizmatni taniydi
+Своя программа или домашний сервер	Oʻz dasturi yoki uy serveri
+Сервисы в интернете получают текст ваших документов. Данные могут утечь.	Internetdagi xizmatlar hujjatlaringiz matnini oladi. Maʼlumotlar sizib chiqishi mumkin.
+Ключ пойдёт по открытому соединению, его могут перехватить. Используйте адрес с https.	Kalit ochiq ulanish orqali oʻtadi va tutib olinishi mumkin. https manzilidan foydalaning.
+Текст документов будет уходить на этот сервер. Данные могут утечь.	Hujjat matni shu serverga yuboriladi. Maʼlumotlar sizib chiqishi mumkin.
+Эта модель работает не на вашем компьютере, а в облаке её владельца.	Bu model kompyuteringizda emas, egasining bulutida ishlaydi.
+Данные идут по домашней сети без шифрования. Подключайте только свой сервер.	Maʼlumotlar uy tarmogʻingiz orqali shifrlanmasdan oʻtadi. Faqat oʻzingizning serveringizni ulang.
+Ключ сохранён в хранилище паролей	Kalit parollar omborida saqlanadi
+Работает. Найдено: %d %s	Ishlaydi. Topildi: %d %s
+Сервер найден. Ему нужен ключ.	Server topildi. Unga kalit kerak.
+Введите ключ, чтобы проверить связь	Ulanishni tekshirish uchun kalitni kiriting
+Проверяю связь…	Ulanish tekshirilmoqda…
+Подключено. Помощник открывается листком в верхней панели или Alt+A.	Ulandi. Yordamchini yuqori paneldagi varaqcha yoki Alt+A orqali oching.
+Отключить	Uzish
+Отключить «%s»?	“%s” uzilsinmi?
+Адрес, настройки и ключ будут удалены из Docs. Сам сервис не изменится.	Manzil, sozlamalar va kalit Docs dan olib tashlanadi. Xizmatning oʻzi oʻzgarmaydi.
+Свой сервер	Oʻz serveri
+Адрес	Manzil
+Обычно не нужен	Odatda kerak emas
+Вставьте ключ	Kalitni qoʻying
+Получить ключ	Kalit olish
+Ключ	Kalit
+Выберите из списка или впишите	Roʻyxatdan tanlang yoki yozing
+Список	Roʻyxat
+Модель	Model
+Доверять серверу	Bu serverga ishonish
+Проверить связь	Ulanishni tekshirish
+Подробные настройки	Batafsil sozlamalar
+Ответы	Javoblar
+Авто	Avtomatik
+Точнее	Aniq
+Обычно	Oddiy
+Свободнее	Erkin
+Характер	Xarakter
+Температура модели	Model harorati
+Выкл.	Oʻchiq
+Вкл.	Yoqilgan
+Размышления	Mulohaza
+Медленнее, но лучше на сложных вопросах	Sekinroq, lekin qiyin savollarda yaxshiroq
+Память на разговор	Suhbat xotirasi
+Сколько текста помещается за раз. Больше нужно для длинных документов.	Bir vaqtda qancha matn sigʻadi. Uzun hujjatlar uchun koʻproq kerak.
+Длина ответа	Javob uzunligi
+Предел в токенах	Tokenlarda chegara
+Ваши пожелания	Istaklaringiz
+Например: отвечай коротко, обращайся на «ты»	Masalan: javoblar qisqa boʻlsin, oddiy soʻzlar ishlating
+Соединение	Ulanish
+Название	Nomi
+Протокол	Protokol
+Docs определяет его сам	Docs uni oʻzi aniqlaydi
+Родные	Mahalliy
+Текстом	Matn sifatida
+Вызов инструментов	Vositalarni chaqirish
+Как модель ищет и правит. «Текстом» подходит простым моделям.	Model qanday qidiradi va tahrirlaydi. “Matn sifatida” oddiy modellarga mos.
+1 мин	1 daq
+3 мин	3 daq
+10 мин	10 daq
+30 мин	30 daq
+Ждать ответа	Javobni kutish
+Большие модели долго загружаются	Katta modellar uzoq yuklanadi
+Заголовок для ключа	Kalit sarlavhasi
+Если сервер ждёт ключ не в обычном месте	Server kalitni odatiy boʻlmagan joyda kutsa
+Дополнительные заголовки	Qoʻshimcha sarlavhalar
+По одному в строке, «Имя: значение». Секреты сюда не пишите.	Har qatorda bittadan, “Nomi: qiymat”. Bu yerga sirlarni yozmang.
+Выделить маркером	Ajratib koʻrsatish
+Подчеркнуть	Tagiga chizish
+Зачеркнуть	Ustini chizish
+Повернуть страницу	Sahifani aylantirish
+Основное	Umumiy
+Внешний вид	Koʻrinish
+Документы	Hujjatlar
+Открытие файлов	Fayllarni ochish
+Приватность	Maxfiylik
+Меню, подсказки и ответы программы	Dasturning menyulari, maslahatlari va javoblari
+Главная	Bosh sahifa
+Последний документ	Oxirgi hujjat
+При запуске	Ishga tushganda
+Что показать, если файл не выбран	Fayl tanlanmaganda nimani koʻrsatish
+Заставка при запуске	Ochilish animatsiyasi
+Короткая анимация логотипа, она не задерживает открытие	Qisqa logotip animatsiyasi, ochilishni kechiktirmaydi
+Сохранение	Saqlash
+5 мин	5 daq
+Автосохранение	Avtosaqlash
+Только для уже сохранённых файлов и только без потери данных	Faqat allaqachon saqlangan fayllar uchun va hech narsa yoʻqolmasa
+Копия оригинала	Asl nusxa
+Перед первой записью Docs откладывает исходный файл и хранит его 30 дней	Birinchi yozishdan oldin Docs asl faylni chetga olib, 30 kun saqlaydi
+Отложенные оригиналы	Saqlangan asllar
+Если правка не удалась, исходный файл лежит здесь	Tahrir xato ketgan boʻlsa, asl fayl shu yerda
+Открыть папку	Papkani ochish
+Оформление относится к программе. Документы сохраняют свой вид и свои шрифты.	Bu dasturning koʻrinishi. Hujjatlar oʻz koʻrinishi va shriftlarini saqlaydi.
+Размер интерфейса	Interfeys oʻlchami
+Текст меню, панелей и настроек	Menyu, panel va sozlamalar matni
+Анимации	Animatsiyalar
+Плавная прокрутка, движение иконок и появление текста	Silliq aylantirish, harakatlanuvchi piktogrammalar va paydo boʻluvchi matn
+Строка состояния	Holat paneli
+Размер файла, слова и выделение внизу окна	Fayl hajmi, soʻzlar va belgilangan qism oynaning pastida
+Чтение в темноте	Qorongʻida oʻqish
+Книги	Kitoblar
+Все страницы	Barcha sahifalar
+Тёмные страницы	Qora sahifalar
+Светлый текст на чёрном для книг, PDF и DjVu. Файл не меняется.	Kitoblar, PDF va DjVu uchun qora fonda ochiq matn. Fayl oʻzgarmaydi.
+Открытие	Ochish
+Просмотра	Koʻrish
+Правки	Tahrirlash
+Открывать для	Nima uchun ochish
+PDF и книги всегда открываются для просмотра	PDF fayllar va kitoblar doim koʻrish uchun ochiladi
+Продолжать с места	Toʻxtagan joydan davom etish
+Возвращаться на страницу, где вы остановились	Turgan sahifangizga qaytish
+Боковая панель	Yon panel
+Сразу показывать страницы, слайды и оглавление	Sahifalar, slaydlar va mundarijani birdan koʻrsatish
+PDF и книги	PDF va kitoblar
+Удобный	Qulay
+По ширине	Kenglikka moslash
+Страница	Sahifa
+Начальный масштаб	Boshlangʻich masshtab
+Таблицы	Elektron jadvallar
+Презентации	Taqdimotlar
+PDF и страницы	PDF va sahifalar
+Комиксы	Komikslar
+Письма и блокноты	Pochta va daftarlar
+Веб-страницы	Veb-sahifalar
+Сначала установите Docs в систему	Avval Docs ni tizimga oʻrnating
+Нет другой программы для этих файлов	Bu fayllar uchun boshqa dastur yoʻq
+Какие файлы система открывает в Docs двойным щелчком	Tizim qaysi fayllarni ikki marta bosganda Docs da ochadi
+Включить для всех документов	Barcha hujjatlar uchun yoqish
+Удалить эти данные?	Bu maʼlumotlar oʻchirilsinmi?
+Сами документы останутся на месте.	Hujjatlarning oʻzi joyida qoladi.
+Удалено	Oʻchirildi
+Docs не собирает статистику. Документ покидает программу только тогда, когда вы спрашиваете подключённого вами ИИ.	Docs statistika yigʻmaydi. Hujjat dasturdan faqat siz ulagan SI dan nimadir soʻraganingizda chiqadi.
+Память программы	Dastur xotirasi
+Недавние документы	Soʻnggi hujjatlar
+Список и превью на главной	Bosh ekrandagi roʻyxat va oldindan koʻrishlar
+История чатов с ИИ	SI suhbatlari tarixi
+Спрашивать перед открытием ссылок	Havolalarni ochishdan oldin soʻrash
+Показывать адрес, прежде чем открыть его в браузере	Brauzerda ochishdan oldin manzilni koʻrsatish
+Что сохранено на этом устройстве	Shu qurilmada saqlanadi
+Превью документов	Hujjatlarni oldindan koʻrish
+Места в книгах и PDF	Kitob va PDF dagi joylar
+Чаты с ИИ	SI suhbatlari
+Копии оригиналов	Asl nusxalar
+Файл	Fayl
+Правка	Tahrirlash
+Жирный	Qalin
+Курсив	Yotiq
+Вид	Koʻrinish
+Открыть или закрыть чат	Suhbatni ochish yoki yopish
+Отправить	Yuborish
+Новая строка	Yangi qator
+Остановить ответ	Javobni toʻxtatish
+Программа	Dastur
+Работают в любой раскладке клавиатуры	Ular istalgan klaviatura tartibida ishlaydi
+Окно и элементы управления	Oyna va boshqaruv elementlari
+Текст и рисование	Matn va chizish
+Векторные рисунки	Vektor rasmlar
+Чтение офисных форматов	Ofis formatlarini oʻqish
+Связь с ИИ и хранение ключей	SI bilan ulanish va kalit saqlash
+Иконки	Piktogrammalar
+Логотипы ИИ-сервисов	SI xizmatlari logotiplari
+Документы, таблицы, презентации и книги в одном тихом окне	Hujjatlar, jadvallar, taqdimotlar va kitoblar bitta sokin oynada
+Форматы	Formatlar
+Из чего сделано	Qurilgan
+Docs распространяется по лицензии AGPL-3.0: программу можно свободно использовать, изучать и менять. Логотипы сервисов принадлежат их владельцам.	Docs AGPL-3.0 litsenziyasi ostida: uni erkin ishlatish, oʻrganish va oʻzgartirish mumkin. Xizmat logotiplari egalariga tegishli.
+Скопировать сведения о системе	Tizim maʼlumotlarini nusxalash
+Автосохранение не удалось	Avtosaqlash muvaffaqiyatsiz tugadi
+Комикс	Komiks
+Веб-страница	Veb-sahifa
+Пусто	Boʻsh
+Такую ссылку Docs не открывает	Docs bunday havolalarni ochmaydi
+Письмо	Pochta
+Блокнот Jupyter	Jupyter daftari
+Без темы	Mavzusiz
+От	Kimdan
+Кому	Kimga
+Копия	Nusxalash
+Вложения	Ilovalar
+Это не блокнот Jupyter	Bu Jupyter daftari emas
+[рисунок]	[rasm]
+Открыть ссылку?	Havola ochilsinmi?
+ничего не найдено	hech narsa topilmadi
+Ключ действует, пока Docs открыт: хранилища паролей нет	Kalit Docs ochiq turganda ishlaydi: parollar ombori yoʻq
+Описания фигур и стилей таблиц	Shakl va jadval uslublari taʼriflari
+Запрещено	Rad etildi
+Разрешено до конца чата	Suhbat tugaguncha ruxsat berildi
+Разрешено	Ruxsat berildi
+Всегда	Har doim
+Запретить	Rad etish
+%s запустится на этом компьютере в папке проекта и сможет читать её файлы. Текст документа и файлов уйдёт на сервер модели, которую вы там выбрали. Не отправляйте так секретные файлы.	%s shu kompyuterda, loyiha papkasida ishga tushadi va uning fayllarini oʻqiy oladi. Hujjat va fayllar matni u yerda tanlangan model serveriga yuboriladi. Maxfiy fayllarni bunday yubormang.
+Агент	Agent
+Усилие	Ish kuchi
+Сначала войдите в %s: выполните в терминале команду «%s».	Avval %s ga kiring: terminalda “%s” ni ishga tushiring.
+%s неожиданно завершился: %.300s	%s kutilmaganda tugadi: %.300s
+%s неожиданно завершился	%s kutilmaganda tugadi
+%s хочет выполнить команду	%s buyruq bajarmoqchi
+%s хочет изменить файлы	%s fayllarni oʻzgartirmoqchi
+%s хочет выйти в интернет	%s internetdan foydalanmoqchi
+%s хочет прочитать файлы	%s fayllarni oʻqimoqchi
+%s хочет использовать инструмент	%s vositadan foydalanmoqchi
+Читает файлы	Fayllar oʻqilmoqda
+Правит файлы	Fayllar tahrirlanmoqda
+Удаляет файлы	Fayllar oʻchirilmoqda
+Переносит файлы	Fayllar koʻchirilmoqda
+Ищет в проекте	Loyihada qidirilmoqda
+Выполняет команду	Buyruq bajarilmoqda
+Смотрит в интернете	Internetda qidirilmoqda
+Обдумывает	Oʻylanmoqda
+Использует инструмент	Vosita ishlatilmoqda
+По умолчанию	Odatiy
+%s просит больше прав	%s koʻproq huquq soʻramoqda
+Модель отказалась отвечать на это.	Model bunga javob berishdan bosh tortdi.
+Ответ оборван: достигнут предел длины.	Javob uzilib qoldi: uzunlik chegarasiga yetildi.
+%s не отвечает	%s javob bermayapti
+Программа «%s» не найдена на этом компьютере	“%s” dasturi bu kompyuterda topilmadi
+Этой модели больше нет бесплатно (HTTP 404). Docs не переключается на платную: выберите другую модель с «:free».	Bu model endi bepul emas (HTTP 404). Docs pullisiga oʻtmaydi: “:free” bilan tugaydigan boshqa model tanlang.
+Своя программа	Mening dasturim
+Программы с агентами	Agentli dasturlar
+Установлен на этом компьютере	Shu kompyuterda oʻrnatilgan
+Другая программа	Boshqa dastur
+opencode, Codex, Claude Code и другие: сеанс откроется в корне проекта, а общаться вы будете здесь	opencode, Codex, Claude Code va boshqalar: seans loyiha ildizida ochiladi va siz u bilan shu yerda gaplashasiz
+Запускаются у вас, но текст отправляют на сервер своей модели.	Ular kompyuteringizda ishlaydi, lekin matnni oʻz modelining serveriga yuboradi.
+Программа сможет без спроса менять файлы проекта и выполнять команды. Текст документов уйдёт на сервер выбранной в ней модели.	Dastur loyiha fayllarini oʻzgartira va buyruqlarni soʻramasdan bajara oladi. Hujjatlar matni unda tanlangan model serveriga yuboriladi.
+Программа работает на этом компьютере, но текст документов отправляет на сервер выбранной в ней модели.	Dastur shu kompyuterda ishlaydi, lekin hujjatlar matnini unda tanlangan model serveriga yuboradi.
+Готово к работе: %s	Tayyor: %s
+Запускаю и спрашиваю, что она умеет…	Ishga tushirilib, nimalar qila olishi soʻralmoqda…
+Как в программе	Dasturdagidek
+Кем программа работает: сборка, план или ваши агенты	U ishlaydigan rol: qurish, rejalashtirish yoki oʻz agentlaringiz
+Больше усилий, лучше ответ и дольше ждать	Koʻproq kuch yaxshiroq javoblar va uzoqroq kutishni beradi
+Только читает файлы проекта. Команды и изменения запрещены.	Faqat loyiha fayllarini oʻqiydi. Buyruqlar va oʻzgartirishlar taqiqlangan.
+Читает сама, остальное спрашивает в чате.	Oʻzi oʻqiydi, qolgan hamma narsani suhbatda soʻraydi.
+Меняет файлы проекта и выполняет команды без вопросов.	Loyiha fayllarini oʻzgartiradi va buyruqlarni soʻramasdan bajaradi.
+Корень проекта, в котором лежит документ	Hujjat joylashgan loyihaning ildizi
+Рабочая папка	Ishchi papka
+Команда запуска	Ishga tushirish buyrugʻi
+Подойдёт любая программа, которая понимает Agent Client Protocol (ACP)	Agent Client Protocol (ACP) da gaplashadigan istalgan dastur mos keladi
+Что ей можно	Nima qila oladi
+Читать	Oʻqish
+Спрашивать	Soʻrash
+Всё самой	Hammasi
+Доступ к проекту	Loyihaga kirish
+Где открывать сеанс	Seansni qayerda ochish
+Её другие подключения	Uning boshqa ulanishlari
+Почта, мессенджеры, GitHub и всё, что к ней подключено. Документ с чужим текстом мог бы ими воспользоваться.	Pochta, messenjerlar, GitHub va unga ulangan boshqa hamma narsa. Begona matnli hujjat ulardan foydalanib ketishi mumkin.
+Оставлять чаты в её истории	Suhbatlarni uning tarixida saqlash
+Иначе сеанс удаляется вместе с чатом	Aks holda seans suhbat bilan birga oʻchiriladi
+Язык, запуск и сохранение	Til, ishga tushirish va saqlash
+Как открываются файлы и с какого места	Fayllar qanday ochiladi va oʻqish qayerda davom etadi
+Что Docs помнит и что покидает компьютер	Docs nimani eslab qoladi va nima bu kompyuterdan chiqadi
+Читаю документы папки: %d из %d	Papka oʻqilmoqda: %d / %d
+Ищу в папке	Papkada qidirilmoqda
+Открываю «%s»	“%s” ochilmoqda
+Ищу в папке «%s»	Papkada “%s” qidirilmoqda
+Смотрю, что в папке	Papka koʻrib chiqilmoqda
+Читаю «%s»	“%s” oʻqilmoqda
+Этого документа больше нет на прежнем месте	Bu hujjat endi avvalgi joyida emas
+модели, с которой работает %s	%s ishlatadigan modeldan
+Искать ответы в папке «%s»?	Javoblarni “%s” papkasidan izlaymizmi?
+Файлы читает и просматривает сам Docs на этом компьютере. Но отрывки, из которых складывается ответ, уйдут на сервер %s. Если в папке есть секретные документы, выберите другую.	Docs shu kompyuterdagi fayllarni oʻzi oʻqiydi va qidiradi. Lekin javob tuziladigan parchalar %s serveriga yuboriladi. Papkada maxfiy hujjatlar boʻlsa, boshqasini tanlang.
+Папка для поиска	Qidiriladigan papka
+Где искать ответы	Javoblarni qayerdan izlash
+Только открытый документ	Faqat ochiq hujjat
+Без папки	Papkasiz
+Другая папка…	Boshqa papka…
+Прочитано %d из %d	%d / %d oʻqildi
+Привет, я Листик	Salom, men Varaqchaman
+Спросите сразу обо всех документах папки «%s»	“%s” papkasidagi barcha hujjatlar haqida birdan soʻrang
+Найди ответ в папке документов	Hujjatlar papkasidan javob topish
+Какие документы здесь лежат и о чём они?	Bu yerda qanday hujjatlar bor va ular nima haqida?
+Где в этих документах говорится о сроках?	Bu hujjatlarda muddatlar qayerda tilga olinadi?
+Собери все суммы из документов в одну таблицу	Hujjatlardagi barcha summalarni bitta jadvalga yigʻing
+Листик	Varaqcha
+Листик складывается из пикселей. Открытие файла это не задерживает	Varaqcha pikselli rasmlardan yasalgan. U hech qachon faylning ochilishini kechiktirmaydi
+Реакции Листика	Varaqchaning reaksiyalari
+Выглядывает и радуется, когда документ сохранён	U qarab qoʻyadi va hujjat saqlanganda xursand boʻladi
+Тексты папок для поиска ИИ	SI qidiruvi uchun papka matnlari
+Чем помочь?	Qanday yordam bera olaman?
+Помощник	Yordamchi
+Подключено. Помощник открывается звездой в верхней панели или Alt+A.	Ulandi. Yordamchini yuqori paneldagi yulduzcha yoki Alt+A orqali oching.
+ИИ в программе	Dasturdagi SI
+Если выключить, из Docs исчезнут чат и все кнопки ИИ. Подключения сохранятся.	Oʻchirilsa, suhbat va barcha SI tugmalari Docs dan yoʻqoladi. Ulanishlaringiz saqlanadi.
+Косметика	Bezaklar
+Пиксельное оформление	Piksel-art
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий чёрный вид, а у ИИ будет звезда.	Bosh ekrandagi ofis, Varaqcha, ochilish animatsiyasi va shakllar. Oʻchirilsa, oddiy qora koʻrinish qoladi, SI esa yulduzcha oladi.
+Праздничное настроение	Bayram kayfiyati
+Docs не собирает статистику и никуда не отправляет документы.	Docs statistika yigʻmaydi va hujjatlaringizni hech qayerga yubormaydi.
+Перезапустить	Qayta ishga tushirish
+Позже	Keyinroq
+Перезапустить Docs?	Docs qayta ishga tushirilsinmi?
+Изменение вступит в силу после перезапуска. Открытые документы откроются снова.	Oʻzgarish qayta ishga tushirilgandan keyin kuchga kiradi. Ochiq hujjatlar qayta ochiladi.
+Изменится при следующем запуске	Keyingi ishga tushirishda kuchga kiradi
+Тёмная	Qorongʻi
+Полночь	Yarim tun
+Кофе	Qahva
+Светлая	Yorugʻ
+Бумага	Qogʻoz
+Лёд	Muz
+Контраст	Kontrast
+Всё меняется сразу. Документы при сохранении остаются прежними.	Hammasi birdan oʻzgaradi. Saqlangan hujjatlar oʻz holicha qoladi.
+Тема	Mavzu
+Одна	Bitta
+Как в системе	Tizimdagidek
+День и ночь	Kun va tun
+Когда менять	Qachon almashtirish
+«Как в системе» и «День и ночь» берут одну светлую и одну тёмную тему: отметьте обе. Ночь наступает с заходом солнца.	“Tizimdagidek” va “Kun va tun” bitta yorugʻ va bitta qorongʻi mavzudan foydalanadi: ikkalasini tanlang. Tun quyosh botganda boshlanadi.
+Акцент	Urgʻu rangi
+Кнопки, переключатели и выбранное	Tugmalar, almashtirgichlar va belgilangan narsalar
+Размер и шрифт	Oʻlcham va shrift
+Масштаб интерфейса	Interfeys masshtabi
+Кнопки, значки и текст вместе	Tugmalar, piktogrammalar va matn birgalikda
+Размер текста	Matn oʻlchami
+Только надписи меню, панелей и настроек	Faqat menyu, panel va sozlamalardagi soʻzlar
+Шрифт интерфейса	Interfeys shrifti
+Показаны шрифты, где есть русские и английские буквы	Rus va ingliz harflari bor shriftlarni koʻrsatadi
+Плотно	Ixcham
+Просторно	Keng
+Плотность	Zichlik
+Отступы вокруг кнопок и строк	Tugmalar va qatorlar atrofidagi boʻshliq
+Чтение	Oʻqish
+Белые	Oq
+Тёплые	Iliq
+Сепия	Seppiya
+Цвет страниц	Sahifa rangi
+Для PDF, DjVu и книг. Файл не меняется.	PDF, DjVu va kitoblar uchun. Fayl oʻzgarmaydi.
+Светлый текст на тёмном для PDF, DjVu и книг. Файл не меняется.	PDF, DjVu va kitoblar uchun qorongʻi fonda ochiq matn. Fayl oʻzgarmaydi.
+Шрифт заметок	Eslatmalar shrifti
+Markdown и простой текст	Markdown va oddiy matn
+Шрифт кода	Kod shrifti
+Исходный текст и блоки кода	Manba matni va kod bloklari
+Размер текста заметок	Eslatmalar matni oʻlchami
+Узкая	Tor
+Обычная	Oddiy
+Широкая	Keng
+Во всё окно	Butun oyna
+Расстояние между строками	Qator oraligʻi
+Ширина колонки	Ustun kengligi
+Окно	Oyna
+Вернуть	Tiklash
+Исходный вид	Asl koʻrinish
+Найти шрифт	Shrift topish
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий вид, а у ИИ будет звезда.	Bosh ekrandagi ofis, Varaqcha, ochilish animatsiyasi va shakllar. Oʻchirilsa, oddiy koʻrinish qoladi, SI esa yulduzcha oladi.
+Погода и время за окном	Tashqaridagi ob-havo va vaqt
+Настоящая погода и свет вашего города. Раз в 15 минут Docs узнаёт погоду у Open-Meteo: передаётся только примерное место города.	Shahringizning haqiqiy ob-havosi va yorugʻligi. Har 15 daqiqada Docs Open-Meteo dan ob-havoni soʻraydi va shaharning taxminiy joylashuvidan boshqa hech narsa yubormaydi.
+Город	Shahar
+По нему идут рассвет, закат и погода	Quyosh chiqishi, botishi va ob-havo unga qarab belgilanadi
+Температура	Harorat
+Маленькие цифры в углу окна	Oyna burchagidagi mayda raqamlar
+По часовому поясу компьютера	Shu kompyuterning vaqt mintaqasidan
+Нет связи. Проверьте интернет и попробуйте ещё раз.	Ulanish yoʻq. Internetni tekshirib, qayta urinib koʻring.
+Такого города не нашлось. Проверьте, как он написан.	Bunday shahar topilmadi. Imloni tekshiring.
+Ищу…	Qidirilmoqda…
+Название города	Shahar nomi
+Какой город за окном?	Tashqarida qaysi shahar?
+Погода и города, по данным GeoNames	Ob-havo va GeoNames dan shaharlar
+Для погоды за окном сервис Open-Meteo получает примерное место выбранного города, раз в 15 минут, пока открыта главная. Выключается в разделе «Внешний вид».	Tashqaridagi ob-havo uchun Open-Meteo xizmati bosh ekran ochiq turganda har 15 daqiqada tanlangan shaharning taxminiy joylashuvini oladi. Uni Koʻrinish boʻlimida oʻchirishingiz mumkin.
+Нет	Oʻchiq
+Выбрать	Tanlash
+%.2f × %.2f дюйма	%.2f × %.2f in
+24 часа	24 soatlik
+12 часов	12 soatlik
+По языку	Tilga qarab
+Миллиметры	Millimetr
+Дюймы	Dyuym
+Время	Vaqt
+20:41 или 8:41 PM	20:41 yoki 8:41 PM
+В списке недавних, строке состояния и правках	Soʻnggilar roʻyxatida, holat panelida va oʻzgarishlarni kuzatishda
+Размер страниц	Sahifa oʻlchami
+Для страниц не из ряда A3, A4, A5, Letter, Legal	A3, A4, A5, Letter va Legal dan boshqa sahifalar uchun
+Сколько показывать	Nechtasini koʻrsatish
+Хеллоуин с 24 октября по 2 ноября и Новый год с 15 декабря по 14 января	Xellouin 24-oktyabrdan 2-noyabrgacha, Yangi yil 15-dekabrdan 14-yanvargacha
+Жизнь за окном	Tashqi hayot
+Самолёты, воздушные шары, птицы на подоконнике, листопад и светлячки	Samolyotlar, sharlar, deraza tokchasidagi qushlar, tushayotgan barglar va yaltiroq qurtlar
+Спокойный	Xotirjam
+Обычный	Oddiy
+Непоседа	Notinch
+Характер Листика	Varaqchaning feʼli
+Как часто он находит себе занятие	U qanchalik tez-tez ish topadi
+Сотни	Yuzlar
+Тысячи	Minglar
+Десятки тысяч	Oʻn minglar
+Сотни тысяч	Yuz minglar
+Миллионы	Millionlar
+Десятки миллионов	Oʻn millionlar
+Сотни миллионов	Yuz millionlar
+Миллиарды	Milliardlar
+Триллионы	Trillionlar
+В диаграмме нет области построения	Diagrammada chizma maydoni yoʻq
+Нет данных для диаграммы	Bu diagramma uchun maʼlumot yoʻq
+Увеличение	Oshish
+Уменьшение	Kamayish
+Итог	Jami
+Повреждённая диаграмма	Diagramma buzilgan
+Название оси	Oʻq sarlavhasi
+Ряд%d	Qator%d
+Линейная	Chiziqli
+Экспоненциальная	Eksponensial
+Логарифмическая	Logarifmik
+Степенная	Darajali
+Полиномиальная	Koʻphadli
+Линейный фильтр	Sirpanuvchi oʻrtacha
+Название диаграммы	Diagramma sarlavhasi
+январь	Yanvar
+февраль	Fevral
+март	Mart
+апрель	Aprel
+май	May
+июнь	Iyun
+июль	Iyul
+август	Avgust
+сентябрь	Sentyabr
+октябрь	Oktyabr
+ноябрь	Noyabr
+декабрь	Dekabr
+января	yanvar
+февраля	fevral
+марта	mart
+апреля	aprel
+мая	may
+июня	iyun
+июля	iyul
+августа	avgust
+сентября	sentyabr
+октября	oktyabr
+ноября	noyabr
+декабря	dekabr
+янв	yan
+фев	fev
+мар	mar
+апр	apr
+июн	iyn
+июл	iyl
+авг	avg
+сен	sen
+окт	okt
+ноя	noy
+дек	dek
+воскресенье	Yakshanba
+понедельник	Dushanba
+вторник	Seshanba
+среда	Chorshanba
+четверг	Payshanba
+пятница	Juma
+суббота	Shanba
+Вс	Yak
+Пн	Dush
+Вт	Sesh
+Ср	Chor
+Чт	Pay
+Пт	Jum
+Сб	Shan
+Накопленный процент	Jamlama foiz
+Этот вид диаграммы не поддерживается	Bu diagramma turi qoʻllab-quvvatlanmaydi
+Названия регионов не найдены на карте	Xaritada hudud nomlari topilmadi
+Выделить	Tanlash
+Маркер	Marker
+Перо	Qalam
+Текст	Matn
+Ластик	Oʻchirgich
+Удалить	Oʻchirish
+Поворот	Aylantirish
+Нельзя удалить единственную страницу	Yagona sahifani oʻchirib boʻlmaydi
+Удалить страницу	Sahifani oʻchirish
+Страница удалена	Sahifa oʻchirildi
+Здесь нет пометок	Bu yerda izohlar yoʻq
+Проведите по тексту	Matn ustidan suring
+Нельзя заменить файл	Faylni almashtirib boʻlmadi
+Ошибка записи PDF	PDF ni yozib boʻlmadi
+Тонкое	Ingichka
+Среднее	Oʻrtacha
+Толстое	Yoʻgʻon
+Повернуть	Aylantirish
+только что	hozirgina
+%d мин назад	%d daq oldin
+сегодня, %s	bugun, %s
+вчера, %s	kecha, %s
+Убрать из недавних	Soʻnggilardan olib tashlash
+Документы, таблицы, презентации и книги	Hujjatlar, jadvallar, taqdimotlar va kitoblar
+Открыть файл	Faylni ochish
+Создать	Yaratish
+Документ	Hujjat
+Таблица	Elektron jadval
+Презентация	Taqdimot
+Заметка	Eslatma
+Недавние	Soʻnggilar
+Скопировано	Nusxalandi
+%.0f × %.0f мм	%.0f × %.0f mm
+Этот формат нельзя сохранить	Bu formatda saqlab boʻlmaydi
+Страницы	Sahifalar
+Содержание	Tuzilma
+Документ защищён паролем	Bu hujjat parol bilan himoyalangan
+%s  ·  ещё не сохранён	%s  ·  hali saqlanmagan
+Сохранить изменения в «%s»?	“%s” dagi oʻzgarishlar saqlansinmi?
+Сохранить	Saqlash
+Не сохранять	Saqlamaslik
+Отмена	Bekor qilish
+Если не сохранить, изменения будут потеряны.	Saqlamasangiz, oʻzgarishlar yoʻqoladi.
+Не удалось открыть «%s»	“%s” ni ochib boʻlmadi
+Этот формат не поддерживается.	Bu format qoʻllab-quvvatlanmaydi.
+Новый документ	Nomsiz hujjat
+Новая таблица	Nomsiz jadval
+Новая презентация	Nomsiz taqdimot
+Новая заметка	Nomsiz eslatma
+Все документы	Barcha hujjatlar
+Все файлы	Barcha fayllar
+Открыть документ	Hujjatni ochish
+Открыть	Ochish
+Сохранить как	Boshqa nom bilan saqlash
+Сохранено	Saqlandi
+Не удалось сохранить	Saqlab boʻlmadi
+Не найдено	Natija yoʻq
+Режим правки	Tahrirlash rejimi
+Отменить	Ortga qaytarish
+Повторить	Qayta bajarish
+Найти	Topish
+Следующее совпадение	Keyingi moslik
+Полный экран	Butun ekran
+Увеличить	Yaqinlashtirish
+Уменьшить	Uzoqlashtirish
+Реальный размер	Haqiqiy oʻlcham
+По размеру окна	Oynaga moslash
+Соседний файл	Oldingi / keyingi fayl
+На главную	Bosh ekran
+Закрыть окно	Oynani yopish
+Понятно	Tushunarli
+Горячие клавиши	Tezkor tugmalar
+Версия %s	Versiya %s
+Построено на GTK, MuPDF, DjVuLibre и Pango.\nЛицензия AGPL-3.0. Иконки — Tabler (MIT).	GTK, MuPDF, DjVuLibre va Pango bilan qurilgan.\nAGPL-3.0 litsenziyasi. Piktogrammalar: Tabler (MIT).
+Закрыть	Yopish
+О программе	Docs haqida
+Настройки	Sozlamalar
+Язык	Til
+Готово	Tayyor
+Открыть…	Ochish…
+Сохранить как…	Boshqa nom bilan saqlash…
+Показать в папке	Papkada koʻrsatish
+Открыть в другой программе	Boshqa ilova bilan ochish
+Найти в документе	Hujjatdan topish
+Открыть другой файл	Boshqa faylni ochish
+Отпустите, чтобы открыть	Ochish uchun qoʻyib yuboring
+Нет цвета	Rangsiz
+Не удалось открыть архив: %s	Arxivni ochib boʻlmadi: %s
+Файл повреждён или это не документ	Fayl buzilgan yoki hujjat emas
+Ошибка записи: %s	Yozish xatosi: %s
+Нельзя записать файл: %s	Faylni yozib boʻlmadi: %s
+Нельзя заменить файл %s	%s faylini almashtirib boʻlmadi
+Для этого формата нужен LibreOffice	Bu format uchun LibreOffice kerak
+Файл не найден	Fayl topilmadi
+LibreOffice не смог преобразовать файл	LibreOffice faylni oʻtkaza olmadi
+Б	B
+КБ	KB
+МБ	MB
+ГБ	GB
+ТБ	TB
+Файл DjVu повреждён	DjVu fayli buzilgan
+Документ DjVu	DjVu hujjati
+В документе нет страниц	Hujjatda sahifalar yoʻq
+Ссылка	Havola
+текст ссылки	havola matni
+| Столбец 1 | Столбец 2 | Столбец 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n	| 1-ustun | 2-ustun | 3-ustun |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n
+Строка %d, столбец %d  ·  %s  ·  %s	%d-qator, %d-ustun  ·  %s  ·  %s
+%d %s  ·  ≈ %d мин чтения	%d %s  ·  ≈ %d daq oʻqish
+Обычный текст	Oddiy matn
+Заголовок 1	1-sarlavha
+Заголовок 2	2-sarlavha
+Заголовок 3	3-sarlavha
+Просмотр	Oldindan koʻrish
+Перенос строк	Qatorlarni oʻrash
+Моноширинный	Bir xil enli
+Файл слишком большой для текстового режима (%s)	Fayl matn rejimi uchun juda katta (%s)
+Документ Markdown	Markdown hujjati
+Текстовый файл	Matn fayli
+PDF документ	PDF hujjati
+Книга EPUB	EPUB kitobi
+Книга FB2	FB2 kitobi
+Книга MOBI	MOBI kitobi
+Документ XPS	XPS hujjati
+Комикс CBZ	CBZ komiksi
+MuPDF не запустился	MuPDF ishga tushmadi
+Файл повреждён или формат не распознан (%s)	Fayl buzilgan yoki uning formati aniqlanmadi (%s)
+Часть оформления не сохранится	Ayrim tarkib saqlanmaydi
+Пароль	Parol
+Пароль не подходит. Проверьте раскладку и Caps Lock.	Parol mos kelmadi. Klaviatura tartibi va Caps Lock ni tekshiring.
+Проверяю пароль…	Parol tekshirilmoqda…
+Без пароля документ не открыть.	Hujjatni parolsiz ochib boʻlmaydi.
+Пароли не совпадают	Parollar bir xil emas
+Сменить	Oʻzgartirish
+Установить	Oʻrnatish
+Убрать пароль	Parolni olib tashlash
+«%s» открывается только с паролем. Изменения начнут действовать после сохранения.	“%s” faqat parol bilan ochiladi. Oʻzgarishlar saqlangandan keyin kuchga kiradi.
+«%s» будет открываться только с паролем. Он начнёт действовать после сохранения.	“%s” faqat parol bilan ochiladi. Saqlangandan keyin kuchga kiradi.
+Защитить документ паролем	Hujjatni parol bilan himoyalash
+Новый пароль	Yangi parol
+Пароль ещё раз	Parolni takrorlang
+Запишите пароль в надёжном месте. Если его забыть, документ не откроет никто: восстановить пароль нельзя.	Parolni xavfsiz joyga yozib qoʻying. Unutilsa, hujjatni hech kim ocha olmaydi: parolni tiklab boʻlmaydi.
+Пароль не подходит	Parol mos kelmadi
+Защищённый файл повреждён	Himoyalangan fayl buzilgan
+Такая защита не поддерживается: %s	Bu himoya qoʻllab-quvvatlanmaydi: %s
+Файл слишком большой, чтобы защитить его паролем	Fayl parol bilan himoyalash uchun juda katta
+Не удалось зашифровать файл	Faylni shifrlab boʻlmadi
+Не хватает памяти	Xotira yetarli emas
+«%s» защищён паролем	“%s” parol bilan himoyalangan
+У формата .%s нет защиты паролем: такой файл откроет любой.	.%s formatida parol himoyasi yoʻq: bunday faylni istalgan kishi ocha oladi.
+Сохранить без пароля	Parolsiz saqlash
+Сохранить без пароля?	Parolsiz saqlansinmi?
+Пароль начнёт действовать после сохранения	Parol saqlangandan keyin kuchga kiradi
+Пароль исчезнет после сохранения	Parol saqlangandan keyin olib tashlanadi
+Пароль…	Parol…
+Ввести пароль	Parolni kiriting
+Двоичная книга Excel	Excel ikkilik ish kitobi
+Не хватает памяти, чтобы открыть книгу	Ish kitobini ochish uchun xotira yetarli emas
+листы макросов (останутся значения)	makros varaqlari (qiymatlari qoladi)
+сводные таблицы (останутся значения)	pivot jadvallar (qiymatlari qoladi)
+спарклайны, срезы, элементы управления и подключения к данным	spark-chiziqlar, kesmalar, boshqaruv elementlari va maʼlumot ulanishlari
+В файл .xlsx не попадут: %s. Исходная книга .xlsb останется как есть.	.xlsx faylida quyidagilar boʻlmaydi: %s. Asl .xlsb ish kitobi oʻz holicha qoladi.
+Docs неожиданно закрылся	Docs kutilmaganda yopildi
+«Дом» и «дом» станут разными словами	“Uy” va “uy” har xil soʻzlar boʻladi
+«кот» не найдётся внутри «который»	“mush” “mushuk” ichida topilmaydi
+Белый экран	Oq ekran
+В новый файл	Yangi faylga
+В прошлый раз программа сломалась и закрылась. Можно работать дальше.	Oxirgi marta dastur ishdan chiqib yopilgan edi. Ishlashni davom ettirishingiz mumkin.
+В прошлый раз программа сломалась и закрылась. Он уже приходит в себя, можно работать дальше.	Oxirgi marta dastur ishdan chiqib yopilgan edi. U allaqachon oʻziga kelyapti, ishlashni davom ettirishingiz mumkin.
+Ведите по тексту	Matn ustidan suring
+Видео или звук	Video yoki tovush
+Включает панель с инструментами	Asboblar panelini koʻrsatadi
+Вперёд	Oldinga
+Время с нуля	Taymerni qayta boshlash
+Все листы	Barcha varaqlar
+Выбор	Tanlash
+Выделение цветом	Rang bilan ajratish
+Выйти из полного экрана	Butun ekrandan chiqish
+Выше	Yuqoriga
+Длинный текст займёт несколько строк ячейки	Uzun matn katakning bir necha qatorini egallaydi
+Закончить показ	Namoyishni tugatish
+Закрепить	Qotirish
+Заливка	Toʻldirish
+Замена	Almashtirish
+Заметки крупнее	Kattaroq eslatmalar
+Заметки мельче	Kichikroq eslatmalar
+Заметки, время и следующий слайд	Eslatmalar, vaqt va keyingi slayd
+Зачёркнутый	Ustiga chizilgan
+Изменения видны другим, их можно принять или отклонить	Boshqalar oʻzgarishlarni koʻradi va ularni qabul qilishi yoki rad etishi mumkin
+Искать в папке	Papkadan qidirish
+Картинка	Rasm
+Картинка, рисунок или имя	Rasm, chizma yoki ismingiz
+Код	Kod
+Копия слайда	Slaydni takrorlash
+Листик прочитает все документы рядом	Varaqcha shu hujjat yonidagi barcha hujjatlarni oʻqiydi
+Листик упал в обморок	Varaqcha hushidan ketdi
+Межстрочный интервал	Qator oraligʻi
+Меню	Menyu
+Надпись	Matn maydoni
+Назад	Orqaga
+Название, клавиша и пара слов, когда курсор задержался на кнопке	Kursor tugma ustida turganda nomi, tezkor tugmasi va bir necha soʻz
+Несохранённое цело: %d %s. Ждёт на главной.	Saqlanmagan ish xavfsiz: %d %s. U bosh ekranda kutadi.
+Ниже	Pastga
+Новый лист	Yangi varaq
+Новый чат	Yangi suhbat
+Нумерованный список	Raqamlangan roʻyxat
+Обновить	Yangilash
+Ответить ещё раз	Yana javob berish
+Открыть в браузере	Brauzerda ochish
+Отчёт никуда не отправлен. В нём нет документов, их имён и вашего текста.	Hisobot hech qayerga yuborilmadi. Unda hujjatlar, fayl nomlari va siz yozgan narsalar yoʻq.
+Отчёт скопирован	Hisobot nusxalandi
+Перенос текста	Matnni oʻrash
+Переставить, повернуть, добавить, разделить	Tartiblash, aylantirish, qoʻshish, ajratish
+Переходы и появление объектов	Oʻtishlar va obyektlarning paydo boʻlishi
+Печать, сохранение в PDF, пароль, настройки	Chop etish, PDF sifatida saqlash, parol, sozlamalar
+По левому краю	Chapga tekislash
+По правому краю	Oʻngga tekislash
+По центру	Markazga
+Повернуть влево	Chapga aylantirish
+Повернуть вправо	Oʻngga aylantirish
+Подсказки у кнопок	Tugma maslahatlari
+Подчёркнутый	Tagiga chizilgan
+Показать введённое	Terilayotganni koʻrsatish
+Показывает только нужные строки	Faqat kerakli qatorlarni koʻrsatadi
+Поля формы	Shakl maydonlari
+Поменять экраны местами	Ekranlarni almashtirish
+После этого скан можно искать и копировать	Shundan keyin skanerdan qidirish va nusxalash mumkin boʻladi
+Посмотреть	Oldindan koʻrish
+Предлагать правки	Oʻzgartirishlar taklif qilish
+Предыдущий файл	Oldingi fayl
+Прикрепить	Biriktirish
+Примечание внизу страницы	Sahifa pastidagi izoh
+Продолжить	Davom etish
+Продолжить работу	Ishni davom ettirish
+Процессы, циклы, иерархии	Jarayonlar, sikllar, iyerarxiyalar
+Прошлые чаты	Avvalgi suhbatlar
+Разделитель	Ajratgich
+Разделить	Ajratish
+Разрыв страницы	Sahifa uzilishi
+Раньше	Oldin
+Распознать текст	Matnni tanib olish
+Рисуйте прямо на странице	Toʻgʻridan-toʻgʻri sahifada chizing
+Скопировать отчёт	Hisobotdan nusxa olish
+Скрыть	Yashirish
+Следующий файл	Keyingi fayl
+Соседний документ в той же папке	Shu papkadagi qoʻshni hujjat
+Список дел	Vazifalar roʻyxati
+Список с точками	Markerli roʻyxat
+Страницы из другого PDF или картинки	Boshqa PDF dagi sahifalar yoki rasmlar
+Страницы, слайды и оглавление	Sahifalar, slaydlar va mundarija
+Строится по выделенным ячейкам	Tanlangan kataklardan yaratiladi
+Текст останется, стиль станет обычным	Matn qoladi, uslub oddiy boʻladi
+Только целые слова	Faqat butun soʻzlar
+Убрать оформление	Formatni tozalash
+Увеличить отступ	Chekinishni oshirish
+Уменьшить отступ	Chekinishni kamaytirish
+Учитывать регистр	Registrni hisobga olish
+Фильтр	Filtr
+Фон слайда	Slayd foni
+Цитата	Iqtibos
+Что внутри отчёта	Hisobotda nima bor
+Шапка таблицы остаётся на месте при прокрутке	Aylantirganda jadval sarlavhasi joyida qoladi
+Щёлкните пометку, чтобы изменить её	Oʻzgartirish uchun belgini bosing
+Щёлкните там, где её оставить	Qoldirmoqchi boʻlgan joyni bosing
+Щёлкните там, где нужен текст	Matn turishi kerak boʻlgan joyni bosing
+Язык программы	Dastur tili
+Подпись	Imzo
+Не открывать	Ochmaslik
+Всё равно открыть	Baribir ochish
+Этот файл опасно открывать	Bu faylni ochish xavfsiz emas
+Docs проверил его отдельно от всего, и проверка сломалась. Так бывает у повреждённых файлов и у тех, что сделаны, чтобы навредить.	Docs uni boshqalardan alohida tekshirdi va tekshiruv buzildi. Bu buzilgan fayllar va zarar yetkazish uchun yaratilgan fayllar bilan sodir boʻladi.
+Защита	Himoya
+Проверять незнакомые файлы	Notanish fayllarni tekshirish
+Новый файл сначала открывается отдельно: без сети и без доступа к вашим документам	Yangi fayl avval alohida ochiladi: tarmoqsiz va hujjatlaringizga kirishsiz
+Файл слишком большой для формата ODS	Fayl ODS formati uchun juda katta
+Не удалось разобрать исходный файл	Asl faylni tahlil qilib boʻlmadi
+Не удалось собрать файл ODS из исходного	ODS faylini asldan yigʻib boʻlmadi
+цифровая подпись	raqamli imzo
+журнал изменений	oʻzgarishlarni kuzatish
+диаграммы (станут картинками)	diagrammalar (rasmga aylanadi)
+оформление таблиц	jadval uslublari
+часть условий фильтра	ayrim filtr shartlari
+Файл повреждён: в нём нет таблиц (content.xml)	Fayl buzilgan: unda jadvallar yoʻq (content.xml)
+Файл повреждён: не удалось прочитать таблицы	Fayl buzilgan: uning jadvallarini oʻqib boʻlmaydi
+макросы	makroslar
+диаграммы	diagrammalar
+листы-диаграммы	diagramma varaqlari
+сводные таблицы	pivot jadvallar
+элементы управления	shakl boshqaruv elementlari
+вложенные объекты	joylashtirilgan obyektlar
+часть фигур	ayrim shakllar
+часть изображений	ayrim rasmlar
+часть формул (останутся значения)	ayrim formulalar (qiymatlari qoladi)
+ссылки на другие файлы	boshqa fayllarga havolalar
+шкалы и значки условного форматирования	shartli formatlashning rang shkalalari va piktogrammalari
+строки после 65536-й и столбцы после IV	65536-qatordan keyingi qatorlar va IV dan keyingi ustunlar
+сценарии	stsenariylar
+внешние запросы	tashqi soʻrovlar
+представления листов	varaq koʻrinishlari
+часть проверок данных	ayrim maʼlumotlarni tekshirish qoidalari
+Автоматический	Avtomatik
+Число	Son
+Процент	Foiz
+Валюта	Pul
+Дата	Sana
+Другой	Boshqa
+%s · Сумма: %s · Среднее: %s · Количество: %ld	%s · Yigʻindi: %s · Oʻrtacha: %s · Soni: %ld
+%s · Количество: %ld	%s · Soni: %ld
+Нельзя изменить часть массива	Massivning bir qismini oʻzgartirib boʻlmaydi
+Значение не соответствует правилу проверки данных	Qiymat maʼlumotlarni tekshirish qoidasiga mos kelmaydi
+Вырезано	Kesildi
+Нельзя сортировать диапазон с объединёнными ячейками	Birlashtirilgan kataklari bor diapazonni saralab boʻlmaydi
+Фильтр доступен в режиме редактирования	Filtrdan foydalanish uchun tahrirlashni yoqing
+Место, на которое ведёт ссылка, не найдено	Bu havola koʻrsatgan joy topilmadi
+Открыть файл по ссылке?	Bogʻlangan fayl ochilsinmi?
+Ссылка такого вида не открывается	Bunday havolalarni ochib boʻlmaydi
+Не удалось открыть ссылку	Havolani ochib boʻlmadi
+Адрес ссылки	Havola manzili
+Не удалось загрузить лист	Varaqni yuklab boʻlmadi
+Копировать	Nusxalash
+Вырезать	Kesish
+Вставить	Qoʻyish
+Очистить	Tozalash
+Открыть ссылку	Havolani ochish
+Изменить ссылку	Havolani tahrirlash
+Вставить ссылку	Havola qoʻshish
+Создать фильтр	Filtr yaratish
+Убрать фильтр	Filtrni olib tashlash
+Вставить строку выше	Yuqoriga qator qoʻshish
+Вставить столбец слева	Chapga ustun qoʻshish
+Удалить строку	Qatorni oʻchirish
+Удалить столбец	Ustunni oʻchirish
+Сортировать А → Я	A → Z boʻyicha saralash
+Сортировать Я → А	Z → A boʻyicha saralash
+Сортировать от А до Я	A dan Z gacha saralash
+Сортировать от Я до А	Z dan A gacha saralash
+Сохранение в формат .%s не поддерживается — выберите .xlsx	.%s sifatida saqlash qoʻllab-quvvatlanmaydi. .xlsx ni tanlang
+Таблица Excel	Excel jadvali
+Таблица Excel 97–2003	Excel 97–2003 jadvali
+Таблица OpenDocument	OpenDocument jadvali
+Таблица TSV	TSV jadvali
+Таблица CSV	CSV jadvali
+Диаграмма этого типа не поддерживается	Bu diagramma turi qoʻllab-quvvatlanmaydi
+Рисунок EMF/WMF	EMF/WMF rasmi
+Рисунок	Rasm
+Рисунок %d	%d-rasm
+Без условия	Shartsiz
+Содержит	Oʻz ichiga oladi
+Не содержит	Oʻz ichiga olmaydi
+Начинается с	Bilan boshlanadi
+Заканчивается на	Bilan tugaydi
+Равно	Teng
+Не равно	Teng emas
+Больше	Katta
+Больше или равно	Katta yoki teng
+Меньше	Kichik
+Меньше или равно	Kichik yoki teng
+(Пустые)	(Boʻshlar)
+Показано %d из %d — уточните поиск	%d / %d koʻrsatilmoqda. Qidiruvni toraytiring
+Значение	Qiymat
+Поиск значений	Qiymatlarni qidirish
+Выбрать все	Hammasini tanlash
+Сбросить	Tozalash
+Применить	Qoʻllash
+Столбец%u	Ustun%u
+Столбец%d	Ustun%d
+Лист1	Varaq1
+Лист%u	Varaq%u
+Не удалось открыть файл: %s	Faylni ochib boʻlmadi: %s
+Это не файл Excel 97–2003 (повреждён или другой формат)	Bu Excel 97–2003 fayli emas (buzilgan yoki boshqa format)
+Это не файл Excel 97–2003	Bu Excel 97–2003 fayli emas
+В файле нет книги Excel	Faylda Excel ish kitobi yoʻq
+Не удалось прочитать книгу Excel	Excel ish kitobini oʻqib boʻlmadi
+Файлы Excel 2.x–4.x не поддерживаются	Excel 2.x–4.x fayllari qoʻllab-quvvatlanmaydi
+Файл защищён паролем	Fayl parol bilan himoyalangan
+Ошибка записи файла	Faylni yozib boʻlmadi
+Лист «%s» не найден в файле	“%s” varagʻi faylda topilmadi
+Это не таблица Excel или файл повреждён	Bu Excel jadvali emas yoki fayl buzilgan
+Файл повреждён: не читается workbook.xml	Fayl buzilgan: workbook.xml ni oʻqib boʻlmaydi
+В книге нет листов	Ish kitobida varaqlar yoʻq
+Этот формат не сохранил: %s	Bu formatda saqlanmaydi: %s
+рисунки внутри ячеек	kataklardagi rasmlar
+таблицы данных «что если» (останутся значения)	“nima boʻladi agar” maʼlumot jadvallari (qiymatlari saqlanadi)
+связанные типы данных в ячейках	kataklardagi bogʻlangan maʼlumot turlari
+жирный	qalin
+не жирный	qalin emas
+курсив	yotiq
+без курсива	yotiq emas
+подчёркнутый	tagiga chizilgan
+без подчёркивания	tagiga chizilmagan
+зачёркнутый	ustiga chizilgan
+без зачёркивания	ustiga chizilmagan
+перенос по словам	matnni oʻrash
+без переноса	oʻramaslik
+размер %g	oʻlcham %g
+нет	yoʻq
+цвет текста	matn rangi
+заливка	toʻldirish
+по левому краю	chapga tekislangan
+по центру	markazlangan
+по правому краю	oʻngga tekislangan
+по ширине	ikki tomonga tekislangan
+обычное выравнивание	odatiy tekislash
+формат %s	format %s
+обычный	umumiy
+ширина по содержимому	kenglik tarkibga moslangan
+ширина %g	kenglik %g
+новый лист	yangi varaq
+сортировка: %s	saralash: %s
+вставить строк: %d	qator qoʻshish: %d
+вставить столбцов: %d	ustun qoʻshish: %d
+удалить строк: %d	qatorlarni oʻchirish: %d
+удалить столбцов: %d	ustunlarni oʻchirish: %d
+обычное оформление	odatiy formatlash
+… и ещё ячеек: %d	… va yana %d ta katak
+Линия	Chiziq
+Фигура	Shakl
+Фигура с текстом	Matnli shakl
+Изображение	Rasm
+Изображения	Rasmlar
+Вставить изображение	Rasm qoʻshish
+Вставить рисунок	Chizma qoʻshish
+Не удалось открыть изображение	Rasmni ochib boʻlmadi
+Изменить текст	Matnni tahrirlash
+Дублировать	Takrorlash
+На передний план	Oldinga olib chiqish
+На задний план	Orqaga yuborish
+Вставить строку ниже	Pastga qator qoʻshish
+Вставить столбец справа	Oʻngga ustun qoʻshish
+Прямоугольник	Toʻgʻri toʻrtburchak
+Скруглённый прямоугольник	Yumaloq toʻrtburchak
+Эллипс	Ellips
+Треугольник	Uchburchak
+Стрелка	Strelka
+Новый слайд	Yangi slayd
+Переместить вверх	Yuqoriga siljitish
+Переместить вниз	Pastga siljitish
+Удалить слайд	Slaydni oʻchirish
+ · %s %.0f × %.0f пт	 · %s %.0f × %.0f pt
+Слайд %d из %d · %s%s	%d-slayd / %d · %s%s
+Слайд %d из %d%s	%d-slayd / %d%s
+Заметки докладчика	Maʼruzachi eslatmalari
+Нажмите, чтобы добавить заголовок	Sarlavha qoʻshish uchun bosing
+Нажмите, чтобы добавить подзаголовок	Taglavha qoʻshish uchun bosing
+Нажмите, чтобы добавить текст	Matn qoʻshish uchun bosing
+Сохранять можно только в формате .pptx	Taqdimotlarni faqat .pptx sifatida saqlash mumkin
+Сохранение доступно только для .pptx	Saqlash faqat .pptx fayllari uchun mavjud
+Презентация PowerPoint	PowerPoint taqdimoti
+Презентация OpenDocument	OpenDocument taqdimoti
+Презентация PowerPoint 97–2003	PowerPoint 97–2003 taqdimoti
+Это не презентация PowerPoint	Bu PowerPoint taqdimoti emas
+Презентация защищена паролем	Bu taqdimot parol bilan himoyalangan
+Старый формат .ppt: показаны текст, фигуры и рисунки без оформления. Установите LibreOffice для точного отображения.	Eski .ppt fayli: matn, shakllar va rasmlar toʻliq formatlashsiz koʻrsatiladi. Aniq koʻrish uchun LibreOffice ni oʻrnating.
+Старый формат .ppt: показан только текст слайдов. Установите LibreOffice для точного отображения.	Eski .ppt fayli: faqat slayd matni koʻrsatiladi. Aniq koʻrish uchun LibreOffice ni oʻrnating.
+Повреждённый слайд: %s	Buzilgan slayd: %s
+Повреждённый пакет презентации	Taqdimot fayli buzilgan
+Файл повреждён или не является презентацией OpenDocument%s%s	Fayl buzilgan yoki OpenDocument taqdimoti emas%s%s
+Файл не является презентацией OpenDocument	Bu OpenDocument taqdimoti emas
+В презентации нет слайдов	Bu taqdimotda slaydlar yoʻq
+Таблица на слайде	Jadval
+Диаграмма	Diagramma
+Группа	Guruh
+%g пт	%g pt
+%+g пт	%+g pt
+цвет %s	rang %s
+шрифт %s	shrift %s
+сверху	yuqori
+посередине	oʻrta
+снизу	quyi
+нумерованный список	raqamlangan roʻyxat
+маркированный список	markerli roʻyxat
+без маркеров	markersiz
+уровень %d	%d-daraja
+контур	tuzilma
+новый слайд	yangi slayd
+копия	nusxa
+копия слайда	slayd nusxasi
+слайд	slayd
+место %d: %s	%d-oʻrin: %s
+место %d	%d-oʻrin
+новая строка	yangi qator
+таблица %d × %d	jadval %d × %d
+Нажмите, чтобы добавить заметки	Eslatma qoʻshish uchun bosing
+У этого слайда нет заметок	Bu slaydda eslatmalar yoʻq
+Не удалось вставить объект	Obyektni qoʻyib boʻlmadi
+Списки	Roʻyxatlar
+Процессы	Jarayonlar
+Циклы	Sikllar
+Иерархия	Iyerarxiya
+Связи и доли	Bogʻliqlik va qismlar
+Блоки	Bloklar
+Список с заголовками	Sarlavhali roʻyxat
+Колонки	Ustunlar
+Строки	Qatorlar
+Процесс	Jarayon
+Шевроны	Strelkalar
+Шаги сверху вниз	Pastga qadamlar
+Длинный процесс	Uzun jarayon
+Путь к цели	Maqsadga yoʻl
+Лента времени	Vaqt chizigʻi
+Цикл	Sikl
+Центр и лучи	Markaz va nurlar
+Оргструктура	Tashkiliy diagramma
+Дерево	Daraxt
+Уровни	Pogʻonalar
+Пересечение	Venn
+Круг в круге	Ichma-ich doiralar
+Матрица	Matritsa
+Пирамида	Piramida
+Воронка	Voronka
+Акцент 1	Urgʻu 1
+Акцент 2	Urgʻu 2
+Акцент 3	Urgʻu 3
+Акцент 4	Urgʻu 4
+Акцент 5	Urgʻu 5
+Акцент 6	Urgʻu 6
+Разноцветная	Rang-barang
+Переход цветов	Aralash
+Оттенки	Tuslar
+Контур	Kontur
+В этом виде столько элементов не помещается	Bu maket shuncha elementni sigʻdira olmaydi
+Идея	Gʻoya
+План	Reja
+Проект	Loyiha
+Запуск	Ishga tushirish
+Клиенты	Mijozlar
+Команда	Jamoa
+Рынок	Bozor
+Бюджет	Byudjet
+Не удалось вставить схему	Sxemani qoʻshib boʻlmadi
+Добавить после	Keyin qoʻshish
+Добавить перед	Oldin qoʻshish
+Добавить уровнем выше	Yuqoriga qoʻshish
+Добавить уровнем ниже	Pastga qoʻshish
+Добавить помощника	Yordamchi qoʻshish
+Удалить элемент	Elementni oʻchirish
+Сбросить оформление	Formatlashni tiklash
+Преобразовать в фигуры	Shakllarga aylantirish
+Цвета	Ranglar
+Текст схемы	Sxema matni
+Схема	Sxema
+Макет	Maket
+Появление	Paydo boʻlish
+Проявление	Paydo boʻlib kelish
+Вылет снизу	Pastdan uchib kirish
+Открытие слева	Chapdan surilib ochilish
+Увеличение из точки	Kattalashish
+Пульсация	Pulsatsiya
+Рост	Oʻsish
+Вращение	Aylanish
+Исчезновение	Yoʻqolish
+Угасание	Susayib yoʻqolish
+Вылет вниз	Pastga uchib chiqish
+Сжатие в точку	Kichrayish
+Воспроизвести	Ijro etish
+Вылет	Uchish
+Жалюзи	Jalyuzi
+Шахматы	Shaxmat taxtasi
+Круг	Doira
+Ромб	Romb
+Растворение	Erib ketish
+Плюс	Plyus
+Случайные полосы	Tasodifiy chiziqlar
+Раскол	Ajralish
+Ступени	Tasmalar
+Клин	Ponasimon
+Колесо	Gʻildirak
+Закрытие	Surilib yopilish
+Масштаб	Masshtab
+Отскок	Sakrash
+Рост с поворотом	Oʻsish va burilish
+Подъём	Koʻtarilish
+Спуск	Tushish
+Цвет заливки	Toʻldirish rangi
+Цвет текста	Matn rangi
+Цвет линии	Chiziq rangi
+Прозрачность	Shaffoflik
+Качание	Tebranish
+Мигание	Miltillash
+Пауза	Pauza
+Остановить	Toʻxtatish
+Вход	Kirish
+Выход	Chiqish
+Движение по пути	Harakat yoʻli
+Выделение	Urgʻu berish
+Без перехода	Oʻtishsiz
+Через чёрный	Qora orqali
+Морф	Morf
+Сдвиг	Itarish
+Наезд	Yopish
+Отъезд	Ochish
+Куб	Kub
+Двери	Eshiklar
+Галерея	Galereya
+Файл «%s» нельзя прочитать	“%s” faylini oʻqib boʻlmadi
+Проигрыватель остановился: файл повреждён.	Pleyer toʻxtadi: fayl buzilgan.
+Для этого видео или звука нет декодера.	Bu video yoki tovush uchun dekoder yoʻq.
+Этот файл нельзя воспроизвести.	Bu faylni ijro etib boʻlmaydi.
+Связанный файл не найден рядом с документом.	Bogʻlangan fayl hujjat yonida emas.
+Проигрыватель не установлен.	Pleyer oʻrnatilmagan.
+Проигрыватель не запустился.	Pleyer ishga tushmadi.
+Не удалось прочитать вставленное видео или звук	Joylashtirilgan video yoki tovushni oʻqib boʻlmadi
+Конец показа	Namoyish tugadi
+Щёлкните, чтобы выйти	Chiqish uchun bosing
+Скрыть при показе	Namoyishda yashirish
+Вернуть в показ	Namoyishda yana koʻrsatish
+К этому объекту эффект добавить нельзя	Bu obyektga effekt qoʻshib boʻlmaydi
+%s с	%s s
+Переход применён ко всем слайдам	Oʻtish barcha slaydlarga qoʻllandi
+Объект	Obyekt
+По клику: %s	Bosilganda: %s
+По щелчку	Bosilganda
+Вместе с предыдущим	Oldingisi bilan birga
+После предыдущего	Oldingisidan keyin
+Длительность	Davomiyligi
+Задержка	Kechikish
+Выберите объект на слайде и добавьте эффект	Slayddagi obyektni tanlang va effekt qoʻshing
+Другой переход	Boshqa oʻtish
+Анимация	Animatsiya
+Переход к слайду	Shu slaydga oʻtish
+Дальше сам через	Avtomatik oʻtish:
+Ко всем слайдам	Barcha slaydlarga qoʻllash
+Эффекты	Effektlar
+По абзацам	Xatboshi boʻyicha
+Вставить видео или звук	Video yoki tovush qoʻshish
+Видео и звук	Video va tovush
+Показ с первого слайда	Namoyish birinchi slayddan
+Показ с текущего слайда	Namoyish joriy slayddan
+Заменить файл?	Fayl almashtirilsinmi?
+Не удалось поставить подпись	Imzoni joylashtirib boʻlmadi
+Переместить	Koʻchirish
+Щёлкните там, где нужна подпись	Imzo turishi kerak boʻlgan joyni bosing
+Нет места для временного файла	Vaqtinchalik fayl uchun joy yoʻq
+Поле формы	Shakl maydoni
+Часть полей считает сценарий, который Docs не запускает: проверьте итоги	Ayrim maydonlar Docs bajarmaydigan skript bilan hisoblanadi: jamilarni tekshiring
+Это поле не получилось изменить	Bu maydonni oʻzgartirib boʻlmadi
+Дата нужна в виде %s	Sana %s koʻrinishida boʻlishi kerak
+Здесь нужно число	Bu yerga son kerak
+Docs не отправляет формы в сеть: сохраните файл и передайте его сами	Docs shakllarni tarmoq orqali yubormaydi: faylni saqlang va oʻzingiz yuboring
+Автор файла запретил заполнять форму	Fayl muallifi shaklni toʻldirishga ruxsat bermagan
+Здесь уже есть цифровая подпись	Bu yerda raqamli imzo allaqachon bor
+Очистить форму?	Shakl tozalansinmi?
+Все поля станут такими, как в пустом бланке. Это можно отменить: Ctrl+Z.	Barcha maydonlar boʻsh shakldagi holatiga qaytadi. Ctrl+Z bilan bekor qilishingiz mumkin.
+Очистить форму	Shaklni tozalash
+%s (заполнено)	%s (toʻldirilgan)
+Сохранить копию без полей	Maydonlarsiz nusxani saqlash
+Копия сохранена: поля стали обычным текстом	Nusxa saqlandi: maydonlar endi oddiy matn
+В документе есть поля для заполнения	Bu hujjatda toʻldiriladigan maydonlar bor
+В документе есть форма, но автор файла запретил её заполнять	Bu hujjatda shakl bor, lekin muallifi uni toʻldirishga ruxsat bermagan
+Заполнить	Toʻldirish
+Копия без полей	Maydonlarsiz nusxa
+Это форма XFA: она работает только в Adobe Acrobat. Здесь видна лишь страница-заглушка. Попросите у автора обычный PDF.	Bu XFA shakli: u faqat Adobe Acrobat da ishlaydi. Bu yerda faqat vaqtinchalik sahifa koʻrinadi. Muallifdan oddiy PDF soʻrang.
+Распишитесь здесь мышью или пером	Bu yerga sichqoncha yoki qalam bilan imzo qoʻying
+Картинка с подписью	Imzo rasmi
+Картинки	Rasmlar
+Белый фон стал прозрачным	Oq fon endi shaffof
+На картинке не видно подписи	Bu rasmda imzo koʻrinmayapti
+Удалить подпись?	Imzo oʻchirilsinmi?
+Файл с ней исчезнет с этого компьютера. В документах, где она уже стоит, ничего не изменится.	Uning fayli bu kompyuterdan yoʻqoladi. Imzo bor hujjatlarda hech narsa oʻzgarmaydi.
+Чёрная	Qora
+Синяя	Koʻk
+Поставить	Joylashtirish
+Это картинка вашей подписи, а не заверенная цифровая подпись: она не доказывает, кто подписал файл.	Bu imzoingizning rasmi, tasdiqlangan raqamli imzo emas: u faylni kim imzolaganini isbotlamaydi.
+Стереть	Oʻchirish
+Выбрать картинку	Rasm tanlash
+Фото или скан подписи на белой бумаге	Oq qogʻozdagi imzoning surati yoki skaneri
+Сохранённые	Saqlandi
+Нарисовать	Chizish
+Из картинки	Rasmdan
+Напечатать	Yozish
+Сохранить для следующих документов. Только на этом компьютере, в файле, который можете прочитать лишь вы.	Uni boshqa hujjatlar uchun saqlab qoʻying. Faqat shu kompyuterda, faqat siz oʻqiy oladigan faylda.
+Подпись не удалось сохранить	Imzoni saqlab boʻlmadi
+%s, выбрано %d	%s, %d ta tanlangan
+Готовлю… %d из %d	Ishlanmoqda… %d / %d
+Готовлю…	Ishlanmoqda…
+%s (страницы)	%s (sahifalar)
+Сохранить выбранные страницы	Tanlangan sahifalarni saqlash
+Этот файл сейчас открыт	Bu fayl hozir ochiq
+Выберите другое имя: страницы берутся из него.	Boshqa nom tanlang: sahifalar undan olinadi.
+Сохранено: %s	Saqlandi: %s
+Добавить страницы из файлов	Fayllardan sahifa qoʻshish
+PDF и картинки	PDF va rasmlar
+Получится файлов: %d	Yaratiladigan fayllar: %d
+Выбрать папку…	Papka tanlash…
+Поровну	Teng qismlar
+По номерам	Raqamlar boʻyicha
+По закладкам	Xatcheklar boʻyicha
+Разделить на файлы	Fayllarga ajratish
+Открытый документ останется как есть.	Ochiq hujjat oʻz holicha qoladi.
+Страниц в каждом файле	Har bir fayldagi sahifalar
+Каждая глава верхнего уровня станет файлом со своим названием.	Har bir yuqori darajali bob oʻz nomi bilan alohida fayl boʻladi.
+Куда сложить файлы	Fayllarni qayerga qoʻyish
+Готово, файлов: %d	Tayyor, fayllar: %d
+Не применять	Rad etish
+Вернуться	Qaytish
+Закрыть без изменений?	Oʻzgarishsiz yopilsinmi?
+То, что вы сделали со страницами, не попадёт в документ.	Sahifalar bilan qilgan ishingiz hujjatga kirmaydi.
+Программа Tesseract не справилась со страницей	Tesseract dasturi sahifani oʻqiy olmadi
+Читаю страницу %d из %d	%d / %d sahifa oʻqilmoqda
+Читаю страницу	Sahifa oʻqilmoqda
+Текста на страницах не нашлось	Sahifalarda matn topilmadi
+Готово: текст можно искать, выделять и копировать	Tayyor: matndan qidirish, uni belgilash va nusxalash mumkin
+Готово, страниц с текстом: %d. Его можно искать, выделять и копировать	Tayyor, matnli sahifalar: %d. Undan qidirish, uni belgilash va nusxalash mumkin
+Сохранить как PDF с текстом	Matnli PDF sifatida saqlash
+Сохраняю…	Saqlanmoqda…
+Пакет обычно называется tesseract или tesseract-ocr, языки ставятся отдельно.	Paket odatda tesseract yoki tesseract-ocr deb ataladi; tillar alohida oʻrnatiladi.
+Например, так, в терминале:	Masalan, terminalda mana bunday:
+Распознавание уже идёт	Matn allaqachon tanilmoqda
+Docs прочитает скан прямо на этом компьютере, в интернет ничего не уходит.	Docs skanerni shu kompyuterning oʻzida oʻqiydi, internetga hech narsa yuborilmaydi.
+Программа Tesseract есть, но к ней не поставлено ни одного языка.	Tesseract dasturi bor, lekin unga hech qanday til oʻrnatilmagan.
+Читать сканы умеет бесплатная программа Tesseract. На этом компьютере её пока нет.	Skanerlarni bepul Tesseract dasturi oʻqiydi. U hali bu kompyuterda yoʻq.
+Распознать	Tanib olish
+Языки в документе	Hujjatdagi tillar
+Язык «%s» к программе Tesseract ещё не поставлен.	“%s” tili Tesseract uchun hali oʻrnatilmagan.
+Только эта	Faqat shuni
+Страницы, где текст уже есть, останутся как были.	Matni bor sahifalar oʻz holicha qoladi.
+Похоже, это скан: текст в нём пока не выделить и не найти	Bu skanerga oʻxshaydi: uning matnini hali belgilab ham, qidirib ham boʻlmaydi
+На этой странице нет текста, только картинка: искать в ней пока негде	Bu sahifada matn yoʻq, faqat rasm: hozircha qidiradigan narsa yoʻq
+Столбцы	Ustunlar
+Полосы	Chiziqlar
+Линии	Egri chiziqlar
+Области	Sohalar
+Круговая	Doiraviy
+Кольцо	Halqali
+Точки	Nuqtali
+В этой диаграмме есть особые настройки: её можно двигать и удалять, но не менять	Bu diagrammada maxsus sozlamalar bor: uni siljitish va oʻchirish mumkin, lekin oʻzgartirib boʻlmaydi
+Данные	Maʼlumotlar
+Ячейки из разных мест	Turli joylardagi kataklar
+Строки ↔ столбцы	Qatorlar ↔ ustunlar
+Первая строка — названия	Birinchi qatorda nomlar bor
+Первый столбец — названия	Birinchi ustunda nomlar bor
+Рядом	Yonma-yon
+Друг на друге	Ustma-ust
+Доли, %	Ulushlar, %
+Снизу	Pastda
+Справа	Oʻngda
+Сверху	Yuqorida
+Легенда	Shartli belgilar
+Подписать значения	Qiymatlarni koʻrsatish
+Выделите ячейки с числами, по ним построится диаграмма	Diagramma yaratish uchun sonli kataklarni tanlang
+сложные диаграммы (станут картинками)	murakkab diagrammalar (rasmga aylanadi)
+Этот лист	Shu varaq
+Вся книга	Butun ish kitobi
+Выделенные ячейки	Tanlangan kataklar
+В книге ничего нет	Ish kitobi boʻsh
+На этом листе ничего нет	Bu varaq boʻsh
+Закрепить первую строку	Birinchi qatorni qotirish
+Закрепить первый столбец	Birinchi ustunni qotirish
+Закрепить всё выше %s	%s dan yuqoridagi hamma narsani qotirish
+Закрепить всё левее %s	%s dan chapdagi hamma narsani qotirish
+Закрепить всё выше и левее %s	%s dan yuqoridagi va chapdagi hamma narsani qotirish
+Открепить	Qotirishni bekor qilish
+Изменить диаграмму	Diagrammani tahrirlash
+Построить диаграмму	Diagramma yaratish
+Диаграмма %d	%d-diagramma
+Слайды с заметками	Eslatmali slaydlar
+Раздатка: по 2 слайда	Tarqatma: 2 slayd
+Раздатка: по 3 с линейками	Tarqatma: 3 slayd, chiziqlar bilan
+Раздатка: по 6 слайдов	Tarqatma: 6 slayd
+Все слайды скрыты, печатать нечего	Barcha slaydlar yashirilgan, chop etadigan narsa yoʻq
+Выделить всё	Hammasini tanlash
+Второй экран отключён, показ продолжается здесь	Ikkinchi ekran yoʻqoldi, namoyish shu yerda davom etadi
+Подключён экран %s	%s ekrani ulandi
+Подключён второй экран	Ikkinchi ekran ulangan
+Показать на нём	Unda koʻrsatish
+У зрителей чёрный экран	Tomoshabinlar qora ekranni koʻradi
+У зрителей белый экран	Tomoshabinlar oq ekranni koʻradi
+Шаг %d из %d	%d / %d-qadam
+Сейчас	Hozir
+Далее	Keyingisi
+Далее: шаг %d	Keyingisi: %d-qadam
+Далее: слайд %d	Keyingisi: %d-slayd
+Экран докладчика	Taqdimotchi koʻrinishi
+Завершить показ	Namoyishni tugatish
+Заметки	Eslatmalar
+Идёт показ слайдов	Slayd namoyishi davom etmoqda
+Слайды	Slaydlar
+Текст пуст, печатать нечего	Matn boʻsh, chop etadigan narsa yoʻq
+Нет вариантов	Takliflar yoʻq
+Добавить в словарь	Lugʻatga qoʻshish
+Пропускать	Eʼtibor bermaslik
+Удалить черновик?	Qoralama oʻchirilsinmi?
+Несохранённые изменения пропадут, сам документ останется как был.	Saqlanmagan oʻzgarishlar yoʻqoladi, hujjatning oʻzi avvalgidek qoladi.
+Не сохранено в прошлый раз	Oxirgi marta saqlanmagan
+Восстановить	Tiklash
+новый документ	yangi hujjat
+Печатать нечего	Chop etadigan narsa yoʻq
+Напишите номера так: 1-3, 5, 8-	Raqamlarni mana bunday yozing: 1-3, 5, 8-
+%d из %d	%d / %d
+Печатать	Chop etish
+Сохранить PDF	PDF saqlash
+Файл PDF	PDF fayl
+Куда	Qayerga
+Принтеры не найдены. Подключите принтер в настройках системы, и он появится здесь.	Printerlar topilmadi. Tizim sozlamalarida printer qoʻshing, u shu yerda paydo boʻladi.
+Этот принтер сейчас не принимает задания.	Bu printer hozir vazifalarni qabul qilmayapti.
+Принтер на паузе: задание подождёт в очереди.	Printer pauzada: vazifa navbatda kutadi.
+Что	Nimani
+Все	Hammasi
+Текущая	Joriy
+Копии	Nusxalar
+Как в документе	Hujjatdagidek
+Книжная	Tik
+Альбомная	Yotiq
+Ориентация	Yoʻnalish
+Страниц на листе	Varaqdagi sahifalar
+Вписать в лист	Varaqqa moslash
+По длинному краю	Uzun tomon
+По короткому	Qisqa tomon
+Двусторонняя	Ikki tomonlama
+Цветная	Rangli
+Чёрно-белая	Oq-qora
+Печать	Chop etish
+Не удалось напечатать	Chop etib boʻlmadi
+Отправлено на печать	Printerga yuborildi
+Сохранить как PDF	PDF sifatida saqlash
+%s (копия).pdf	%s (nusxa).pdf
+Этот файл сейчас открыт. Выберите другое имя.	Bu fayl hozir ochiq. Boshqa nom tanlang.
+PDF сохранён	PDF saqlandi
+Не удалось сохранить PDF	PDF ni saqlab boʻlmadi
+Изменения восстановлены. Исходный файл с тех пор менялся, Docs спросит имя при сохранении	Oʻzgarishlar tiklandi. Asl fayl shundan keyin oʻzgargan, saqlashda Docs nom soʻraydi
+Изменения восстановлены, осталось сохранить	Oʻzgarishlar tiklandi, endi ularni saqlang
+Удалить черновик	Qoralamani oʻchirish
+В прошлый раз Docs закрылся раньше, чем вы сохранили этот документ. Изменения остались в черновике: %s.	Oxirgi marta bu hujjatni saqlamasdan oldin Docs yopilgan edi. Oʻzgarishlar qoralamada: %s.
+Вернуть несохранённые изменения?	Saqlanmagan oʻzgarishlar qaytarilsinmi?
+Печать…	Chop etish…
+Сохранить как PDF…	PDF sifatida saqlash…
+Заменить на	Almashtirish matni
+Заменить	Almashtirish
+Заменить всё	Hammasini almashtirish
+Восстановление после сбоя	Nosozlikdan keyin tiklash
+Несохранённое каждые несколько секунд откладывается в черновик и ждёт вас на главной	Saqlanmagan ish har bir necha soniyada qoralamaga tushadi va bosh ekranda sizni kutadi
+Ни один язык не выбран	Til tanlanmagan
+Словари не найдены. Docs берёт словари Hunspell, установленные в системе	Lugʻatlar topilmadi. Docs tizimingizda oʻrnatilgan Hunspell lugʻatlaridan foydalanadi
+Языки проверки	Tekshiriladigan tillar
+Правописание	Imlo
+Проверять при правке	Tahrirlash vaqtida tekshirish
+Волнистая линия под ошибкой, варианты по правому клику. Всё на этом компьютере	Xato tagida toʻlqinsimon chiziq, takliflar oʻng tugma bilan. Hammasi shu kompyuterda qoladi
+Найти и заменить	Topish va almashtirish
+Выбрать…	Tanlash…
+Цвет	Rang
+Черновики после сбоя	Nosozlikdan keyingi qoralamalar
+Казахский словарь	Qozoq lugʻati
+Если подключён второй экран: показ идёт на нём, а у вас заметки, время и следующий слайд	Ikkinchi ekran boʻlsa, namoyish unda ketadi, siz esa eslatmalar, vaqt va keyingi slaydni koʻrasiz
+Показ слайдов	Slayd namoyishi
+Все слайды	Barcha slaydlar
+Стереть рисунки	Chizmalarni oʻchirish
+Указка	Koʻrsatkich
+Чёрный экран	Qora ekran
+Файл не похож на документ Word 97–2003	Bu Word 97–2003 hujjatiga oʻxshamaydi
+В файле нет текста документа	Faylda hujjat matni yoʻq
+Неизвестный формат документа Word	Word hujjatining nomaʼlum formati
+Документы Word 6/95 не поддерживаются без LibreOffice	Word 6/95 hujjatlarini faqat LibreOffice oʻrnatilgan boʻlsa ochish mumkin
+Документ повреждён	Hujjat buzilgan
+Сноску можно поставить только в основном тексте	Izohlarni faqat asosiy matnga qoʻshish mumkin
+Заголовок	Sarlavha
+Файл не похож на документ RTF	Bu RTF hujjatiga oʻxshamaydi
+Верхний колонтитул	Yuqori kolontitul
+Нижний колонтитул	Pastki kolontitul
+Удалить объект	Obyektni oʻchirish
+Сноска	Izoh
+Концевая сноска	Oxirgi izoh
+Объединить ячейки	Kataklarni birlashtirish
+Разделить ячейку	Katakni ajratish
+Удалить строки	Qatorlarni oʻchirish
+Удалить столбцы	Ustunlarni oʻchirish
+Удалить таблицу	Jadvalni oʻchirish
+Документ Word	Word hujjati
+Документ Word 97–2003	Word 97–2003 hujjati
+Документ OpenDocument	OpenDocument matni
+Документ RTF	RTF hujjati
+Не удалось прочитать документ	Hujjatni oʻqib boʻlmadi
+комментарии	izohlar
+фигуры и размещение надписей	shakllar va matn maydonlarining joylashuvi
+часть рисунков	ayrim rasmlar
+встроенные объекты	joylashtirilgan obyektlar
+колонки внутри страницы	sahifaning bir qismidagi ustunlar
+история правок	oʻzgarishlarni kuzatish
+Документ будет сохранён как новый файл DOCX. В него не попадут: %s.	Hujjat yangi DOCX fayli sifatida saqlanadi. Unda quyidagilar boʻlmaydi: %s.
+таблица	jadval
+разрыв страницы	sahifa uzilishi
+после	keyin
+перед	oldin
+полужирный	qalin
+без полужирного	qalin emas
+стиль	uslub
+цвет	rang
+выделение цветом	ajratib koʻrsatish
+новый столбец	yangi ustun
+Вставлено	Qoʻshildi
+Перемещено	Koʻchirildi
+Изменён формат	Format oʻzgardi
+Принять изменение	Oʻzgarishni qabul qilish
+Отклонить изменение	Oʻzgarishni rad etish
+Принять все изменения	Barcha oʻzgarishlarni qabul qilish
+Отклонить все изменения	Barcha oʻzgarishlarni rad etish
+Следующее изменение	Keyingi oʻzgarish
+Предыдущее изменение	Oldingi oʻzgarish
+Комментарий	Izoh
+Новый комментарий	Yangi izoh
+Ответ	Javob
+Ответить	Javob yozish
+Открыть снова	Qayta ochish
+Отметить решённым	Hal qilingan deb belgilash
+Удалить комментарий	Izohni oʻchirish
+Ваше имя	Ismingiz
+Подпись у предложенных правок и комментариев	Taklif qilingan tahrirlar va izohlarda koʻrsatiladi
+Правки и комментарии	Tahrirlar va izohlar
+Предложения	Taklif qilish
+Исходный	Asl nusxa
+Автор	Muallif
+Строка вставлена	Qator qoʻshildi
+Строка удалена	Qator oʻchirildi
+Столбец вставлен	Ustun qoʻshildi
+Столбец удалён	Ustun oʻchirildi
+Изменён абзац	Xatboshi oʻzgardi
+Принять	Qabul qilish
+С правками	Barcha oʻzgarishlar
+Чтобы править текст, выберите вид «С правками»	Matnni tahrirlash uchun “Barcha oʻzgarishlar” koʻrinishini tanlang
+Итоговый	Yakuniy
+Записывать правки в Word	Tahrirlarni Word da yozib borish
++место	joy
++документ	hujjat
++модель	model
++%d страница	%d sahifa
++Заменено: %d место	%d joyda almashtirildi
++файл	fayl
++слово	soʻz
++строка	qator
++изменение	oʻzgarish
++страница	sahifa
+Внутри файла слишком много данных. Похоже, он сделан, чтобы занять всю память.	Fayl ichida ma’lumot juda ko‘p. U butun xotirani egallash uchun yasalganga o‘xshaydi.
+Привет, я Листик, я буду помогать вам с документами	Salom, men Varaqchaman, hujjatlar bilan ishlashda yordam beraman
+Привет, %s!	Salom, %s!
+Пиксельные буквы	Pikselli harflar
+Лицензия	Litsenziya
+Сведения о системе	Tizim maʼlumotlari
+Домик Листика	Varaqchaning uychasi
+Эта кнопка сейчас не на экране	Bu tugma hozir ekranda yo‘q
+Показать снова	Yana ko‘rsatish
+Сделай презентацию на пять слайдов о моём проекте	Loyiham haqida besh slayddan iborat taqdimot tayyorla
+Напиши заявление на отпуск	Ta’tilga ariza yoz
+Как поставить пароль на документ?	Hujjatga qanday parol qo‘yiladi?
+Как сохранить документ в PDF?	Hujjatni PDF qilib qanday saqlayman?
+Сделай план дел на неделю в таблице	Haftalik ishlar rejasini jadvalda tuz
+Как сменить тему оформления?	Mavzuni qanday o‘zgartiraman?
+Составь резюме: я расскажу о себе	Rezyume tuz: men o‘zim haqimda aytib beraman
+Какие горячие клавиши самые полезные?	Qaysi tezkor tugmalar eng foydali?
+Сделай текст проще и понятнее	Matnni soddaroq va tushunarliroq qil
+Переведи документ на английский	Hujjatni ingliz tiliga tarjima qil
+Составь план по заголовкам	Sarlavhalar bo‘yicha reja tuz
+Сделай страницы альбомными	Sahifalarni albom ko‘rinishida qil
+Какие главные мысли в документе?	Hujjatdagi asosiy fikrlar qanday?
+Найди все даты и суммы	Barcha sanalar va summalarni top
+Составь список главных терминов	Asosiy atamalar ro‘yxatini tuz
+Задай мне пять вопросов по тексту	Matn bo‘yicha menga beshta savol ber
+Построй диаграмму по этим данным	Shu ma’lumotlar bo‘yicha diagramma tuz
+Отсортируй по самому большому значению	Eng katta qiymat bo‘yicha sarala
+Посчитай среднее по каждому столбцу	Har bir ustun bo‘yicha o‘rtachani hisobla
+Закрепи первую строку	Birinchi qatorni mahkamla
+Добавь слайд с выводами	Xulosalar bilan slayd qo‘sh
+Проверь ошибки на всех слайдах	Barcha slaydlardagi xatolarni tekshir
+Как показать презентацию на весь экран?	Taqdimotni butun ekranda qanday ko‘rsataman?
+Найди противоречия между документами	Hujjatlar orasidagi ziddiyatlarni top
+Какие сроки истекают скоро?	Qaysi muddatlar yaqinda tugaydi?
+Без названия	Nomsiz
+Здесь появятся ваши разговоры с ИИ	Bu yerda SI bilan suhbatlaringiz paydo bo‘ladi
+Чаты не сохраняются: так выбрано в настройках	Chatlar saqlanmaydi: sozlamalarda shunday tanlangan
+Тёмная сепия	To‘q sepiya
+Голубая	Havorang
+Тёмно-синяя	To‘q ko‘k
+Высокий контраст	Yuqori kontrast
+Светлая или тёмная тема, как в системе, обычный размер и шрифты. Косметика останется как есть.	Tizimdagidek yorug‘ yoki qorong‘i mavzu, odatiy o‘lcham va shriftlar. Kosmetika o‘zgarmaydi.
+Новогоднее и хеллоуинское; на Наурыз внизу главной появится кнопка	Yangi yil va Xellouin; Navro‘zda bosh sahifa pastida tugma paydo bo‘ladi
+Сегодня	Bugun
+Вчера	Kecha
+Последние 7 дней	Oxirgi 7 kun
+Последние 30 дней	Oxirgi 30 kun
+сейчас открыт	hozir ochiq
+Переименовать	Nomini o‘zgartirish
+Удалить чат	Chatni o‘chirish
+Спросит ещё раз прямо в строке	Shu qatorning o‘zida yana bir bor so‘raydi
+Ничего не нашлось	Hech narsa topilmadi
+Удалить все	Hammasini o‘chirish
+Удалить все чаты?	Barcha chatlar o‘chirilsinmi?
+Все разговоры с ИИ будут удалены с этого компьютера. Вернуть их будет нельзя.	SI bilan barcha suhbatlar bu kompyuterdan o‘chiriladi. Ularni qaytarib bo‘lmaydi.
+Назад к чату	Chatga qaytish
+История чатов	Chatlar tarixi
+Поиск по чатам	Chatlardan qidirish
+Чаты хранятся только на этом компьютере	Chatlar faqat shu kompyuterda saqlanadi
+Все разговоры: поиск, переименование и удаление	Barcha suhbatlar: qidirish, nomini o‘zgartirish va o‘chirish
+Все страницы вправо	Barcha sahifalar o‘ngga
+Все страницы влево	Barcha sahifalar chapga
+Все страницы книжные	Barcha sahifalar portret
+Все страницы альбомные	Barcha sahifalar albom
+Все страницы уже альбомные	Barcha sahifalar allaqachon albom
+Все страницы уже книжные	Barcha sahifalar allaqachon portret
+Перевернуть на 180°	180° ga aylantirish
+Повёрнуто страниц: %d	Aylantirilgan sahifalar: %d
+Подчёркивание	Tagiga chizish
+Зачёркивание	Ustidan chizish
+Заметка удалена	Eslatma o‘chirildi
+Пустая страница	Bo‘sh sahifa
+альбомная	albom
+книжная	portret
+UTF-8 с BOM	BOM bilan UTF-8
+LF — Linux и macOS	LF — Linux va macOS
+CRLF — Windows	CRLF — Windows
+Кодировка при сохранении	Saqlashdagi kodlash
+Концы строк	Qator oxirlari
+В кодировке %s нет некоторых букв этого текста	%s kodlashida bu matnning ayrim harflari yo‘q
+Слова — в строке, несколько строк — блоком	So‘zlar — qatorda, bir necha qator — blok
+Размер слайда	Slayd oʻlchami
+Широкоэкранный 16:9	Keng ekran 16:9
+Стандартный 4:3	Standart 4:3
+Экран 16:10	Ekran 16:10
+Лист A4	A4 varaq
+Свой размер	Maxsus oʻlcham
+Свой размер, см	Maxsus oʻlcham, sm
+Содержимое слайдов масштабируется под новый размер.	Slaydlar mazmuni yangi oʻlchamga moslab kattalashtiriladi yoki kichraytiriladi.
+%.1f × %.1f см	%.1f × %.1f sm
+Изображение…	Rasm…
+Изображение для фона	Fon uchun rasm
+Сбросить фон	Fonni tiklash
+Применить ко всем слайдам	Barcha slaydlarga qoʻllash
+Фон применён ко всем слайдам	Fon barcha slaydlarga qoʻllandi
+Интервал перед абзацем и после, пт	Xatboshidan oldin va keyin oraliq, pt
+Маркеры	Belgilar
+Нумерация	Raqamlash
+Текст по вертикали	Matn vertikal boʻyicha
+Цвет контура	Kontur rangi
+Толщина, пт	Qalinligi, pt
+Штрих	Chiziq turi
+Сплошной	Yaxlit
+Пунктир	Uzuq chiziq
+Порядок	Tartib
+Переместить вперёд	Oldinga surish
+Переместить назад	Orqaga surish
+Выровнять на слайде	Slaydda tekislash
+Повернуть и отразить	Burish va akslantirish
+Новый слайд с макетом	Maketli yangi slayd
+межстрочный интервал %g	qator oraligʻi %g
+перед абзацем %g пт	xatboshidan oldin %g pt
+после абзаца %g пт	xatboshidan keyin %g pt
+пт	pt
+сплошной	yaxlit
+пунктир	uzuq chiziq
+точки	nuqtalar
+штрихпунктир	chiziq-nuqta
+длинный пунктир	uzun uzuq chiziq
+изображение	rasm
+градиент	gradiyent
+фон макета	maket foni
+поворот	burilish
+отражено по горизонтали	gorizontal akslantirildi
+отражено по вертикали	vertikal akslantirildi
+на передний план	oldinga
+на задний план	orqaga
+вперёд	oldinga
+назад	orqaga
+Заголовок, два столбца, пустой и другие макеты темы	Sarlavha, ikki ustun, boʻsh va mavzuning boshqa maketlari
+Абзац	Xatboshi
+Межстрочный интервал, отступы, список, текст по вертикали	Qator oraligʻi, oraliqlar, roʻyxat, vertikal tekislash
+Цвет, толщина и штрих	Rang, qalinlik va chiziq turi
+Расположение	Joylashuv
+Порядок, выравнивание на слайде, поворот и отражение	Tartib, slaydda tekislash, burish va akslantirish
+Цвет, изображение, для всех слайдов	Rang, rasm, barcha slaydlar uchun
+16:9, 4:3, A4, книжная или альбомная	16:9, 4:3, A4, tik yoki yotiq
+К левому краю слайда	Slaydning chap chetiga
+По центру слайда	Slayd markaziga
+К правому краю слайда	Slaydning oʻng chetiga
+К верхнему краю слайда	Slaydning yuqori chetiga
+По середине слайда	Slayd oʻrtasiga
+К нижнему краю слайда	Slaydning pastki chetiga
+Повернуть влево на 90°	Chapga 90° burish
+Повернуть вправо на 90°	Oʻngga 90° burish
+Отразить по горизонтали	Gorizontal akslantirish
+Отразить по вертикали	Vertikal akslantirish
+Обычные	Oddiy
+Узкие	Tor
+Широкие	Keng
+ГОСТ	GOST
+Поля слишком большие для этой страницы	Bu sahifa uchun chegaralar juda katta
+Размер бумаги	Qogʻoz oʻlchami
+Верхнее	Yuqori
+Нижнее	Pastki
+Левое	Chap
+Правое	Oʻng
+см	sm
+Поля	Chegaralar
+Применить к	Qoʻllash
+Этот раздел	Shu boʻlim
+Весь документ	Butun hujjat
+Вверху	Yuqorida
+Внизу	Pastda
+Слева	Chapda
+Номера страниц	Sahifa raqamlari
+Одинарный	Yakka
+Двойной	Ikki baravar
+Добавить интервал перед абзацем	Xatboshidan oldin oraliq qoʻshish
+Убрать интервал перед абзацем	Xatboshidan oldingi oraliqni olib tashlash
+Добавить интервал после абзаца	Xatboshidan keyin oraliq qoʻshish
+Убрать интервал после абзаца	Xatboshidan keyingi oraliqni olib tashlash
+Отступ первой строки	Birinchi qator chekinishi
+Надстрочный	Yuqori indeks
+Подстрочный	Quyi indeks
+ВСЕ ПРОПИСНЫЕ	KATTA HARFLAR
+все строчные	kichik harflar
+Каждое Слово С Прописной	Har Soʻz Bosh Harf Bilan
+обычный текст	oddiy matn
+надстрочный	yuqori indeks
+подстрочный	quyi indeks
+интервал	qator oraligʻi
+перед абзацем	xatboshidan oldin
+после абзаца	xatboshidan keyin
+отступ первой строки	birinchi qator chekinishi
+Раздел	Boʻlim
+Параметры страницы	Sahifa parametrlari
+Ориентация, бумага, поля, колонки, номера страниц	Yoʻnalish, qogʻoz, chegaralar, ustunlar, sahifa raqamlari
+Интервалы	Oraliqlar
+Между строками и абзацами, отступ первой строки	Qatorlar va xatboshilar orasi, birinchi qator chekinishi
+Оформление текста	Matnni bezash
+Зачёркнутый, надстрочный, подстрочный, регистр букв	Ustiga chizilgan, yuqori va quyi indeks, harf registri
+Без поворота	Burilmasdan
+Вертикально	Vertikal
+Выделите несколько ячеек, чтобы объединить их	Birlashtirish uchun bir nechta katakni belgilang
+Двойная	Ikki chiziqli
+Закрепите строки заголовка кнопкой с булавкой, и они будут печататься на каждой странице.	Sarlavha qatorlarini to'g'nog'ich tugmasi bilan mahkamlang, ular har bir sahifada chop etiladi.
+Линии сетки	To'r chiziqlari
+Лист с таким названием уже есть	Bunday nomli varaq allaqachon bor
+Название листа	Varaq nomi
+Название: до 31 знака, без [ ] : * ? / \\	Nomi: 31 belgigacha, [ ] : * ? / \\ belgilarisiz
+Наклон вверх	Yuqoriga qiyalik
+Наклон вниз	Pastga qiyalik
+Объединить	Birlashtirish
+Объединить ячейки?	Kataklar birlashtirilsinmi?
+Обычный (100 %)	Oddiy (100 %)
+Останется только значение из левой верхней ячейки, остальные будут удалены.	Faqat chap yuqori katak qiymati qoladi, qolganlari o'chiriladi.
+По верхнему краю	Yuqori chet bo'yicha
+По высоте страницы	Sahifa balandligi bo'yicha
+По нижнему краю	Pastki chet bo'yicha
+По середине	O'rtada
+По центру страницы	Sahifa markazida
+По ширине страницы	Sahifa kengligi bo'yicha
+Повернуть вверх	Yuqoriga burish
+Повернуть вниз	Pastga burish
+Повторять закреплённые строки и столбцы	Mahkamlangan qator va ustunlarni takrorlash
+Показать скрытые столбцы	Yashirin ustunlarni ko'rsatish
+Показать скрытые строки	Yashirin qatorlarni ko'rsatish
+Скрыть столбец	Ustunni yashirish
+Скрыть столбцы	Ustunlarni yashirish
+Скрыть строки	Qatorlarni yashirish
+Скрыть строку	Qatorni yashirish
+Средняя	O'rtacha
+Страниц: %d × %d	Sahifalar: %d × %d
+Толстая	Qalin
+Тонкая	Ingichka
+Уместить на странице	Bir sahifaga sig'dirish
+Цвет ярлыка	Yorliq rangi
+Штрихи	Shtrix
+Эти ячейки нельзя объединить: в них таблица или формула массива	Bu kataklarni birlashtirib bo'lmaydi: ularda jadval yoki massiv formulasi bor
+без границ	chegarasiz
+вертикальные границы	vertikal chegaralar
+внешние границы	tashqi chegaralar
+внутренние границы	ichki chegaralar
+все границы	barcha chegaralar
+высота строк %g	qator balandligi %g
+высота строк по содержимому	qator balandligi mazmunga qarab
+горизонтальные границы	gorizontal chegaralar
+граница сверху	yuqori chegara
+граница слева	chap chegara
+граница снизу	pastki chegara
+граница справа	o'ng chegara
+закрепить: строк %d, столбцов %d	mahkamlash: %d qator, %d ustun
+ничего не закреплено	hech narsa mahkamlanmagan
+объединить ячейки	kataklarni birlashtirish
+по верхнему краю	yuqori chet bo'yicha
+по нижнему краю	pastki chet bo'yicha
+по середине	o'rtada
+поворот %d°	burilish %d°
+показать столбцы	ustunlarni ko'rsatish
+показать строки	qatorlarni ko'rsatish
+разъединить ячейки	kataklarni ajratish
+скрыть столбцы	ustunlarni yashirish
+скрыть строки	qatorlarni yashirish
+страница: %s	sahifa: %s
+текст вертикально	matn vertikal
+цвет ярлыка #%06X	yorliq rangi #%06X
+ярлык без цвета	rangsiz yorliq
+Выравнивание и поворот	Tekislash va burish
+По вертикали в ячейке, наклон и поворот текста	Katakda vertikal joylashuv, matnni qiyalatish va burish
+Границы	Chegaralar
+Линии вокруг и внутри выделенных ячеек	Belgilangan kataklar atrofi va ichidagi chiziqlar
+Нажмите ещё раз, чтобы разъединить	Ajratish uchun yana bosing
+Настройка страницы	Sahifa sozlamalari
+Ориентация, бумага, поля и масштаб для печати и PDF	Chop etish va PDF uchun yo'nalish, qog'oz, chegaralar va masshtab
+Внутренние	Ichki
+Горизонтальные	Gorizontal
+Вертикальные	Vertikal
+Внешние	Tashqi
+Убрать границы	Chegaralarni olib tashlash
+Нет сети. Город можно найти, когда компьютер подключится к интернету.	Tarmoq yo‘q. Kompyuter internetga ulanganda shaharni topish mumkin.
+Нет сети. За окном погода из прошлого раза, свежая придёт с интернетом.	Tarmoq yo‘q. Derazada o‘tgan galgi ob-havo, yangisi internet bilan keladi.
+Нет сети. Погода появится, когда компьютер подключится к интернету.	Tarmoq yo‘q. Kompyuter internetga ulanganda ob-havo paydo bo‘ladi.
+Нет сети. %s обычно работает через интернет и сейчас может не ответить.	Tarmoq yo‘q. %s odatda internet orqali ishlaydi va hozir javob bermasligi mumkin.
+Нет сети. %s в домашней сети сейчас недоступен.	Tarmoq yo‘q. Uy tarmog‘idagi %s hozir mavjud emas.
+Нет сети. %s работает через интернет: отправить вопрос можно, когда сеть вернётся.	Tarmoq yo‘q. %s internet orqali ishlaydi: tarmoq qaytganda savol yuborish mumkin.
+Нет сети: вопрос не отправлен, он остался в поле	Tarmoq yo‘q: savol yuborilmadi, u maydonda qoldi
+Сеть пропала, ответ получен не полностью. Когда она вернётся, нажмите «Ещё раз».	Tarmoq yo‘qoldi, javob to‘liq olinmadi. Tarmoq qaytganda «Yana bir bor» tugmasini bosing.
+Сеть пропала. Когда она вернётся, нажмите «Ещё раз».	Tarmoq yo‘qoldi. Tarmoq qaytganda «Yana bir bor» tugmasini bosing.
+Сеть просит сначала войти: откройте браузер и пройдите страницу входа Wi-Fi.	Tarmoq avval kirishni so‘raydi: brauzerni oching va Wi-Fi kirish sahifasidan o‘ting.
+Наурыз	Navroʻz
+Встретить весну по-казахски	Bahorni qozoqcha kutib olish
+Вернуть обычный день	Oddiy kunga qaytish
+С праздником Наурыз!	Navroʻz muborak!
+Новогоднее, хеллоуинское и Наурыз: в его дни внизу главной появится шанырак	Yangi yil, Xellouin va Navro‘z: uning kunlarida bosh sahifa pastida shanyrak paydo bo‘ladi
+Новые встают первыми, самые старые уходят	Yangilari birinchi, eng eskilari chiqib ketadi
+Лимит на 5 часов	5 soatlik limit
+Лимит на неделю	Haftalik limit
+Лимит на %d ч	%d soatlik limit
+Лимит подписки	Obuna limiti
+через %d ч %d мин	%d soat %d daqiqadan keyin
+через %d ч	%d soatdan keyin
+через %d мин	%d daqiqadan keyin
+Обновится в %s, %s	%s da yangilanadi, %s
+Обновится %s в %s, %s	%s kuni %s da yangilanadi, %s
+%s: %d%%	%s: %d%%
+Как слайды	Slayd sifatida
+Редактировать как презентацию	Taqdimot sifatida tahrirlash
+Превращаю страницы в слайды…	Sahifalarni slaydga aylantiryapman…
+Превращаю страницы в слайды: %d из %d	Sahifalarni slaydga aylantirish: %d / %d
+Не получилось сделать слайды: %s	Slayd yaratib bo‘lmadi: %s
+Похоже на презентацию: её можно править как слайды — менять текст, двигать блоки и картинки	Taqdimotga o‘xshaydi: uni slayd sifatida tahrirlash mumkin — matnni o‘zgartirish, bloklar va rasmlarni surish
+Слайды готовы (%d): текст и картинки можно править.	Slaydlar tayyor (%d): matn va rasmlarni tahrirlash mumkin.
+В презентацию вошли первые %d страниц.	Taqdimotga dastlabki %d sahifa kirdi.
+Сканы без текста стали картинками: %d.	Matnsiz skanlar rasmga aylandi: %d.
+Нет шрифтов %s, взяты похожие.	%s shriftlari yo‘q, o‘xshashlari olindi.
+Файл повреждён или это не PDF	Fayl buzilgan yoki PDF emas
+PDF становится слайдами: текст, картинки и блоки можно править и двигать. Кнопка «Как слайды» в режиме правки PDF или меню ⋮	PDF slaydga aylanadi: matn, rasm va bloklarni tahrirlash va surish mumkin. PDF tahrirlash rejimidagi «Slayd sifatida» tugmasi yoki ⋮ menyusi
+Формула	Formula
+$x^2$ внутри строки, $$ … $$ отдельной строкой	$x^2$ satr ichida, $$ … $$ alohida satrda
+Примечание	Eslatma
+Совет	Maslahat
+Важно	Muhim
+Внимание	Diqqat
+Осторожно	Ehtiyot bo'ling
+Схема Mermaid этого вида не показывается, виден её текст	Bu turdagi Mermaid sxemasi chizilmaydi, uning matni ko‘rsatiladi
+Схема Mermaid слишком большая, виден её текст	Mermaid sxemasi juda katta, uning matni ko‘rsatiladi
+Схема Mermaid пустая	Mermaid sxemasi bo‘sh
+В схеме Mermaid ошибка в строке %d, виден её текст	Mermaid sxemasining %d-qatorida xato bor, uning matni ko‘rsatiladi
+В схеме Mermaid ошибка, виден её текст	Mermaid sxemasida xato bor, uning matni ko‘rsatiladi
+Править	Tahrirlash
+Размер	Oʻlcham
+Заменить картинку	Rasmni almashtirish
+Не удалось открыть картинку	Rasmni ochib boʻlmadi
+Презентация PowerPoint (.pptx)	PowerPoint taqdimoti (.pptx)
+Сохранено как презентация: %s	Taqdimot sifatida saqlandi: %s
+Щёлкните текст на странице и печатайте прямо в нём. Блоки и картинки можно перетаскивать, углы картинки меняют размер, Delete удаляет	Sahifadagi matnni bosing va to‘g‘ridan-to‘g‘ri unda yozing. Bloklar va rasmlarni sudrash mumkin, rasm burchaklari o‘lchamni o‘zgartiradi, Delete o‘chiradi
+Другая картинка встанет на место этой, в тех же границах	Boshqa rasm shu rasm o‘rniga, xuddi shu chegarada turadi
+Убрать выбранный текст или картинку со страницы	Tanlangan matn yoki rasmni sahifadan olib tashlash
+Локальный ИИ не запущен	Mahalliy SI ishga tushmagan
+Все найденные локальные ИИ уже подключены	Topilgan barcha mahalliy SI allaqachon ulangan
+Запустите на этом компьютере Ollama, LM Studio, Jan или другую программу для локальных моделей — Docs найдёт её сам. В LM Studio и Jan включите локальный сервер.	Shu kompyuterda Ollama, LM Studio, Jan yoki mahalliy modellar uchun boshqa dasturni ishga tushiring — Docs uni o‘zi topadi. LM Studio va Jan’da mahalliy serverni yoqing.
+Ищу локальный ИИ…	Mahalliy SI qidirilmoqda…
+Новый PDF	Yangi PDF
+Выберите размер страницы. Текст, картинки и фигуры добавите в самом документе.	Sahifa oʻlchamini tanlang. Matn, rasm va shakllarni hujjatning oʻzida qoʻshasiz.
+Размер страницы	Sahifa oʻlchami
+Плакат A3	A3 plakat
+Пост 1:1	Post 1:1
+История 9:16	Hikoya 9:16
+Слайд 16:9	Slayd 16:9
+в миллиметрах	millimetrda
+Ширина, мм	Kengligi, mm
+Высота, мм	Balandligi, mm
+Вставить картинку	Rasm qoʻyish
+Картинка…	Rasm…
+Фигуры	Shakllar
+Подзаголовок	Kichik sarlavha
+Размер шрифта	Shrift oʻlchami
+Толщина линии	Chiziq qalinligi
+Заголовок, текст, картинка или фигура на эту страницу	Shu sahifaga sarlavha, matn, rasm yoki shakl
+Цвет внутри фигуры	Shakl ichidagi rang
+Цвет контура или линии	Kontur yoki chiziq rangi
+Цвет букв всего блока	Blokdagi barcha harflar rangi
+Shift — сразу поверх всех	Shift — darhol hammasining ustiga
+Shift — сразу под все	Shift — darhol hammasining ostiga
+Копия рядом с этим объектом	Shu obyekt yonida nusxa
+Щёлкните объект, чтобы выбрать его: тяните, меняйте размер за углы, поворачивайте круглой ручкой. Второй щелчок по тексту — печатать в нём. Delete удаляет	Obyektni tanlash uchun bosing: suring, burchaklaridan o‘lchamini o‘zgartiring, dumaloq tutqich bilan buring. Matnni yana bossangiz, ichida yozasiz. Delete o‘chiradi
+Другой цвет	Boshqa rang
+Другой цвет…	Boshqa rang…
+Скругление	Burchak radiusi
+Тень	Soya
+Рамка	Ramka
+Шрифт	Shrift
+Выравнивание	Tekislash
+Выровнять	Tekislash
+Сгруппировать	Guruhlash
+Разгруппировать	Guruhdan chiqarish
+Отразить	Aks ettirish
+Без рамки	Ramkasiz
+Скруглённая	Yumaloqlangan
+Распределить и отразить	Taqsimlash va aks ettirish
+Значок	Belgi
+Значок…	Belgi…
+Значки	Belgilar
+Фон страницы	Sahifa foni
+Фон страницы…	Sahifa foni…
+Картинка для фона	Fon uchun rasm
+Для всех страниц	Barcha sahifalar uchun
+Без фона	Fonsiz
+Фото в рамке…	Ramkadagi foto…
+Фото в круге…	Doiradagi foto…
+Таблица…	Jadval…
+Выберите размер страницы и шаблон. Всё на странице можно менять в самом документе.	Sahifa o‘lchami va shablonni tanlang. Sahifadagi hamma narsani hujjatning o‘zida o‘zgartirish mumkin.
+Шаблон	Shablon
+Контакты	Aloqa
+name@example.com\n+7 700 000 00 00\nАлматы	name@example.com\n+7 700 000 00 00\nOlmaota
+Навыки	Ko‘nikmalar
+Дизайн интерфейсов\nИсследования\nПрототипы\nРабота в команде	Interfeys dizayni\nTadqiqotlar\nPrototiplar\nJamoada ishlash
+Языки	Tillar
+Казахский\nРусский\nАнглийский	Qozoqcha\nRuscha\nInglizcha
+Анна Иванова	Anna Ivanova
+Дизайнер интерфейсов	Interfeys dizayneri
+Опыт	Tajriba
+Образование	Ta’lim
+2021 — сейчас · Студия «Север»\nВела дизайн мобильного банка: от исследований до готовых экранов.\n\n2018 — 2021 · Агентство «Точка»\nСайты и приложения для магазинов и школ.	2021 — hozir · «Shimol» studiyasi\nMobil bank dizaynini tadqiqotdan tayyor ekranlargacha olib bordi.\n\n2018 — 2021 · «Nuqta» agentligi\nDo‘kon va maktablar uchun sayt va ilovalar.
+2014 — 2018 · Университет\nБакалавр, графический дизайн	2014 — 2018 · Universitet\nBakalavr, grafik dizayn
+Летняя\nярмарка	Yozgi\nyarmarka
+Еда, музыка и мастер-классы для всей семьи	Butun oila uchun taomlar, musiqa va mahorat darslari
+Когда	Qachon
+20 июля, 12:00	20-iyul, 12:00
+Где	Qayerda
+Центральный парк	Markaziy bog‘
+Вход свободный	Kirish bepul
+СЕРТИФИКАТ	SERTIFIKAT
+настоящим подтверждается, что	ushbu bilan tasdiqlanadiki,
+Имя Фамилия	Ism Familiya
+успешно прошёл(а) курс «Основы дизайна» и освоил(а) все его темы	«Dizayn asoslari» kursini muvaffaqiyatli tugatib, barcha mavzularini o‘zlashtirdi
+СЧЁТ № 001	HISOB № 001
+от 1 июля 2026	2026-yil 1-iyul
+ТОО «Ваша компания»\nг. Астана, ул. Примерная, 1\nБИН 000000000000	«Sizning kompaniyangiz» MChJ\nOstona sh., Namuna ko‘chasi, 1\nBIN 000000000000
+Покупатель: ТОО «Клиент»	Xaridor: «Mijoz» MChJ
+Наименование	Nomi
+Кол-во	Soni
+Цена	Narxi
+Сумма	Summasi
+Дизайн логотипа	Logotip dizayni
+Фирменный стиль	Firma uslubi
+Печать визиток	Vizitka chop etish
+Итого: 430 000 ₸	Jami: 430 000 ₸
+Оплата в течение 5 рабочих дней. Спасибо за работу с нами!	To‘lov 5 ish kuni ichida. Biz bilan ishlaganingiz uchun rahmat!
+кофейня у дома	uy yonidagi qahvaxona
+Капучино	Kapuchino
+Латте	Latte
+Раф	Raf
+Чай с травами	O‘tli choy
+Чизкейк	Chizkeyk
+Круассан	Kruassan
+Приглашение	Taklifnoma
+Айгерим и Тимур	Aygerim va Temur
+приглашают вас разделить с ними радость этого дня	sizni shu kun quvonchini birga baham ko‘rishga taklif etadi
+12 сентября 2026, 17:00\nРесторан «Сад», ул. Цветочная, 5	2026-yil 12-sentabr, 17:00\n«Bog‘» restorani, Gullar ko‘chasi, 5
+Пустой	Bo‘sh
+Резюме	Rezyume
+Флаер	Flayer
+Сертификат	Sertifikat
+Счёт	Hisob
+Заголовок, текст, картинка, таблица, значок, фигура или фон страницы	Sarlavha, matn, rasm, jadval, belgi, shakl yoki sahifa foni
+Мягкая тень под объектом	Obyekt ostidagi yumshoq soya
+Порядок и выравнивание	Tartib va tekislash
+Выше или ниже других объектов, по краю или по центру, зеркально	Boshqa obyektlardan yuqori yoki past, chet yoki markaz bo‘yicha, aksi
+Выбранное двигается вместе. Ctrl+Shift+G — разгруппировать	Tanlanganlar birga harakatlanadi. Ctrl+Shift+G — guruhdan chiqarish
+Объект не сдвинется и не изменится случайно	Obyekt tasodifan siljimaydi va o‘zgarmaydi
+%.1f см	%.1f sm
+Линия со стрелкой	Strelkali chiziq
+Начало и конец линии	Chiziqning boshi va oxiri
+Положение и размер, см	Joylashuvi va oʻlchami, sm
+Выровнять между собой	Oʻzaro tekislash
+Одинаковые промежутки	Bir xil oraliqlar
+Одинаковые промежутки по горизонтали	Gorizontal bir xil oraliqlar
+Одинаковые промежутки по вертикали	Vertikal bir xil oraliqlar
+Цвета документа	Hujjat ranglari
+Рамка картинки	Rasm ramkasi
+Другая фигура	Boshqa shakl
+Мягкая	Yumshoq
+Глубокая	Chuqur
+Резкая	Keskin
+Скругление углов, пт	Burchak radiusi, pt
+Показать всю картинку	Rasmni toʻliq koʻrsatish
+Обрезать	Kesish
+Двойной щелчок по картинке. Тяните края, а саму картинку двигайте внутри рамки	Rasmni ikki marta bosing. Chetlarini torting, rasmning oʻzini esa ramka ichida suring
+Форма	Shakli
+Другая фигура или рамка картинки	Boshqa shakl yoki rasm ramkasi
+Цвет, толщина, штрих и концы линии	Chiziq rangi, qalinligi, shtrixi va uchlari
+Прозрачность, тень и скругление углов	Shaffoflik, soya va yumaloq burchaklar
+Порядок, выравнивание, размер	Tartib, tekislash, oʻlcham
+Выше или ниже других объектов, по краю или по центру, точные числа	Boshqa obyektlardan yuqori yoki past, chet yoki markaz boʻyicha, aniq sonlar
+Ещё раз Ctrl+D повторит и сдвиг	Yana Ctrl+D bosilsa, siljish ham takrorlanadi
+Дублировать слайд	Slaydni takrorlash
+Копировать стиль	Uslubni nusxalash
+Вставить стиль	Uslubni qoʻyish
+Таблицы и схемы нельзя сгруппировать	Jadval va sxemalarni guruhlab boʻlmaydi
+Объект заблокирован	Obyekt qulflangan
+Заблокировать	Qulflash
+Разблокировать	Qulfdan chiqarish
+Стиль скопирован	Uslub nusxalandi
+Удалить слайды	Slaydlarni oʻchirish
+ · выделено: %d, %.0f × %.0f пт	 · tanlandi: %d, %.0f × %.0f pt
+Щёлкните по нужному цвету на странице	Sahifadagi kerakli rangni bosing
+Взять со страницы	Sahifadan olish
+Переход цвета	Rang o‘tishi
+Строки и столбцы	Satrlar va ustunlar
+Границы ячеек можно тянуть мышью, Tab переходит к следующей ячейке	Katak chegaralarini sichqoncha bilan tortish mumkin, Tab keyingi katakka o‘tadi
+Одинаковые столбцы	Bir xil ustunlar
+X %.0f  Y %.0f мм	X %.0f  Y %.0f mm
+%.0f мм	%.0f mm
+Ширина	Eni
+Высота	Balandligi
+Угол	Burchak
+мм	mm
+Вставить сюда	Shu yerga qo‘yish
+Добавить текст	Matn qo‘shish
+Добавить картинку…	Rasm qo‘shish…
+Написать текст	Matn yozish
+Размер и положение…	O‘lchami va joyi…
+Новая страница	Yangi sahifa
+Дублировать страницу	Sahifadan nusxa olish
+Переместить страницу	Sahifani ko‘chirish
+Страница добавлена	Sahifa qo‘shildi
+Страница скопирована	Sahifadan nusxa olindi
+Страница перемещена	Sahifa ko‘chirildi
+Переместить выше	Yuqoriga ko‘chirish
+Переместить ниже	Pastga ko‘chirish
+Ничего не найдено	Hech narsa topilmadi
+Найти значок	Belgini topish
+Все страницы…	Barcha sahifalar…
+Не удалось вставить слайды	Slaydlarni qoʻyib boʻlmadi
+Выберите формат слайдов и оформление. Текст, фигуры и картинки потом можно менять как угодно.	Slayd formati va bezakni tanlang. Matn, shakl va rasmlarni keyin istagancha oʻzgartirish mumkin.
+Формат слайда	Slayd formati
+Слайды внутри	Ichidagi slaydlar
+Направление	Yoʻnalish
+Куда падает тень. Alt — поворот без шага	Soya qayerga tushadi. Alt — qadamsiz burish
+Размытие, пт	Xiralik, pt
+Расстояние, пт	Masofa, pt
+Свободно	Erkin
+Как у картинки	Rasmdagidek
+Обрезать картинку	Rasmni kesish
+Нажмите, чтобы добавить картинку	Rasm qoʻshish uchun bosing
+Отчёт о работе	Ish hisoboti
+Отдел или компания	Boʻlim yoki kompaniya
+Имя докладчика	Maʼruzachi ismi
+Главное за период	Davrning asosiy natijalari
+новых клиентов	yangi mijoz
+рост выручки	tushum oʻsishi
+средняя оценка	oʻrtacha baho
+Самый важный результат одним предложением	Eng muhim natija bir gapda
+Что на него повлияло	Unga nima taʼsir qildi
+Что это значит для следующего периода	Bu keyingi davr uchun nimani anglatadi
+Выручка растёт третий квартал подряд	Tushum ketma-ket uchinchi chorak oʻsmoqda
+%d кв.	%d-chor.
+Вывод	Xulosa
+Одна мысль, которую должен запомнить слушатель. Напишите её простыми словами.	Tinglovchi eslab qolishi kerak boʻlgan bitta fikr. Uni oddiy soʻzlar bilan yozing.
+План и факт	Reja va amalda
+Показатель	Koʻrsatkich
+Факт	Amalda
+Выручка	Tushum
+Расходы	Xarajatlar
+Прибыль	Foyda
+Новые клиенты	Yangi mijozlar
+Подпись к таблице: период, единицы и источник данных	Jadval izohi: davr, birliklar va maʼlumot manbasi
+Что помогло и что мешало	Nima yordam berdi va nima xalaqit qildi
+Помогло	Yordam berdi
+Решение, которое сработало	Ish bergan yechim
+Сильная сторона команды	Jamoaning kuchli tomoni
+Внешние условия	Tashqi sharoitlar
+Мешало	Xalaqit qildi
+Чего не хватило	Nima yetishmadi
+Где потеряли время	Vaqt qayerda yoʻqotildi
+Что изменим	Nimani oʻzgartiramiz
+Следующие шаги	Keyingi qadamlar
+Подготовка	Tayyorgarlik
+Проверка	Tekshiruv
+Итоги	Yakunlar
+Что делаем, кто отвечает и к какому сроку	Nima qilamiz, kim masʼul va qachongacha
+Название продукта	Mahsulot nomi
+Одной фразой: что это и для кого	Bir jumla bilan: bu nima va kim uchun
+Люди тратят часы на то, что можно сделать за минуту	Odamlar bir daqiqada qilsa boʻladigan ishga soatlab vaqt sarflaydi
+Проблема, которую мы решаем	Biz hal qiladigan muammo
+Наше решение	Bizning yechim
+Быстро	Tez
+Просто	Oddiy
+Выгодно	Foydali
+Одно-два предложения о том, что получает клиент	Mijoz nima olishi haqida bir-ikki gap
+Весь рынок	Butun bozor
+Доступный нам	Biz yeta oladigan
+Цель на три года	Uch yillik maqsad
+%s млн	%s mln
+Мы растём	Biz oʻsyapmiz
+за полгода выросло число пользователей	yarim yilda foydalanuvchilar soni oʻsdi
+Основатель	Asoschi
+Продукт	Mahsulot
+Разработка	Ishlab chiqish
+Продажи	Savdo
+Давайте сделаем это вместе	Keling, buni birga qilamiz
+Что нам нужно и на что пойдут средства	Bizga nima kerak va mablagʻ nimaga sarflanadi
+Тема урока	Dars mavzusi
+Предмет, класс, имя учителя	Fan, sinf, oʻqituvchi ismi
+План урока	Dars rejasi
+Вспомним прошлую тему	Oʻtgan mavzuni eslaymiz
+Узнаем новое	Yangilikni oʻrganamiz
+Решим задачи вместе	Masalalarni birga yechamiz
+Проверим себя	Oʻzimizni tekshiramiz
+%d мин	%d daq
+Новое понятие	Yangi tushuncha
+Определение	Taʼrif
+Объясните новое слово одной короткой фразой	Yangi soʻzni bitta qisqa jumla bilan tushuntiring
+Пример из жизни	Hayotdan misol
+Где это пригодится	Bu qayerda kerak boʻladi
+Сравним	Taqqoslaymiz
+Сходства	Oʻxshashliklar
+Первый признак	Birinchi belgi
+Второй признак	Ikkinchi belgi
+Третий признак	Uchinchi belgi
+Различия	Farqlar
+Проверьте себя	Oʻzingizni tekshiring
+Напишите здесь вопрос. Правильный ответ только один.	Savolni shu yerga yozing. Toʻgʻri javob faqat bitta.
+Вариант %d	%d-variant
+Домашнее задание	Uy vazifasi
+Прочитать параграф и ответить на вопросы	Paragrafni oʻqib, savollarga javob berish
+Решить две задачи на выбор	Istalgan ikkita masalani yechish
+Придумать свой пример	Oʻz misolingizni oʻylab topish
+Срок сдачи и куда прислать работу	Topshirish muddati va ishni qayerga yuborish
+Чем вы занимаетесь	Nima bilan shugʻullanasiz
+Обо мне	Men haqimda
+Опыт и образование	Tajriba va taʼlim
+Что вы умеете лучше всего	Eng yaxshi qila oladigan ishingiz
+С кем уже работали	Kimlar bilan ishlagansiz
+Избранные работы	Tanlangan ishlar
+Проект %d	%d-loyiha
+Что сделано и для кого	Nima qilingan va kim uchun
+Название проекта	Loyiha nomi
+Задача, ваше решение и результат. Двух-трёх предложений достаточно: остальное расскажет картинка.	Vazifa, yechimingiz va natija. Ikki-uch gap kifoya: qolganini rasm aytadi.
+«Отзыв клиента, которым вы гордитесь»	“Siz faxrlanadigan mijoz fikri”
+Имя клиента, компания	Mijoz ismi, kompaniya
+Почта	Pochta
+Телефон	Telefon
+Сайт	Sayt
+Название события	Tadbir nomi
+Коротко о том, зачем прийти	Nega kelish kerakligi haqida qisqacha
+Дата, время и место	Sana, vaqt va joy
+Встреча гостей	Mehmonlarni kutib olish
+Открытие и первое выступление	Ochilish va birinchi chiqish
+Мастер-классы	Mahorat darslari
+Музыка и общение	Musiqa va suhbat
+Кто выступает	Kim chiqish qiladi
+Чем известен и о чём расскажет	Nimasi bilan mashhur va nima haqida gapiradi
+Событие в цифрах	Tadbir raqamlarda
+гостей	mehmon
+выступлений	chiqish
+площадки	maydon
+вечер, который запомнится	esda qoladigan oqshom
+Как добраться	Qanday borish mumkin
+Улица, дом, вход	Koʻcha, uy, kirish joyi
+Ближайшая остановка	Eng yaqin bekat
+Где оставить машину	Mashinani qayerga qoʻyish mumkin
+Ждём вас!	Sizni kutamiz!
+Как зарегистрироваться и до какого числа	Qanday va qachongacha roʻyxatdan oʻtish mumkin
+Название презентации	Taqdimot nomi
+Одна мысль на слайд. Так её услышат.	Bitta slaydga bitta fikr. Shunda uni eshitishadi.
+Пояснение, если оно нужно	Kerak boʻlsa, izoh
+Три причины	Uchta sabab
+Первая причина	Birinchi sabab
+Вторая причина	Ikkinchi sabab
+Третья причина	Uchinchi sabab
+Короткое объяснение в две-три строки	Ikki-uch qatorli qisqa tushuntirish
+Главная цифра	Asosiy raqam
+Что показывает эта цифра	Bu raqam nimani koʻrsatadi
+Объясните, почему она важна, и сравните с чем-то знакомым слушателю.	Nega muhimligini tushuntiring va tinglovchiga tanish narsa bilan taqqoslang.
+Было и стало	Oldin va keyin
+Было	Oldin
+Как всё устроено сейчас	Hozir hammasi qanday ishlaydi
+Что в этом неудобно	Nimasi noqulay
+Стало	Keyin
+Что изменится	Nima oʻzgaradi
+Какой будет результат	Natija qanday boʻladi
+Спасибо!	Rahmat!
+Вопросы?	Savollar bormi?
+С чего всё началось	Hammasi nimadan boshlandi
+Что мы узнали	Nimani bildik
+Что предлагаем	Nimani taklif qilamiz
+Что дальше	Keyin nima
+Какой вопрос стоял перед нами	Oldimizda qanday savol turgan edi
+Почему он важен именно сейчас	Nega u aynan hozir muhim
+Кого он касается	U kimga taalluqli
+Что уже пробовали сделать	Avval nima qilib koʻrilgan
+Источник данных и число ответов	Maʼlumot manbasi va javoblar soni
+Суть предложения в одном абзаце.	Taklif mohiyati bir xatboshida.
+Картинка справа показывает, как это будет выглядеть.	Oʻngdagi rasm uning qanday koʻrinishini koʻrsatadi.
+«Цитата, которая объясняет всё лучше нас»	“Hammasini bizdan yaxshi tushuntiradigan iqtibos”
+Автор цитаты	Iqtibos muallifi
+Решение, которое нужно принять сегодня	Bugun qabul qilinishi kerak boʻlgan qaror
+Пустая	Boʻsh
+Отчёт	Hisobot
+Питч	Pitch
+Урок	Dars
+Портфолио	Portfolio
+Событие	Tadbir
+Минимализм, тёмная	Minimalizm, toʻq
+Минимализм, светлая	Minimalizm, och
+Номер слайда	Slayd raqami
+Титульный слайд	Sarlavha slaydi
+Заголовок и текст	Sarlavha va matn
+Две колонки	Ikki ustun
+Начало раздела	Boʻlim boshi
+Картинка и текст	Rasm va matn
+Большая картинка	Katta rasm
+Три картинки	Uchta rasm
+Главная мысль	Asosiy fikr
+Только заголовок	Faqat sarlavha
+Пустой слайд	Boʻsh slayd
+Скругление %g пт	Yumaloqlash %g pt
+Все углы	Barcha burchaklar
+Каждый угол	Har bir burchak
+С заливкой	To‘ldirilgan
+Только контур	Faqat kontur
+Точка у угла скругляет только его. То же даёт Alt	Burchakdagi nuqta faqat o‘sha burchakni yumaloqlaydi. Alt ham shunday qiladi
+Вынуть картинку из фигуры	Rasmni shakldan chiqarish
+Поместить картинку в фигуру	Rasmni shaklga joylash
+Убрать фон	Fonni olib tashlash
+Восстановить фон	Fonni tiklash
+Допуск цвета	Rang bardoshliligi
+Оставить	Qoldirish
+Щёлкните по месту на картинке, чтобы оставить или стереть его	Rasmdagi joyni qoldirish yoki o‘chirish uchun ustiga bosing
+Фон этой картинки убрать нельзя	Bu rasmning fonini olib tashlab bo‘lmaydi
+Любая фигура. Перетащите картинку на фигуру или вставьте её, когда фигура выбрана	Istalgan shakl. Rasmni shaklga torting yoki shakl tanlanganda qo‘ying
+На этом компьютере, без сети. Щелчками по картинке можно поправить	Shu kompyuterda, tarmoqsiz. Rasmga bosib tuzatish mumkin
+Файлы с паролем	Parolli fayllar
+Карта мира в диаграммах	Diagrammalardagi dunyo xaritasi
+Принтер…	Printer…
+Программы по умолчанию выбираются в настройках системы: Docs уже есть в списке для документов, таблиц, презентаций и PDF.	Standart dasturlar tizim sozlamalarida tanlanadi: Docs hujjatlar, jadvallar, taqdimotlar va PDF roʻyxatida bor.
+Открыть настройки системы	Tizim sozlamalarini ochish
+Шрифты, совместимые с Office	Office bilan mos shriftlar

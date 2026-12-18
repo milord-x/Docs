@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/milord-x/Docs/security/advisories/new
+    about: Report it privately, so it can be fixed before it is known.
+  - name: Questions
+    url: https://github.com/milord-x/Docs/blob/main/README.md
+    about: Short answers about installing and using Docs.

@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-text-spellcheck" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-text-spellcheck-1{0%{opacity:0}30%{opacity:1}58%{opacity:0}100%{opacity:0}}
+.doc-text-spellcheck-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-text-spellcheck-2{0%{opacity:0.12}74%{opacity:0.12}100%{opacity:0}}
+.doc-text-spellcheck-2{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-text-spellcheck-3{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-text-spellcheck-3{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-text-spellcheck-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-0.9px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-text-spellcheck-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-text-spellcheck-5{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-0.9px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-text-spellcheck-5{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-text-spellcheck:hover .doc-text-spellcheck-1,.i-text-spellcheck.hover .doc-text-spellcheck-1{animation:doc-text-spellcheck-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-text-spellcheck:hover .doc-text-spellcheck-2,.i-text-spellcheck.hover .doc-text-spellcheck-2{animation:doc-text-spellcheck-2 152ms cubic-bezier(.32,.06,.34,1) 48ms both;opacity:0;transition:none}
+.i-text-spellcheck:hover .doc-text-spellcheck-3,.i-text-spellcheck.hover .doc-text-spellcheck-3{animation:doc-text-spellcheck-3 152ms cubic-bezier(.25,.05,.36,1) 48ms both;stroke-dashoffset:0;transition:none}
+.i-text-spellcheck:hover .doc-text-spellcheck-4,.i-text-spellcheck.hover .doc-text-spellcheck-4{animation:doc-text-spellcheck-4 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-text-spellcheck:hover .doc-text-spellcheck-5,.i-text-spellcheck.hover .doc-text-spellcheck-5{animation:doc-text-spellcheck-5 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 15v-7.5a3.5 3.5 0 0 1 7 0v7.5" data-part="a" class="doc-text-spellcheck-4" />
+    <path d="M5 10h7" data-part="bar" class="doc-text-spellcheck-5" />
+    <path d="M10 18l3 3l7 -7" stroke-width="2" data-part="guide5" class="doc-text-spellcheck-2" />
+    <path d="M10 18l3 3l7 -7" data-part="check" pathLength="1" class="doc-text-spellcheck-3" />
+    <path d="M4 18l2 -1 2 1" stroke-width="1.35" data-part="detail4" class="doc-text-spellcheck-1" />
+  </g>
+</svg>

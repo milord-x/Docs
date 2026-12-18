@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-indent-increase" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-indent-increase-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-indent-increase-2{transform-origin:20px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-indent-increase-3{transform-origin:20px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-indent-increase-4{transform-origin:20px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-indent-increase:hover .doc-indent-increase-1,.i-indent-increase.hover .doc-indent-increase-1{transform:translate(2px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-indent-increase:hover .doc-indent-increase-2,.i-indent-increase.hover .doc-indent-increase-2{transform:translate(0px,0px) rotate(0deg) scale(0.7,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-indent-increase:hover .doc-indent-increase-3,.i-indent-increase.hover .doc-indent-increase-3{transform:translate(0px,0px) rotate(0deg) scale(0.7,1);transition:transform 178ms cubic-bezier(.28,.52,.28,1.16) 22ms}
+.i-indent-increase:hover .doc-indent-increase-4,.i-indent-increase.hover .doc-indent-increase-4{transform:translate(0px,0px) rotate(0deg) scale(0.7,1);transition:transform 156ms cubic-bezier(.28,.52,.28,1.16) 44ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 6l-11 0" data-part="l1" class="doc-indent-increase-2" />
+    <path d="M20 12l-7 0" data-part="l2" class="doc-indent-increase-3" />
+    <path d="M20 18l-11 0" data-part="l3" class="doc-indent-increase-4" />
+    <path d="M4 8l4 4l-4 4" data-part="arrow" class="doc-indent-increase-1" />
+  </g>
+</svg>

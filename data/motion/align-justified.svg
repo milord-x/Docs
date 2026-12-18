@@ -1,0 +1,23 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-align-justified" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-align-justified-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}31%{transform:translate(0px,0px) rotate(0deg) scale(0.62,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-align-justified-1{transform-origin:4px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-align-justified-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}31%{transform:translate(0px,0px) rotate(0deg) scale(0.83,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-align-justified-2{transform-origin:4px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-align-justified-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}31%{transform:translate(0px,0px) rotate(0deg) scale(0.56,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-align-justified-3{transform-origin:4px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-align-justified-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-align-justified:hover .doc-align-justified-1,.i-align-justified.hover .doc-align-justified-1{animation:doc-align-justified-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-align-justified:hover .doc-align-justified-2,.i-align-justified.hover .doc-align-justified-2{animation:doc-align-justified-2 202ms cubic-bezier(.32,.06,.34,1) 18ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-align-justified:hover .doc-align-justified-3,.i-align-justified.hover .doc-align-justified-3{animation:doc-align-justified-3 184ms cubic-bezier(.32,.06,.34,1) 36ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-align-justified:hover .doc-align-justified-4,.i-align-justified.hover .doc-align-justified-4{transform:translate(0px,0px) rotate(0deg) scale(1.04,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-align-justified-4">
+    <path d="M4 6l16 0" data-part="l1" class="doc-align-justified-1" />
+    <path d="M4 12l16 0" data-part="l2" class="doc-align-justified-2" />
+    <path d="M4 18l12 0" data-part="l3" class="doc-align-justified-3" />
+  </g>
+</svg>

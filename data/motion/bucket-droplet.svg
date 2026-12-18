@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-bucket-droplet" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-bucket-droplet-1{transform-origin:8px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-bucket-droplet-2{transform-origin:8px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-bucket-droplet-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(1px,-2px) rotate(0deg) scale(0.65,0.65)}67%{transform:translate(0px,0.6px) rotate(0deg) scale(1.1,1.1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-bucket-droplet-3{transform-origin:5px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-bucket-droplet:hover .doc-bucket-droplet-1,.i-bucket-droplet.hover .doc-bucket-droplet-1{transform:translate(0px,0.8px) rotate(-12deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-bucket-droplet:hover .doc-bucket-droplet-2,.i-bucket-droplet.hover .doc-bucket-droplet-2{transform:translate(0px,0.8px) rotate(-12deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-bucket-droplet:hover .doc-bucket-droplet-3,.i-bucket-droplet.hover .doc-bucket-droplet-3{animation:doc-bucket-droplet-3 196ms cubic-bezier(.34,.06,.27,1) 24ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 16l1.465 1.638a2 2 0 1 1 -3.015 .099l1.55 -1.737" data-part="drop" class="doc-bucket-droplet-3" />
+    <path d="M13.737 9.737c2.299 -2.3 3.23 -5.095 2.081 -6.245c-1.15 -1.15 -3.945 -.217 -6.244 2.082c-2.3 2.299 -3.231 5.095 -2.082 6.244c1.15 1.15 3.946 .218 6.245 -2.081" data-part="b1" class="doc-bucket-droplet-1" />
+    <path d="M7.492 11.818c.362 .362 .768 .676 1.208 .934l6.895 4.047c1.078 .557 2.255 -.075 3.692 -1.512c1.437 -1.437 2.07 -2.614 1.512 -3.692c-.372 -.718 -1.72 -3.017 -4.047 -6.895a6.015 6.015 0 0 0 -.934 -1.208" data-part="b2" class="doc-bucket-droplet-2" />
+  </g>
+</svg>

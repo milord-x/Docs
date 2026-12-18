@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-text-wrap" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-text-wrap-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-wrap-2{transform-origin:4px 6px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-wrap-3{transform-origin:4px 18px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-text-wrap:hover .doc-text-wrap-1,.i-text-wrap.hover .doc-text-wrap-1{transform:translate(-1px,0px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-wrap:hover .doc-text-wrap-2,.i-text-wrap.hover .doc-text-wrap-2{transform:translate(0px,0px) rotate(0deg) scale(0.66,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-text-wrap:hover .doc-text-wrap-3,.i-text-wrap.hover .doc-text-wrap-3{transform:translate(0px,0px) rotate(0deg) scale(1.31,1);transition:transform 152ms cubic-bezier(.28,.52,.28,1.16) 68ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 6l16 0" data-part="t1" class="doc-text-wrap-2" />
+    <path d="M4 18l5 0" data-part="t3" class="doc-text-wrap-3" />
+    <path d="M4 12h13a3 3 0 0 1 0 6h-4l2 -2m0 4l-2 -2" data-part="wrap" class="doc-text-wrap-1" />
+  </g>
+</svg>

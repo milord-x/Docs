@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-alert-octagon" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-alert-octagon-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(-0.7px,0px) rotate(-4deg) scale(1,1)}67%{transform:translate(0.7px,0px) rotate(3deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-alert-octagon-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-alert-octagon-2{transform-origin:12px 10px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-alert-octagon-3{0%{stroke-width:2}50%{stroke-width:3.4}100%{stroke-width:2}}
+.doc-alert-octagon-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-alert-octagon:hover .doc-alert-octagon-1,.i-alert-octagon.hover .doc-alert-octagon-1{animation:doc-alert-octagon-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-alert-octagon:hover .doc-alert-octagon-2,.i-alert-octagon.hover .doc-alert-octagon-2{transform:translate(0px,-0.8px) rotate(0deg) scale(1.35,1.32);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-alert-octagon:hover .doc-alert-octagon-3,.i-alert-octagon.hover .doc-alert-octagon-3{animation:doc-alert-octagon-3 165ms cubic-bezier(.34,.06,.27,1) 55ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12.802 2.165l5.575 2.389c.48 .206 .863 .589 1.07 1.07l2.388 5.574c.22 .512 .22 1.092 0 1.604l-2.389 5.575c-.206 .48 -.589 .863 -1.07 1.07l-5.574 2.388c-.512 .22 -1.092 .22 -1.604 0l-5.575 -2.389a2.036 2.036 0 0 1 -1.07 -1.07l-2.388 -5.574a2.036 2.036 0 0 1 0 -1.604l2.389 -5.575c.206 -.48 .589 -.863 1.07 -1.07l5.574 -2.388a2.036 2.036 0 0 1 1.604 0" data-part="frame" class="doc-alert-octagon-1" />
+    <path d="M12 8v4" data-part="bar" class="doc-alert-octagon-2" />
+    <path d="M12 16h.01" data-part="dot" class="doc-alert-octagon-3" />
+  </g>
+</svg>

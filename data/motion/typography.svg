@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-typography" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-typography-1{transform-origin:10px 15px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-typography-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-typography-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-typography-4{stroke-width:2;transition:stroke-width 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-typography:hover .doc-typography-1,.i-typography.hover .doc-typography-1{transform:translate(0px,-2px) rotate(0deg) scale(0.77,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-typography:hover .doc-typography-2,.i-typography.hover .doc-typography-2{transform:translate(0px,0px) rotate(0deg) scale(1.16,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-typography:hover .doc-typography-3,.i-typography.hover .doc-typography-3{transform:translate(0px,0px) rotate(0deg) scale(1.16,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-typography:hover .doc-typography-4,.i-typography.hover .doc-typography-4{stroke-width:3.35;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 20l3 0" data-part="f1" class="doc-typography-2" />
+    <path d="M14 20l7 0" data-part="f2" class="doc-typography-3" />
+    <path d="M6.9 15l6.9 0" data-part="bar" class="doc-typography-1" />
+    <path d="M10.2 6.3l5.8 13.7" data-part="inner" class="doc-typography-4" />
+    <path d="M5 20l6 -16l2 0l7 16" data-part="a" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-chart-bar" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-chart-bar-1{transform-origin:12px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-chart-bar-2{transform-origin:12px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-chart-bar-3{transform-origin:12px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-chart-bar:hover .doc-chart-bar-1,.i-chart-bar.hover .doc-chart-bar-1{transform:translate(0px,0px) rotate(0deg) scale(1,1.7);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-chart-bar:hover .doc-chart-bar-2,.i-chart-bar.hover .doc-chart-bar-2{transform:translate(0px,0px) rotate(0deg) scale(1,0.63);transition:transform 228ms cubic-bezier(.28,.52,.28,1.16) 32ms}
+.i-chart-bar:hover .doc-chart-bar-3,.i-chart-bar.hover .doc-chart-bar-3{transform:translate(0px,0px) rotate(0deg) scale(1,1.35);transition:transform 196ms cubic-bezier(.28,.52,.28,1.16) 64ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" data-part="b1" class="doc-chart-bar-1" />
+    <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" data-part="b3" class="doc-chart-bar-3" />
+    <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" data-part="b2" class="doc-chart-bar-2" />
+    <path d="M4 20h14" data-part="base" />
+  </g>
+</svg>

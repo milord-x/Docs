@@ -1,0 +1,104 @@
+Файл не похож на документ Word 97–2003	This doesn't look like a Word 97–2003 document
+В файле нет текста документа	The file contains no document text
+Неизвестный формат документа Word	Unknown Word document format
+Документы Word 6/95 не поддерживаются без LibreOffice	Word 6/95 documents can only be opened with LibreOffice installed
+Документ защищён паролем	This document is password protected
+Документ повреждён	The document is damaged
+Вставить изображение	Insert image
+Открыть	Open
+Отмена	Cancel
+Изображения	Images
+Не удалось открыть изображение	Couldn't open the image
+Сноску можно поставить только в основном тексте	Footnotes can only be added to the main text
+Ссылка	Link
+Обычный текст	Normal text
+Заголовок	Title
+Заголовок 1	Heading 1
+Заголовок 2	Heading 2
+Заголовок 3	Heading 3
+Файл не похож на документ RTF	This doesn't look like an RTF document
+Верхний колонтитул	Header
+Нижний колонтитул	Footer
+Вырезать	Cut
+Копировать	Copy
+Вставить	Paste
+Удалить объект	Delete object
+Сноска	Footnote
+Концевая сноска	Endnote
+Вставить строку выше	Insert row above
+Вставить строку ниже	Insert row below
+Вставить столбец слева	Insert column left
+Вставить столбец справа	Insert column right
+Объединить ячейки	Merge cells
+Разделить ячейку	Split cell
+Удалить строки	Delete rows
+Удалить строку	Delete row
+Удалить столбцы	Delete columns
+Удалить столбец	Delete column
+Удалить таблицу	Delete table
+Документ Word	Word document
+Документ Word 97–2003	Word 97–2003 document
+Документ OpenDocument	OpenDocument text
+Документ RTF	RTF document
+Не удалось прочитать документ	Couldn't read the document
+комментарии	comments
+фигуры и размещение надписей	shapes and the position of text boxes
+часть рисунков	some of the pictures
+встроенные объекты	embedded objects
+колонки внутри страницы	columns on part of a page
+история правок	tracked changes
+Документ будет сохранён как новый файл DOCX. В него не попадут: %s.	The document will be saved as a new DOCX file. It won't include: %s.
+таблица	table
+разрыв страницы	page break
+после	after
+перед	before
+полужирный	bold
+без полужирного	not bold
+курсив	italic
+без курсива	not italic
+подчёркнутый	underlined
+без подчёркивания	not underlined
+зачёркнутый	struck through
+без зачёркивания	not struck through
+стиль	style
+цвет	colour
+выделение цветом	highlight
+заливка	fill
+по левому краю	left aligned
+по центру	centered
+по правому краю	right aligned
+по ширине	justified
+новый столбец	new column
+Вставлено	Inserted
+Удалено	Deleted
+Перемещено	Moved
+Изменён формат	Formatting changed
+Принять изменение	Accept change
+Отклонить изменение	Reject change
+Принять все изменения	Accept all changes
+Отклонить все изменения	Reject all changes
+Следующее изменение	Next change
+Предыдущее изменение	Previous change
+Комментарий	Comment
+Новый комментарий	New comment
+Ответ	Reply
+Ответить	Reply
+Открыть снова	Reopen
+Отметить решённым	Mark as resolved
+Удалить комментарий	Delete comment
+Ваше имя	Your name
+Подпись у предложенных правок и комментариев	Shown on suggested edits and comments
+Правки и комментарии	Edits and comments
+Предложения	Suggesting
+Исходный	Original
+Автор	Author
+Строка вставлена	Row inserted
+Строка удалена	Row deleted
+Столбец вставлен	Column inserted
+Столбец удалён	Column deleted
+Изменён абзац	Paragraph changed
+Принять	Accept
+С правками	All changes
+Чтобы править текст, выберите вид «С правками»	To edit the text, choose the “All changes” view
+Итоговый	Final
+Записывать правки в Word	Record edits in Word

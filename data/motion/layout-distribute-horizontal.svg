@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-layout-distribute-horizontal" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-layout-distribute-horizontal-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-layout-distribute-horizontal-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-layout-distribute-horizontal-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,2px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-layout-distribute-horizontal-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-layout-distribute-horizontal-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1.9px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-layout-distribute-horizontal-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-layout-distribute-horizontal-4{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-layout-distribute-horizontal:hover .doc-layout-distribute-horizontal-1,.i-layout-distribute-horizontal.hover .doc-layout-distribute-horizontal-1{animation:doc-layout-distribute-horizontal-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-layout-distribute-horizontal:hover .doc-layout-distribute-horizontal-2,.i-layout-distribute-horizontal.hover .doc-layout-distribute-horizontal-2{animation:doc-layout-distribute-horizontal-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-layout-distribute-horizontal:hover .doc-layout-distribute-horizontal-3,.i-layout-distribute-horizontal.hover .doc-layout-distribute-horizontal-3{animation:doc-layout-distribute-horizontal-3 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-layout-distribute-horizontal:hover .doc-layout-distribute-horizontal-4,.i-layout-distribute-horizontal.hover .doc-layout-distribute-horizontal-4{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 60ms,stroke-dashoffset 140ms cubic-bezier(.36,.02,.4,1) 60ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 4l16 0" data-part="top" class="doc-layout-distribute-horizontal-1" />
+    <path d="M4 20l16 0" data-part="bottom" class="doc-layout-distribute-horizontal-2" />
+    <path d="M6 9m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" data-part="box" class="doc-layout-distribute-horizontal-3" />
+    <path d="M12 5v3M12 16v3" stroke-width="1.35" data-part="detail4" pathLength="1" class="doc-layout-distribute-horizontal-4" />
+  </g>
+</svg>

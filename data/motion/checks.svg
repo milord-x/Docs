@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-checks" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-checks-1{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-checks-1{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-checks-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-checks-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-checks-3{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-checks-3{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-checks:hover .doc-checks-1,.i-checks.hover .doc-checks-1{animation:doc-checks-1 60ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-checks:hover .doc-checks-2,.i-checks.hover .doc-checks-2{animation:doc-checks-2 67ms cubic-bezier(.25,.05,.36,1) 88ms both;stroke-dashoffset:0;transition:none}
+.i-checks:hover .doc-checks-3,.i-checks.hover .doc-checks-3{animation:doc-checks-3 180ms cubic-bezier(.25,.05,.36,1) 60ms both;stroke-dashoffset:0;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 12l5 5l10 -10" data-part="b" pathLength="1" class="doc-checks-3" />
+    <path d="M2 12l5 5" data-part="a" pathLength="1" class="doc-checks-1" />
+    <path d="M12 12l5 -5" stroke-width="2" data-part="detail3" pathLength="1" class="doc-checks-2" />
+  </g>
+</svg>

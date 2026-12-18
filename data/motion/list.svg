@@ -1,0 +1,33 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-list" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-list-1{0%{stroke-width:2}50%{stroke-width:3.4}100%{stroke-width:2}}
+.doc-list-1{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-list-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}37%{transform:translate(0px,0px) rotate(0deg) scale(0.48,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-list-2{transform-origin:9px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-list-3{0%{stroke-width:2}50%{stroke-width:3.4}100%{stroke-width:2}}
+.doc-list-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-list-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}37%{transform:translate(0px,0px) rotate(0deg) scale(0.48,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-list-4{transform-origin:9px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-list-5{0%{stroke-width:2}50%{stroke-width:3.4}100%{stroke-width:2}}
+.doc-list-5{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-list-6{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}37%{transform:translate(0px,0px) rotate(0deg) scale(0.48,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-list-6{transform-origin:9px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-list:hover .doc-list-1,.i-list.hover .doc-list-1{animation:doc-list-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-list:hover .doc-list-2,.i-list.hover .doc-list-2{animation:doc-list-2 260ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-list:hover .doc-list-3,.i-list.hover .doc-list-3{animation:doc-list-3 201ms cubic-bezier(.34,.06,.27,1) 59ms both;stroke-width:2;transition:none}
+.i-list:hover .doc-list-4,.i-list.hover .doc-list-4{animation:doc-list-4 201ms cubic-bezier(.32,.06,.34,1) 59ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-list:hover .doc-list-5,.i-list.hover .doc-list-5{animation:doc-list-5 142ms cubic-bezier(.34,.06,.27,1) 118ms both;stroke-width:2;transition:none}
+.i-list:hover .doc-list-6,.i-list.hover .doc-list-6{animation:doc-list-6 142ms cubic-bezier(.32,.06,.34,1) 118ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M9 6l11 0" data-part="l1" class="doc-list-2" />
+    <path d="M9 12l11 0" data-part="l2" class="doc-list-4" />
+    <path d="M9 18l11 0" data-part="l3" class="doc-list-6" />
+    <path d="M5 6l0 .01" data-part="b1" class="doc-list-1" />
+    <path d="M5 12l0 .01" data-part="b2" class="doc-list-3" />
+    <path d="M5 18l0 .01" data-part="b3" class="doc-list-5" />
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-writing" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-writing-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}30%{transform:translate(-5px,0px) rotate(-9deg) scale(1,1)}100%{transform:translate(2px,0px) rotate(4deg) scale(1,1)}}
+.doc-writing-1{transform-origin:18px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-writing-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}30%{transform:translate(-5px,0px) rotate(-9deg) scale(1,1)}100%{transform:translate(2px,0px) rotate(4deg) scale(1,1)}}
+.doc-writing-2{transform-origin:18px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-writing-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}30%{transform:translate(0px,0px) rotate(0deg) scale(0.6153846153846154,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.1538461538461537,1)}}
+.doc-writing-3{transform-origin:5px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-writing:hover .doc-writing-1,.i-writing.hover .doc-writing-1{animation:doc-writing-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(2px,0px) rotate(4deg) scale(1,1);transition:none}
+.i-writing:hover .doc-writing-2,.i-writing.hover .doc-writing-2{animation:doc-writing-2 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(2px,0px) rotate(4deg) scale(1,1);transition:none}
+.i-writing:hover .doc-writing-3,.i-writing.hover .doc-writing-3{animation:doc-writing-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1.1538461538461537,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 17v-12c0 -1.121 -.879 -2 -2 -2s-2 .879 -2 2v12l2 2l2 -2" data-part="pen" class="doc-writing-1" />
+    <path d="M16 7h4" data-part="band" class="doc-writing-2" />
+    <path d="M5 19a2 2 0 1 1 0 -4h4a2 2 0 1 0 0 -4h-3" data-part="line" />
+    <path d="M5 19h13" stroke-width="2" data-part="detail4" class="doc-writing-3" />
+  </g>
+</svg>

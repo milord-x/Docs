@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-stack-backward" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-stack-backward-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}29%{transform:translate(0px,-0.64px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,1.13px) rotate(0deg) scale(1,1)}}
+.doc-stack-backward-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-stack-backward-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-stack-backward-3{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-stack-backward-4{0%{fill-opacity:1}28%{fill-opacity:0.22}100%{fill-opacity:1}}
+.doc-stack-backward-4{fill-opacity:1;transition:fill-opacity 150ms ease-out}
+.doc-stack-backward-3{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+.doc-stack-backward-4{transition:transform 150ms ease-out,fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-stack-backward:hover .doc-stack-backward-1,.i-stack-backward.hover .doc-stack-backward-1{animation:doc-stack-backward-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,1.13px) rotate(0deg) scale(1,1);transition:none}
+.i-stack-backward:hover .doc-stack-backward-2,.i-stack-backward.hover .doc-stack-backward-2{transform:translate(0px,-0.9039999999999999px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-stack-backward:hover .doc-stack-backward-3,.i-stack-backward.hover .doc-stack-backward-3{opacity:0.55;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-stack-backward:hover .doc-stack-backward-4,.i-stack-backward.hover .doc-stack-backward-4{animation:doc-stack-backward-4 200ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:1;transition:none}
+.i-stack-backward:hover .doc-stack-backward-3,.i-stack-backward.hover .doc-stack-backward-3{transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms,opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-stack-backward:hover .doc-stack-backward-4,.i-stack-backward.hover .doc-stack-backward-4{animation:doc-stack-backward-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-stack-backward-4 200ms cubic-bezier(.32,.06,.34,1) 0ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M14 12l6 -3l-8 -4l-8 4l6 3" data-part="top" class="doc-stack-backward-2 doc-stack-backward-3" />
+    <path d="M10 12l-6 3l8 4l8 -4l-6 -3l-2 1l-2 -1" fill="currentColor" data-part="low" class="doc-stack-backward-1 doc-stack-backward-4" />
+  </g>
+</svg>

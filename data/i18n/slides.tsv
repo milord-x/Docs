@@ -1,0 +1,221 @@
+Текст	Text
+Линия	Line
+Фигура	Shape
+Фигура с текстом	Text shape
+Изображение	Image
+Изображения	Images
+Вставить изображение	Insert image
+Вставить рисунок	Insert image
+Отмена	Cancel
+Не удалось открыть изображение	Couldn't open the image
+Изменить текст	Edit text
+Копировать	Copy
+Дублировать	Duplicate
+На передний план	Bring to front
+На задний план	Send to back
+Удалить	Delete
+Вставить строку выше	Insert row above
+Вставить строку ниже	Insert row below
+Вставить столбец слева	Insert column left
+Вставить столбец справа	Insert column right
+Удалить строку	Delete row
+Удалить столбец	Delete column
+Прямоугольник	Rectangle
+Скруглённый прямоугольник	Rounded rectangle
+Эллипс	Ellipse
+Треугольник	Triangle
+Стрелка	Arrow
+Новый слайд	New slide
+Переместить вверх	Move up
+Переместить вниз	Move down
+Удалить слайд	Delete slide
+ · %s %.0f × %.0f пт	 · %s %.0f × %.0f pt
+Слайд %d из %d · %s%s	Slide %d of %d · %s%s
+Слайд %d из %d%s	Slide %d of %d%s
+Заметки докладчика	Speaker notes
+Нажмите, чтобы добавить заголовок	Click to add title
+Нажмите, чтобы добавить подзаголовок	Click to add subtitle
+Нажмите, чтобы добавить текст	Click to add text
+Сохранять можно только в формате .pptx	Presentations can only be saved as .pptx
+Сохранение доступно только для .pptx	Saving is only available for .pptx files
+Презентация PowerPoint	PowerPoint presentation
+Презентация OpenDocument	OpenDocument presentation
+Презентация PowerPoint 97–2003	PowerPoint 97–2003 presentation
+Это не презентация PowerPoint	This isn't a PowerPoint presentation
+Презентация защищена паролем	This presentation is password-protected
+Старый формат .ppt: показаны текст, фигуры и рисунки без оформления. Установите LibreOffice для точного отображения.	Legacy .ppt file: text, shapes and pictures are shown without full formatting. Install LibreOffice for an accurate view.
+Старый формат .ppt: показан только текст слайдов. Установите LibreOffice для точного отображения.	Legacy .ppt file: only the slide text is shown. Install LibreOffice for an accurate view.
+Повреждённый слайд: %s	Damaged slide: %s
+Повреждённый пакет презентации	The presentation file is damaged
+Файл повреждён или не является презентацией OpenDocument%s%s	The file is damaged or isn't an OpenDocument presentation%s%s
+Файл не является презентацией OpenDocument	This isn't an OpenDocument presentation
+В презентации нет слайдов	This presentation has no slides
+Таблица на слайде	Table
+Диаграмма	Chart
+Группа	Group
+%g пт	%g pt
+%+g пт	%+g pt
+цвет %s	color %s
+шрифт %s	font %s
+сверху	top
+посередине	middle
+снизу	bottom
+нумерованный список	numbered list
+маркированный список	bulleted list
+без маркеров	no bullets
+уровень %d	level %d
+контур	outline
+новый слайд	new slide
+копия	copy
+копия слайда	copy of the slide
+слайд	slide
+место %d: %s	position %d: %s
+место %d	position %d
+новая строка	new row
+таблица %d × %d	table %d × %d
+Нажмите, чтобы добавить заметки	Click to add notes
+У этого слайда нет заметок	This slide has no notes
+Не удалось вставить объект	Could not paste the object
+Списки	Lists
+Процессы	Processes
+Циклы	Cycles
+Иерархия	Hierarchy
+Связи и доли	Relations and parts
+Блоки	Blocks
+Список с заголовками	List with headings
+Колонки	Columns
+Строки	Rows
+Процесс	Process
+Шевроны	Chevrons
+Шаги сверху вниз	Steps downwards
+Длинный процесс	Long process
+Путь к цели	Way to the goal
+Лента времени	Timeline
+Цикл	Cycle
+Центр и лучи	Hub and spokes
+Оргструктура	Org chart
+Дерево	Tree
+Уровни	Tiers
+Пересечение	Venn
+Круг в круге	Nested circles
+Матрица	Matrix
+Пирамида	Pyramid
+Воронка	Funnel
+Акцент 1	Accent 1
+Акцент 2	Accent 2
+Акцент 3	Accent 3
+Акцент 4	Accent 4
+Акцент 5	Accent 5
+Акцент 6	Accent 6
+Разноцветная	Colourful
+Переход цветов	Blend
+Оттенки	Shades
+Контур	Outline
+В этом виде столько элементов не помещается	This layout cannot hold that many items
+Идея	Idea
+План	Plan
+Проект	Project
+Запуск	Launch
+Клиенты	Clients
+Команда	Team
+Рынок	Market
+Бюджет	Budget
+Не удалось вставить схему	Could not insert the diagram
+Добавить после	Add after
+Добавить перед	Add before
+Добавить уровнем выше	Add above
+Добавить уровнем ниже	Add below
+Добавить помощника	Add assistant
+Удалить элемент	Delete item
+Сбросить оформление	Reset formatting
+Преобразовать в фигуры	Convert to shapes
+Цвета	Colours
+Текст схемы	Diagram text
+Схема	Diagram
+Макет	Layout
+Появление	Appear
+Проявление	Fade
+Вылет снизу	Fly in from below
+Открытие слева	Wipe from left
+Увеличение из точки	Zoom in
+Пульсация	Pulse
+Рост	Grow
+Вращение	Spin
+Исчезновение	Disappear
+Угасание	Fade out
+Вылет вниз	Fly out downwards
+Сжатие в точку	Zoom out
+Воспроизвести	Play
+Вылет	Fly
+Жалюзи	Blinds
+Шахматы	Checkerboard
+Круг	Circle
+Ромб	Diamond
+Растворение	Dissolve
+Плюс	Plus
+Случайные полосы	Random bars
+Раскол	Split
+Ступени	Strips
+Клин	Wedge
+Колесо	Wheel
+Закрытие	Wipe out
+Масштаб	Zoom
+Отскок	Bounce
+Рост с поворотом	Grow and turn
+Подъём	Ascend
+Спуск	Descend
+Цвет заливки	Fill colour
+Цвет текста	Text colour
+Цвет линии	Line colour
+Прозрачность	Transparency
+Качание	Teeter
+Мигание	Blink
+Пауза	Pause
+Остановить	Stop
+Вход	Entrance
+Выход	Exit
+Движение по пути	Motion path
+Выделение	Emphasis
+Без перехода	No transition
+Через чёрный	Through black
+Морф	Morph
+Сдвиг	Push
+Наезд	Cover
+Отъезд	Uncover
+Куб	Cube
+Двери	Doors
+Галерея	Gallery
+Файл «%s» нельзя прочитать	Cannot read the file “%s”
+Проигрыватель остановился: файл повреждён.	The player stopped: the file is damaged.
+Для этого видео или звука нет декодера.	No decoder for this video or sound.
+Этот файл нельзя воспроизвести.	This file cannot be played.
+Связанный файл не найден рядом с документом.	The linked file is not next to the document.
+Проигрыватель не установлен.	The player is not installed.
+Проигрыватель не запустился.	The player did not start.
+Не удалось прочитать вставленное видео или звук	Could not read the inserted video or sound
+Конец показа	End of the show
+Щёлкните, чтобы выйти	Click to exit
+Скрыть при показе	Hide in the show
+Вернуть в показ	Show again in the show
+К этому объекту эффект добавить нельзя	Effects cannot be added to this object
+%s с	%s s
+Переход применён ко всем слайдам	Transition applied to all slides
+Объект	Object
+По клику: %s	On click of: %s
+По щелчку	On click
+Вместе с предыдущим	With previous
+После предыдущего	After previous
+Длительность	Duration
+Задержка	Delay
+Выберите объект на слайде и добавьте эффект	Select an object on the slide and add an effect
+Другой переход	Another transition
+Анимация	Animation
+Переход к слайду	Transition to this slide
+Дальше сам через	Next by itself after
+Ко всем слайдам	Apply to all slides
+Эффекты	Effects
+По абзацам	By paragraph
+Вставить видео или звук	Insert a video or sound
+Видео и звук	Video and sound
+Показ с первого слайда	Slide show from the first slide
+Показ с текущего слайда	Slide show from the current slide

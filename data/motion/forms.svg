@@ -1,0 +1,34 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-forms" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-forms-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-forms-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-forms-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-forms-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-forms-5{transform-origin:19.4px 12px;transform:scale(0);opacity:0;transition:all 125ms}
+@keyframes doc-forms-6{0%{opacity:1}50%{opacity:0.22}100%{opacity:1}}
+.doc-forms-6{opacity:1;transition:opacity 140ms ease-out}
+@keyframes doc-forms-7{0%{opacity:1}50%{opacity:0.22}100%{opacity:1}}
+.doc-forms-7{opacity:1;transition:opacity 140ms ease-out}
+.doc-forms-6{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 140ms ease-out}
+.doc-forms-7{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-forms:hover .doc-forms-1,.i-forms.hover .doc-forms-1{transform:translate(-1.4px,0px) rotate(0deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-forms:hover .doc-forms-2,.i-forms.hover .doc-forms-2{transform:translate(-1.4px,0px) rotate(0deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-forms:hover .doc-forms-3,.i-forms.hover .doc-forms-3{transform:translate(-1.6px,0px) rotate(0deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-forms:hover .doc-forms-4,.i-forms.hover .doc-forms-4{transform:translate(-1.6px,0px) rotate(0deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-forms:hover .doc-forms-5,.i-forms.hover .doc-forms-5{transform:scale(1);opacity:1;transition:transform 160ms cubic-bezier(.2,.8,.25,1.25) 80ms,opacity 80ms 80ms}
+.i-forms:hover .doc-forms-6,.i-forms.hover .doc-forms-6{animation:doc-forms-6 240ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+.i-forms:hover .doc-forms-7,.i-forms.hover .doc-forms-7{animation:doc-forms-7 240ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 3a3 3 0 0 0 -3 3v12a3 3 0 0 0 3 3" data-part="c1" class="doc-forms-1 doc-forms-6" />
+    <path d="M6 3a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3" data-part="c2" class="doc-forms-2 doc-forms-7" />
+    <path d="M13 7h7a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-7" data-part="box" />
+    <path d="M5 7h-1a1 1 0 0 0 -1 1v8a1 1 0 0 0 1 1h1" data-part="boxl" />
+    <path d="M17 12h.01" data-part="k2" class="doc-forms-4" />
+    <path d="M13 12h.01" data-part="k1" class="doc-forms-3" />
+    <path d="M19.4 12h.01" stroke-width="2" data-part="detail7" class="doc-forms-5" />
+  </g>
+</svg>

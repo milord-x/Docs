@@ -1,0 +1,27 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-tools" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-tools-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-tools-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-tools-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-tools-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-tools-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-tools-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-tools:hover .doc-tools-1,.i-tools.hover .doc-tools-1{transform:translate(0px,0px) rotate(-13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-tools:hover .doc-tools-2,.i-tools.hover .doc-tools-2{transform:translate(0px,0px) rotate(-13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-tools:hover .doc-tools-3,.i-tools.hover .doc-tools-3{transform:translate(0px,0px) rotate(13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-tools:hover .doc-tools-4,.i-tools.hover .doc-tools-4{transform:translate(0px,0px) rotate(13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-tools:hover .doc-tools-5,.i-tools.hover .doc-tools-5{transform:translate(0px,0px) rotate(13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-tools:hover .doc-tools-6,.i-tools.hover .doc-tools-6{transform:translate(0px,0px) rotate(13deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 21h4l13 -13a1.5 1.5 0 0 0 -4 -4l-13 13v4" data-part="pen" class="doc-tools-1" />
+    <path d="M14.5 5.5l4 4" data-part="pband" class="doc-tools-2" />
+    <path d="M12 8l-5 -5l-4 4l5 5" data-part="rul" class="doc-tools-3" />
+    <path d="M7 8l-1.5 1.5" data-part="r1" class="doc-tools-4" />
+    <path d="M16 12l5 5l-4 4l-5 -5" data-part="rul2" class="doc-tools-5" />
+    <path d="M16 17l-1.5 1.5" data-part="r2" class="doc-tools-6" />
+  </g>
+</svg>

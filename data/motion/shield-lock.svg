@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-shield-lock" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-shield-lock-1{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-shield-lock-2{transform-origin:12px 11px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shield-lock-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-shield-lock-4{0%{stroke-width:2}50%{stroke-width:2.6}100%{stroke-width:2}}
+.doc-shield-lock-4{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-shield-lock-4{transition:transform 150ms cubic-bezier(.3,0,.25,1),stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-shield-lock:hover .doc-shield-lock-1,.i-shield-lock.hover .doc-shield-lock-1{fill-opacity:0.18;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-shield-lock:hover .doc-shield-lock-2,.i-shield-lock.hover .doc-shield-lock-2{transform:translate(0px,0px) rotate(0deg) scale(1.33,1.33);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shield-lock:hover .doc-shield-lock-3,.i-shield-lock.hover .doc-shield-lock-3{transform:translate(0px,0px) rotate(0deg) scale(1,1.42);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shield-lock:hover .doc-shield-lock-4,.i-shield-lock.hover .doc-shield-lock-4{animation:doc-shield-lock-4 157ms cubic-bezier(.34,.06,.27,1) 43ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" data-part="shield" fill="currentColor" class="doc-shield-lock-1" />
+    <path d="M11 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="hole" class="doc-shield-lock-2" />
+    <path d="M12 12l0 2.5" data-part="slot" class="doc-shield-lock-3 doc-shield-lock-4" />
+  </g>
+</svg>

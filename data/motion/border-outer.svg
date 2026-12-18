@@ -1,0 +1,32 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-border-outer" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-border-outer-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-outer-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-outer-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-border-outer-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-border-outer-3{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-outer-4{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-outer-5{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-outer-6{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-outer-7{opacity:1;transition:opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-border-outer:hover .doc-border-outer-1,.i-border-outer.hover .doc-border-outer-1{animation:doc-border-outer-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-border-outer:hover .doc-border-outer-2,.i-border-outer.hover .doc-border-outer-2{animation:doc-border-outer-2 200ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-border-outer:hover .doc-border-outer-3,.i-border-outer.hover .doc-border-outer-3{opacity:0.23;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-outer:hover .doc-border-outer-4,.i-border-outer.hover .doc-border-outer-4{opacity:0.23;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-outer:hover .doc-border-outer-5,.i-border-outer.hover .doc-border-outer-5{opacity:0.23;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-outer:hover .doc-border-outer-6,.i-border-outer.hover .doc-border-outer-6{opacity:0.23;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-outer:hover .doc-border-outer-7,.i-border-outer.hover .doc-border-outer-7{opacity:0.23;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" stroke-width="2" data-part="guide7" class="doc-border-outer-1" />
+    <path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" data-part="frame" pathLength="1" class="doc-border-outer-2" />
+    <path d="M12 8l0 .01" data-part="p1" class="doc-border-outer-3" />
+    <path d="M8 12l0 .01" data-part="p2" class="doc-border-outer-4" />
+    <path d="M12 12l0 .01" data-part="p3" class="doc-border-outer-5" />
+    <path d="M16 12l0 .01" data-part="p4" class="doc-border-outer-6" />
+    <path d="M12 16l0 .01" data-part="p5" class="doc-border-outer-7" />
+  </g>
+</svg>

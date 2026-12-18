@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-layout-columns" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-layout-columns-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-layout-columns-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-layout-columns-3{opacity:0;transition:opacity 150ms ease-out}
+.doc-layout-columns-3{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-layout-columns:hover .doc-layout-columns-1,.i-layout-columns.hover .doc-layout-columns-1{transform:translate(-2.7px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-layout-columns:hover .doc-layout-columns-2,.i-layout-columns.hover .doc-layout-columns-2{transform:translate(2.7px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-layout-columns:hover .doc-layout-columns-3,.i-layout-columns.hover .doc-layout-columns-3{opacity:1;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-layout-columns:hover .doc-layout-columns-3,.i-layout-columns.hover .doc-layout-columns-3{transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms,opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" data-part="frame" />
+    <path d="M12 4l0 16" data-part="div" class="doc-layout-columns-1" />
+    <path d="M12 4l0 16" stroke-width="2" data-part="detail3" class="doc-layout-columns-2 doc-layout-columns-3" />
+  </g>
+</svg>

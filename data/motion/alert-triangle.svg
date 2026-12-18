@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-alert-triangle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-alert-triangle-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-1.35px) rotate(0deg) scale(1,0.85)}67%{transform:translate(0px,0.2px) rotate(0deg) scale(1.2,1.18)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-alert-triangle-1{transform-origin:12px 11px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-alert-triangle-2{0%{stroke-width:2}50%{stroke-width:3.4}100%{stroke-width:2}}
+.doc-alert-triangle-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-alert-triangle-3{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-alert-triangle:hover .doc-alert-triangle-1,.i-alert-triangle.hover .doc-alert-triangle-1{animation:doc-alert-triangle-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-alert-triangle:hover .doc-alert-triangle-2,.i-alert-triangle.hover .doc-alert-triangle-2{animation:doc-alert-triangle-2 205ms cubic-bezier(.34,.06,.27,1) 55ms both;stroke-width:2;transition:none}
+.i-alert-triangle:hover .doc-alert-triangle-3,.i-alert-triangle.hover .doc-alert-triangle-3{fill-opacity:0.105;transition:fill-opacity 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 9v4" data-part="bar" class="doc-alert-triangle-1" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" data-part="frame" fill="currentColor" class="doc-alert-triangle-3" />
+    <path d="M12 16h.01" data-part="dot" class="doc-alert-triangle-2" />
+  </g>
+</svg>

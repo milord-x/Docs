@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. **Never attach a private document**: make a small copy that holds nothing personal, or describe how to make one.
+        A security problem goes to Security → Report a vulnerability, not here.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Docs
+      description: Settings → About
+      placeholder: "1.7.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Linux (Flatpak)
+        - Linux (Arch package)
+        - Linux (built from source)
+        - Windows 10
+        - Windows 11
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Kind of file
+      placeholder: "docx, xlsx, pdf…"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+      placeholder: |
+        1. Open a .xlsx with a chart
+        2. Change a number in the table
+        3. The chart does not change
+    validations:
+      required: true
+  - type: textarea
+    id: crash
+    attributes:
+      label: Crash report
+      description: If Docs crashed, the next start shows a report. It holds no file names and no text.
+      render: text

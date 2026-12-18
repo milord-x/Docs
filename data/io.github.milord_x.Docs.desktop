@@ -1,0 +1,36 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Docs
+GenericName=Documents
+GenericName[ru]=Документы
+GenericName[kk]=Құжаттар
+Comment=View and edit documents, spreadsheets, presentations and books
+Comment[ru]=Просмотр и правка документов, таблиц, презентаций и книг
+Exec=docs %F
+Icon=io.github.milord_x.Docs
+Terminal=false
+StartupNotify=true
+Categories=Office;Viewer;
+Keywords=pdf;docx;xlsx;pptx;epub;djvu;csv;markdown;word;excel;документ;таблица;презентация;книга;
+StartupWMClass=io.github.milord_x.Docs
+MimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.ms-word.document.macroEnabled.12;application/msword;application/vnd.oasis.opendocument.text;application/rtf;text/rtf;application/vnd.openxmlformats-officedocument.wordprocessingml.template;application/vnd.ms-word.template.macroEnabled.12;application/msword-template;application/vnd.oasis.opendocument.text-template;application/vnd.oasis.opendocument.text-flat-xml;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.ms-excel.sheet.binary.macroEnabled.12;application/vnd.ms-excel;application/vnd.oasis.opendocument.spreadsheet;text/csv;text/tab-separated-values;application/vnd.openxmlformats-officedocument.spreadsheetml.template;application/vnd.ms-excel.template.macroEnabled.12;application/vnd.oasis.opendocument.spreadsheet-template;application/vnd.oasis.opendocument.spreadsheet-flat-xml;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.ms-powerpoint.presentation.macroEnabled.12;application/vnd.ms-powerpoint;application/vnd.oasis.opendocument.presentation;application/vnd.openxmlformats-officedocument.presentationml.slideshow;application/vnd.ms-powerpoint.slideshow.macroEnabled.12;application/vnd.openxmlformats-officedocument.presentationml.template;application/vnd.ms-powerpoint.template.macroEnabled.12;application/vnd.oasis.opendocument.presentation-template;application/vnd.oasis.opendocument.presentation-flat-xml;application/pdf;image/vnd.djvu;image/vnd.djvu+multipage;application/oxps;application/vnd.ms-xpsdocument;application/epub+zip;application/x-fictionbook+xml;application/x-zip-compressed-fb2;application/x-mobipocket-ebook;application/vnd.amazon.mobi8-ebook;application/vnd.comicbook+zip;application/vnd.comicbook-rar;application/x-cb7;application/x-cbt;text/markdown;text/plain;text/x-nfo;text/x-rst;text/org;message/rfc822;application/x-ipynb+json;text/html;application/xhtml+xml;image/png;image/jpeg;image/tiff;image/webp;image/svg+xml;image/gif;image/bmp;application/vnd.comicbook+rar;application/x-cbr;application/x-cbz;text/asciidoc;text/x-tex;application/x-subrip;text/vtt;text/x-log;application/json;application/xml;application/yaml;application/toml;image/avif;
+Actions=new-document;new-sheet;new-slides;
+
+[Desktop Action new-document]
+Name=New Document
+Name[ru]=Новый документ
+Icon=x-office-document
+Exec=docs --new docx
+
+[Desktop Action new-sheet]
+Name=New Spreadsheet
+Name[ru]=Новая таблица
+Icon=x-office-spreadsheet
+Exec=docs --new xlsx
+
+[Desktop Action new-slides]
+Name=New Presentation
+Name[ru]=Новая презентация
+Icon=x-office-presentation
+Exec=docs --new pptx

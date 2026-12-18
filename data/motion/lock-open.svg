@@ -1,0 +1,17 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-lock-open" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-lock-open-1{transform-origin:8px 11px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-lock-open-2{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-lock-open-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-lock-open:hover .doc-lock-open-1,.i-lock-open.hover .doc-lock-open-1{transform:translate(0px,0px) rotate(-24deg) scale(0.82,0.82);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-lock-open:hover .doc-lock-open-2,.i-lock-open.hover .doc-lock-open-2{animation:doc-lock-open-2 154ms cubic-bezier(.34,.06,.27,1) 66ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 11m0 2a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z" data-part="body" />
+    <path d="M12 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="hole" class="doc-lock-open-2" />
+    <path d="M8 11v-5a4 4 0 0 1 8 0" data-part="shackle" class="doc-lock-open-1" />
+  </g>
+</svg>

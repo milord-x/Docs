@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-refresh" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-refresh-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-refresh-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-refresh:hover .doc-refresh-1,.i-refresh.hover .doc-refresh-1{transform:translate(0px,0px) rotate(180deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-refresh:hover .doc-refresh-2,.i-refresh.hover .doc-refresh-2{transform:translate(0px,0px) rotate(180deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" data-part="p0" class="doc-refresh-1" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" data-part="p1" class="doc-refresh-2" />
+  </g>
+</svg>

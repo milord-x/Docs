@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-row-remove" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-row-remove-1{transform-origin:8px 8px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-row-remove-2{opacity:1;transition:opacity 150ms ease-out}
+.doc-row-remove-3{transform-origin:12px 18px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-row-remove-4{transform-origin:12px 18px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-row-remove-2{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-row-remove:hover .doc-row-remove-1,.i-row-remove.hover .doc-row-remove-1{transform:translate(0px,-1px) rotate(0deg) scale(1,0.45);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-row-remove:hover .doc-row-remove-2,.i-row-remove.hover .doc-row-remove-2{opacity:0.45;transition:opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-row-remove:hover .doc-row-remove-3,.i-row-remove.hover .doc-row-remove-3{transform:translate(0px,-3px) rotate(0deg) scale(1.25,1.25);transition:transform 157ms cubic-bezier(.28,.52,.28,1.16) 43ms}
+.i-row-remove:hover .doc-row-remove-4,.i-row-remove.hover .doc-row-remove-4{transform:translate(0px,-3px) rotate(0deg) scale(1.25,1.25);transition:transform 157ms cubic-bezier(.28,.52,.28,1.16) 43ms}
+.i-row-remove:hover .doc-row-remove-2,.i-row-remove.hover .doc-row-remove-2{transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms,opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 6v4a1 1 0 0 1 -1 1h-14a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h14a1 1 0 0 1 1 1" data-part="row" class="doc-row-remove-1 doc-row-remove-2" />
+    <path d="M10 16l4 4" data-part="x1" class="doc-row-remove-3" />
+    <path d="M10 20l4 -4" data-part="x2" class="doc-row-remove-4" />
+  </g>
+</svg>

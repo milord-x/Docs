@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="i-scroll-up" fill="currentColor">
+  <style>
+@keyframes doc-scroll-up-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,1px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}}
+.doc-scroll-up-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-scroll-up-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-scroll-up-3{opacity:0;transition:opacity 150ms ease-out}
+.doc-scroll-up-3{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-scroll-up:hover .doc-scroll-up-1,.i-scroll-up.hover .doc-scroll-up-1{animation:doc-scroll-up-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,-3px) rotate(0deg) scale(1,1);transition:none}
+.i-scroll-up:hover .doc-scroll-up-2,.i-scroll-up.hover .doc-scroll-up-2{transform:translate(0px,5px) rotate(0deg) scale(1,1);transition:transform 158ms cubic-bezier(.28,.52,.28,1.16) 42ms}
+.i-scroll-up:hover .doc-scroll-up-3,.i-scroll-up.hover .doc-scroll-up-3{opacity:0.46;transition:opacity 172ms cubic-bezier(.28,.52,.28,1) 28ms}
+.i-scroll-up:hover .doc-scroll-up-3,.i-scroll-up.hover .doc-scroll-up-3{transition:transform 158ms cubic-bezier(.28,.52,.28,1.16) 42ms,opacity 172ms cubic-bezier(.28,.52,.28,1) 28ms}
+}
+</style>
+  <path d="M0 0h24v24H0z" stroke="none" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-scroll-up-1">
+    <path transform="rotate(0 12 12) translate(12 12) scale(1.4) translate(-12 -12)" d="M5.293 14.293L11.293 8.293A1 1 0 0 1 12.707 8.293L18.707 14.293A1 1 0 0 1 17.293 15.707L12 10.414L6.707 15.707A1 1 0 0 1 5.293 14.293Z" data-part="p0" />
+    <g data-part="trail" class="doc-scroll-up-2 doc-scroll-up-3">
+      <path transform="rotate(0 12 12) translate(12 12) scale(1.4) translate(-12 -12)" d="M5.293 14.293L11.293 8.293A1 1 0 0 1 12.707 8.293L18.707 14.293A1 1 0 0 1 17.293 15.707L12 10.414L6.707 15.707A1 1 0 0 1 5.293 14.293Z" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+build/
+build-*/
+packaging/src/
+packaging/pkg/
+*.pkg.tar.*
+*.od-tmp-*
+__pycache__/
+*.pyc

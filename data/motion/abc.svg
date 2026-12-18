@@ -1,0 +1,27 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-abc" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-abc-1{0%{stroke-width:2}50%{stroke-width:2.65}100%{stroke-width:2}}
+.doc-abc-1{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-abc-2{0%{stroke-width:2}50%{stroke-width:2.65}100%{stroke-width:2}}
+.doc-abc-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-abc-3{0%{stroke-width:2}50%{stroke-width:2.65}100%{stroke-width:2}}
+.doc-abc-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-abc-4{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-abc:hover .doc-abc-1,.i-abc.hover .doc-abc-1{animation:doc-abc-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-abc:hover .doc-abc-2,.i-abc.hover .doc-abc-2{animation:doc-abc-2 208ms cubic-bezier(.34,.06,.27,1) 52ms both;stroke-width:2;transition:none}
+.i-abc:hover .doc-abc-3,.i-abc.hover .doc-abc-3{animation:doc-abc-3 156ms cubic-bezier(.34,.06,.27,1) 104ms both;stroke-width:2;transition:none}
+.i-abc:hover .doc-abc-4,.i-abc.hover .doc-abc-4{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 18ms,stroke-dashoffset 242ms cubic-bezier(.36,.02,.4,1) 18ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <g data-part="a" class="doc-abc-1">
+      <path d="M3 16v-6a2 2 0 1 1 4 0v6" />
+      <path d="M3 13h4" />
+    </g>
+    <path d="M10 8v6a2 2 0 1 0 4 0v-1a2 2 0 1 0 -4 0v1" data-part="b" class="doc-abc-2" />
+    <path d="M20.732 12a2 2 0 0 0 -3.732 1v1a2 2 0 0 0 3.726 1.01" data-part="c" class="doc-abc-3" />
+    <path d="M2 18v1.5h20V18" stroke-width="1.55" data-part="detail4" pathLength="1" class="doc-abc-4" />
+  </g>
+</svg>

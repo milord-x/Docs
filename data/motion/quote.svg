@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-quote" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-quote-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(-13deg) scale(1,1)}67%{transform:translate(0px,0px) rotate(4deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-quote-1{transform-origin:7px 11px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-quote-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-2px) rotate(-13deg) scale(1,1)}67%{transform:translate(0px,0px) rotate(4deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-quote-2{transform-origin:16px 11px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-quote-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-quote:hover .doc-quote-1,.i-quote.hover .doc-quote-1{animation:doc-quote-1 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-quote:hover .doc-quote-2,.i-quote.hover .doc-quote-2{animation:doc-quote-2 182ms cubic-bezier(.34,.06,.27,1) 58ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-quote:hover .doc-quote-3,.i-quote.hover .doc-quote-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 73ms,stroke-dashoffset 167ms cubic-bezier(.36,.02,.4,1) 73ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M10 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" data-part="q1" class="doc-quote-1" />
+    <path d="M19 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" data-part="q2" class="doc-quote-2" />
+    <path d="M5 21h14" stroke-width="1.55" data-part="detail3" pathLength="1" class="doc-quote-3" />
+  </g>
+</svg>

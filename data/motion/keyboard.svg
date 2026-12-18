@@ -1,0 +1,52 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-keyboard" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-keyboard-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(0px,1.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-keyboard-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-keyboard-2{0%{stroke-width:2}50%{stroke-width:3.45}100%{stroke-width:2}}
+.doc-keyboard-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-keyboard-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(0px,1.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-keyboard-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-keyboard-4{0%{stroke-width:2}50%{stroke-width:3.45}100%{stroke-width:2}}
+.doc-keyboard-4{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-keyboard-5{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(0px,1.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-keyboard-5{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-keyboard-6{0%{stroke-width:2}50%{stroke-width:3.45}100%{stroke-width:2}}
+.doc-keyboard-6{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-keyboard-7{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(0px,1.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-keyboard-7{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-keyboard-8{0%{stroke-width:2}50%{stroke-width:3.45}100%{stroke-width:2}}
+.doc-keyboard-8{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-keyboard-9{0%{fill-opacity:0}62%{fill-opacity:0.105}100%{fill-opacity:0}}
+.doc-keyboard-9{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-keyboard-2{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+.doc-keyboard-4{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+.doc-keyboard-6{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+.doc-keyboard-8{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-keyboard:hover .doc-keyboard-1,.i-keyboard.hover .doc-keyboard-1{animation:doc-keyboard-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-keyboard:hover .doc-keyboard-2,.i-keyboard.hover .doc-keyboard-2{animation:doc-keyboard-2 260ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-keyboard:hover .doc-keyboard-3,.i-keyboard.hover .doc-keyboard-3{animation:doc-keyboard-3 216ms cubic-bezier(.32,.06,.34,1) 44ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-keyboard:hover .doc-keyboard-4,.i-keyboard.hover .doc-keyboard-4{animation:doc-keyboard-4 216ms cubic-bezier(.34,.06,.27,1) 44ms both;stroke-width:2;transition:none}
+.i-keyboard:hover .doc-keyboard-5,.i-keyboard.hover .doc-keyboard-5{animation:doc-keyboard-5 172ms cubic-bezier(.32,.06,.34,1) 88ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-keyboard:hover .doc-keyboard-6,.i-keyboard.hover .doc-keyboard-6{animation:doc-keyboard-6 172ms cubic-bezier(.34,.06,.27,1) 88ms both;stroke-width:2;transition:none}
+.i-keyboard:hover .doc-keyboard-7,.i-keyboard.hover .doc-keyboard-7{animation:doc-keyboard-7 128ms cubic-bezier(.32,.06,.34,1) 132ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-keyboard:hover .doc-keyboard-8,.i-keyboard.hover .doc-keyboard-8{animation:doc-keyboard-8 128ms cubic-bezier(.34,.06,.27,1) 132ms both;stroke-width:2;transition:none}
+.i-keyboard:hover .doc-keyboard-9,.i-keyboard.hover .doc-keyboard-9{animation:doc-keyboard-9 260ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:0;transition:none}
+.i-keyboard:hover .doc-keyboard-2,.i-keyboard.hover .doc-keyboard-2{animation:doc-keyboard-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-keyboard-2 260ms cubic-bezier(.34,.06,.27,1) 0ms both}
+.i-keyboard:hover .doc-keyboard-4,.i-keyboard.hover .doc-keyboard-4{animation:doc-keyboard-3 216ms cubic-bezier(.32,.06,.34,1) 44ms both,doc-keyboard-4 216ms cubic-bezier(.34,.06,.27,1) 44ms both}
+.i-keyboard:hover .doc-keyboard-6,.i-keyboard.hover .doc-keyboard-6{animation:doc-keyboard-5 172ms cubic-bezier(.32,.06,.34,1) 88ms both,doc-keyboard-6 172ms cubic-bezier(.34,.06,.27,1) 88ms both}
+.i-keyboard:hover .doc-keyboard-8,.i-keyboard.hover .doc-keyboard-8{animation:doc-keyboard-7 128ms cubic-bezier(.32,.06,.34,1) 132ms both,doc-keyboard-8 128ms cubic-bezier(.34,.06,.27,1) 132ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M2 8a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2l0 -8" data-part="board" class="doc-keyboard-9" fill="currentColor" />
+    <path d="M6 10l0 .01" data-part="k1" class="doc-keyboard-1 doc-keyboard-2" />
+    <path d="M10 10l0 .01" data-part="k2" />
+    <path d="M14 10l0 .01" data-part="k3" class="doc-keyboard-3 doc-keyboard-4" />
+    <path d="M18 10l0 .01" data-part="k4" />
+    <path d="M6 14l0 .01" data-part="k5" />
+    <path d="M18 14l0 .01" data-part="k6" class="doc-keyboard-5 doc-keyboard-6" />
+    <path d="M10 14l4 .01" data-part="space" class="doc-keyboard-7 doc-keyboard-8" />
+  </g>
+</svg>

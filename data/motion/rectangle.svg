@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-rectangle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-rectangle-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-rectangle-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-rectangle:hover .doc-rectangle-1,.i-rectangle.hover .doc-rectangle-1{transform:translate(0px,0px) rotate(0deg) scale(1.1,0.77);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-rectangle:hover .doc-rectangle-2,.i-rectangle.hover .doc-rectangle-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 35ms,stroke-dashoffset 165ms cubic-bezier(.36,.02,.4,1) 35ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" data-part="p0" class="doc-rectangle-1" />
+    <path d="M6 12h12m-2 -2l2 2 -2 2M8 10l-2 2 2 2" stroke-width="1.45" data-part="detail2" pathLength="1" class="doc-rectangle-2" />
+  </g>
+</svg>

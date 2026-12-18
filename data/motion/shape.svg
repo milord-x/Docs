@@ -1,0 +1,33 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-shape" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-shape-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-7{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shape-8{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-shape:hover .doc-shape-1,.i-shape.hover .doc-shape-1{transform:translate(-1.6px,-1.6px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-2,.i-shape.hover .doc-shape-2{transform:translate(1.6px,-1.6px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-3,.i-shape.hover .doc-shape-3{transform:translate(-1.6px,1.6px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-4,.i-shape.hover .doc-shape-4{transform:translate(1.6px,1.6px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-5,.i-shape.hover .doc-shape-5{transform:translate(-1.6px,0.0px) rotate(0deg) scale(1.0,1.32);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-6,.i-shape.hover .doc-shape-6{transform:translate(0.0px,-1.6px) rotate(0deg) scale(1.32,1.0);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-7,.i-shape.hover .doc-shape-7{transform:translate(0.0px,1.6px) rotate(0deg) scale(1.32,1.0);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-shape:hover .doc-shape-8,.i-shape.hover .doc-shape-8{transform:translate(1.6px,0.0px) rotate(0deg) scale(1.0,1.32);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" data-part="n1" class="doc-shape-1" />
+    <path d="M17 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" data-part="n2" class="doc-shape-2" />
+    <path d="M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" data-part="n3" class="doc-shape-3" />
+    <path d="M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" data-part="n4" class="doc-shape-4" />
+    <path d="M5 7l0 10" data-part="e1" class="doc-shape-5" />
+    <path d="M7 5l10 0" data-part="e2" class="doc-shape-6" />
+    <path d="M7 19l10 0" data-part="e3" class="doc-shape-7" />
+    <path d="M19 7l0 10" data-part="e4" class="doc-shape-8" />
+  </g>
+</svg>

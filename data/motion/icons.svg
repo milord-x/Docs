@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-icons" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-icons-1{transform-origin:17.5px 6.5px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-icons-2{transform-origin:17.5px 6.5px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-icons-3{transform-origin:6.5px 17px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-icons-4{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-icons-5{transform-origin:17.5px 17.5px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-icons:hover .doc-icons-1,.i-icons.hover .doc-icons-1{transform:translate(0px,0px) rotate(45deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-icons:hover .doc-icons-2,.i-icons.hover .doc-icons-2{transform:translate(0px,0px) rotate(45deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-icons:hover .doc-icons-3,.i-icons.hover .doc-icons-3{transform:translate(0px,0px) rotate(-12deg) scale(1,1);transition:transform 194ms cubic-bezier(.28,.52,.28,1.16) 46ms}
+.i-icons:hover .doc-icons-4,.i-icons.hover .doc-icons-4{fill-opacity:0.48;transition:fill-opacity 152ms cubic-bezier(.28,.52,.28,1) 88ms}
+.i-icons:hover .doc-icons-5,.i-icons.hover .doc-icons-5{transform:translate(0px,0px) rotate(45deg) scale(0.82,0.82);transition:transform 166ms cubic-bezier(.28,.52,.28,1.16) 74ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M6.5 6.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0" data-part="circ" fill="currentColor" class="doc-icons-4" />
+    <path d="M2.5 21h8l-4 -7z" data-part="tri" class="doc-icons-3" />
+    <path d="M14 3l7 7" data-part="x1" class="doc-icons-1" />
+    <path d="M14 10l7 -7" data-part="x2" class="doc-icons-2" />
+    <path d="M14 14h7v7h-7z" data-part="sq" class="doc-icons-5" />
+  </g>
+</svg>

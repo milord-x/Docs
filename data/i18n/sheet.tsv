@@ -1,0 +1,123 @@
+Автоматический	Automatic
+Число	Number
+Процент	Percent
+Валюта	Currency
+Дата	Date
+Другой	Other
+%s · Сумма: %s · Среднее: %s · Количество: %ld	%s · Sum: %s · Average: %s · Count: %ld
+%s · Количество: %ld	%s · Count: %ld
+Нельзя изменить часть массива	You can't change part of an array
+Значение не соответствует правилу проверки данных	The value doesn't match the data validation rule
+Вырезано	Cut
+Скопировано	Copied
+Нельзя сортировать диапазон с объединёнными ячейками	A range with merged cells can't be sorted
+Фильтр доступен в режиме редактирования	Turn on editing to use the filter
+Место, на которое ведёт ссылка, не найдено	The place this link points to wasn't found
+Открыть	Open
+Отмена	Cancel
+Открыть файл по ссылке?	Open the linked file?
+Ссылка такого вида не открывается	Links of this kind can't be opened
+Не удалось открыть ссылку	Couldn't open the link
+Адрес ссылки	Link address
+Не удалось загрузить лист	Couldn't load the sheet
+Копировать	Copy
+Вырезать	Cut
+Вставить	Paste
+Очистить	Clear
+Открыть ссылку	Open link
+Изменить ссылку	Edit link
+Вставить ссылку	Insert link
+Создать фильтр	Create a filter
+Убрать фильтр	Remove filter
+Вставить строку выше	Insert row above
+Вставить столбец слева	Insert column left
+Удалить строку	Delete row
+Удалить столбец	Delete column
+Сортировать А → Я	Sort A → Z
+Сортировать Я → А	Sort Z → A
+Сортировать от А до Я	Sort A to Z
+Сортировать от Я до А	Sort Z to A
+Сохранение в формат .%s не поддерживается — выберите .xlsx	Saving as .%s isn't supported. Choose .xlsx
+Таблица	Spreadsheet
+Таблица Excel	Excel spreadsheet
+Таблица Excel 97–2003	Excel 97–2003 spreadsheet
+Таблица OpenDocument	OpenDocument spreadsheet
+Таблица TSV	TSV table
+Таблица CSV	CSV table
+Диаграмма этого типа не поддерживается	This chart type isn't supported
+Рисунок EMF/WMF	EMF/WMF picture
+Рисунок	Picture
+Рисунок %d	Picture %d
+Без условия	No condition
+Содержит	Contains
+Не содержит	Doesn't contain
+Начинается с	Starts with
+Заканчивается на	Ends with
+Равно	Equal to
+Не равно	Not equal to
+Больше	Greater than
+Больше или равно	Greater than or equal to
+Меньше	Less than
+Меньше или равно	Less than or equal to
+(Пустые)	(Blanks)
+Показано %d из %d — уточните поиск	Showing %d of %d. Narrow your search
+Значение	Value
+Поиск значений	Search values
+Выбрать все	Select all
+Сбросить	Clear
+Применить	Apply
+Столбец%u	Column%u
+Столбец%d	Column%d
+Лист1	Sheet1
+Лист%u	Sheet%u
+ИСТИНА	TRUE
+ЛОЖЬ	FALSE
+Не удалось открыть файл: %s	Couldn't open the file: %s
+Это не файл Excel 97–2003 (повреждён или другой формат)	This isn't an Excel 97–2003 file (damaged or another format)
+Это не файл Excel 97–2003	This isn't an Excel 97–2003 file
+В файле нет книги Excel	The file has no Excel workbook
+Не удалось прочитать книгу Excel	Couldn't read the Excel workbook
+Файлы Excel 2.x–4.x не поддерживаются	Excel 2.x–4.x files aren't supported
+Файл защищён паролем	The file is password-protected
+Ошибка записи: %s	Write error: %s
+Ошибка записи файла	Couldn't write the file
+Нельзя записать файл: %s	Couldn't write the file: %s
+Лист «%s» не найден в файле	Sheet "%s" wasn't found in the file
+Это не таблица Excel или файл повреждён	This isn't an Excel spreadsheet, or the file is damaged
+Файл повреждён: не читается workbook.xml	The file is damaged: workbook.xml can't be read
+В книге нет листов	The workbook has no sheets
+Этот формат не сохранил: %s	Not kept in this format: %s
+рисунки внутри ячеек	pictures in cells
+таблицы данных «что если» (останутся значения)	what-if data tables (values are kept)
+связанные типы данных в ячейках	linked data types in cells
+жирный	bold
+не жирный	not bold
+курсив	italic
+без курсива	not italic
+подчёркнутый	underlined
+без подчёркивания	not underlined
+зачёркнутый	struck through
+без зачёркивания	not struck through
+перенос по словам	wrap text
+без переноса	no wrapping
+размер %g	size %g
+нет	none
+цвет текста	text color
+заливка	fill
+по левому краю	left aligned
+по центру	centered
+по правому краю	right aligned
+по ширине	justified
+обычное выравнивание	default alignment
+формат %s	format %s
+обычный	general
+ширина по содержимому	width fitted to the contents
+ширина %g	width %g
+новый лист	new sheet
+сортировка: %s	sort: %s
+вставить строк: %d	insert rows: %d
+вставить столбцов: %d	insert columns: %d
+удалить строк: %d	delete rows: %d
+удалить столбцов: %d	delete columns: %d
+обычное оформление	default formatting
+… и ещё ячеек: %d	… and %d more cells

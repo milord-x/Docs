@@ -1,0 +1,824 @@
+Ответ оборван: достигнут предел длины. Его можно увеличить в настройках сервиса.	The answer was cut off: the length limit is reached. You can raise it in the service settings.
+Модель ничего не ответила. Попробуйте спросить иначе или выберите другую модель.	The model sent nothing back. Try other words or choose another model.
+Сначала подключите ИИ и выберите модель	First connect an AI and choose a model
+Слишком много шагов подряд, остановился. Уточните задачу.	Too many steps in a row, stopped. Please make the task more specific.
+Не получилось	That did not work
+Модель повторяет одно и то же действие, остановился.	The model keeps repeating the same step, stopped.
+Смотрю руководство	Reading the manual
+Показываю кнопку	Showing the button
+Создаю документ	Creating a document
+Читаю документ	Reading the document
+Ищу «%s»	Searching for “%s”
+Показываю место	Showing the place
+Готовлю правку	Preparing an edit
+Это место уже не найти: документ изменился	This place is gone: the document has changed
+Подумал	Thought about it
+Думал %d с	Thought for %d s
+Думаю…	Thinking…
+не вышло	failed
+Изменения в документе	Changes in the document
+Ещё %d	%d more
+Отменено	Undone
+Документ уже менялся после этой правки. Используйте Ctrl+Z.	The document has changed since this edit. Use Ctrl+Z.
+Применено	Applied
+Отклонено	Rejected
+Отклонить	Reject
+Ещё раз	Try again
+Текст открытых документов будет уходить по домашней сети на %s. Подключайте только свой сервер.	The text of open documents will travel over your home network to %s. Connect only a server of your own.
+Текст открытых документов будет уходить через интернет на %s. Владелец сервера сможет его прочитать. Не отправляйте так секретные файлы.	The text of open documents will travel over the internet to %s. The owner of the server will be able to read it. Do not send secret files this way.
+Разрешить	Allow
+Отправлять документы этому сервису?	Send documents to this service?
+Найти модель	Find a model
+Настройки ИИ	AI settings
+Подключите свой ИИ	Connect your AI
+Спросите о документе, попросите что-то найти или изменить	Ask about the document, or ask to find or change something
+Спросите, как что-то сделать в Docs, или попросите создать документ	Ask how to do something in Docs, or ask for a new document
+Ollama, LM Studio и другие программы на этом компьютере работают без интернета. Ещё можно подключить свой сервер или сервис с ключом.	Ollama, LM Studio and other programs on this computer work without the internet. You can also connect your own server or a service with a key.
+Подключить	Connect
+Какие главные выводы из этой таблицы?	What are the main findings in this table?
+Добавь строку с итогами	Add a row with totals
+Найди ошибки и странные значения	Find mistakes and odd values
+О чём эта презентация?	What is this presentation about?
+Сделай заголовки короче и ярче	Make the titles shorter and stronger
+Напиши, что говорить на каждом слайде	Write what to say on each slide
+Перескажи документ коротко	Summarize the document briefly
+Где говорится о сроках и деньгах?	Where does it speak about deadlines and money?
+Найди и исправь ошибки в тексте	Find and fix mistakes in the text
+Объясни эту страницу простыми словами	Explain this page in simple words
+Создай таблицу расходов на месяц	Create a table of monthly expenses
+Что умеет Docs?	What can Docs do?
+Как выделить текст маркером в PDF?	How do I highlight text in a PDF?
+Подключить ИИ	Connect an AI
+Выбрать модель	Choose a model
+Спросите что-нибудь	Ask anything
+Сервис не принял ключ	The service did not accept the key
+На счёте сервиса закончились средства	The service account has run out of funds
+Адрес или модель не найдены	Address or model not found
+Запрос слишком большой для этой модели	The request is too big for this model
+Слишком много запросов, подождите немного	Too many requests, please wait a little
+Сервер перенаправляет на другой адрес. Укажите конечный адрес.	The server redirects to another address. Enter the final address.
+Сервер сообщил об ошибке	The server reported an error
+Сервер не принял запрос	The server did not accept the request
+Остановлено	Stopped
+Не удалось проверить сертификат сервера	The server certificate could not be verified
+%s не отвечает. Запущен ли сервер?	%s does not answer. Is the server running?
+Адрес не найден. Проверьте его и подключение к сети.	Address not found. Check it and your network connection.
+Сервер слишком долго не отвечает	The server takes too long to answer
+Нет связи с сервером: %s	No connection to the server: %s
+Сервис отказался отвечать (%s)	The service declined to answer (%s)
+Сервер прислал пустой ответ	The server sent an empty answer
+Связь оборвалась, ответ получен не полностью	The connection broke, the answer is incomplete
+Ответ сервера слишком большой	The server's answer is too large
+Неверный адрес сервера	Invalid server address
+Сервер отвечает, но в нём нет ни одной модели	The server answers but has no models
+По этому адресу отвечает не ИИ-сервис	What answers at this address is not an AI service
+Мой сервер	My server
+Ключ не найден в хранилище паролей. Введите его заново.	The key is missing from the password store. Enter it again.
+На устройстве	On this device
+Своя сеть	Own network
+Интернет	Internet
+ИИ-сервер	AI server
+Ищу программы с ИИ…	Looking for AI programs…
+Всё найденное уже подключено	Everything found is already connected
+Запущенных программ не видно	No running programs found
+Docs узнаёт Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All и другие. В LM Studio и Jan нужно включить локальный сервер.	Docs recognizes Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All and others. In LM Studio and Jan the local server must be switched on.
+Искать снова	Search again
+ИИ-помощник	AI assistant
+Docs не содержит своего ИИ. Подключите тот, что уже работает у вас: он будет искать по документам, объяснять и править их.	Docs has no AI of its own. Connect the one you already run: it will search your documents, explain them and edit them.
+Подключено	Connected
+модель не выбрана	no model chosen
+На этом устройстве	On this device
+Так безопаснее всего: документы не покидают компьютер.	Safest way: documents never leave the computer.
+Через интернет или по сети	Over the internet or a network
+Подключить по API	Connect by API
+Текст документов уходит на чужой сервер и может утечь	Document text goes to someone else's server and may leak
+Добавить	Add
+Поведение	Behaviour
+Спрашивать перед правкой	Ask before editing
+Показывать, что изменится, и ждать вашего согласия	Show what will change and wait for your consent
+Помнить чаты	Remember chats
+Хранится только на этом устройстве, не дольше 30 дней	Kept only on this device, for at most 30 days
+Не вижу здесь адреса сервера или ключа	I see no server address or key here
+Файл с настройками	Settings file
+Другой адрес	Another address
+Вставьте что есть	Paste what you have
+Дальше	Next
+Адрес, ключ, строки из .env или команда curl	Address, key, lines from .env or a curl command
+Из файла	From a file
+Docs сам найдёт адрес, ключ и модель и узнает сервис	Docs finds the address, key and model and recognizes the service
+Своя программа или домашний сервер	Own program or home server
+Сервисы в интернете получают текст ваших документов. Данные могут утечь.	Services on the internet receive the text of your documents. Data may leak.
+Ключ пойдёт по открытому соединению, его могут перехватить. Используйте адрес с https.	The key will travel over an open connection and can be intercepted. Use an https address.
+Текст документов будет уходить на этот сервер. Данные могут утечь.	Document text will go to this server. Data may leak.
+Эта модель работает не на вашем компьютере, а в облаке её владельца.	This model does not run on your computer but in its owner's cloud.
+Данные идут по домашней сети без шифрования. Подключайте только свой сервер.	Data travels over your home network without encryption. Connect only a server of your own.
+Ключ сохранён в хранилище паролей	The key is kept in the password store
+Работает. Найдено: %d %s	It works. Found: %d %s
+Сервер найден. Ему нужен ключ.	Server found. It needs a key.
+Введите ключ, чтобы проверить связь	Enter the key to check the connection
+Проверяю связь…	Checking the connection…
+Подключено. Помощник открывается листком в верхней панели или Alt+A.	Connected. Open the assistant with the little sheet in the top bar or Alt+A.
+Отключить	Disconnect
+Отключить «%s»?	Disconnect “%s”?
+Адрес, настройки и ключ будут удалены из Docs. Сам сервис не изменится.	The address, settings and key will be removed from Docs. The service itself does not change.
+Свой сервер	Own server
+Адрес	Address
+Обычно не нужен	Usually not needed
+Вставьте ключ	Paste the key
+Получить ключ	Get a key
+Ключ	Key
+Выберите из списка или впишите	Choose from the list or type
+Список	List
+Модель	Model
+Доверять серверу	Trust this server
+Проверить связь	Check connection
+Подробные настройки	Detailed settings
+Ответы	Answers
+Авто	Auto
+Точнее	Precise
+Обычно	Normal
+Свободнее	Free
+Характер	Character
+Температура модели	Temperature of the model
+Выкл.	Off
+Вкл.	On
+Размышления	Reasoning
+Медленнее, но лучше на сложных вопросах	Slower, but better with hard questions
+Память на разговор	Conversation memory
+Сколько текста помещается за раз. Больше нужно для длинных документов.	How much text fits at once. Long documents need more.
+Длина ответа	Answer length
+Предел в токенах	Limit in tokens
+Ваши пожелания	Your wishes
+Например: отвечай коротко, обращайся на «ты»	For example: keep answers short, use simple words
+Соединение	Connection
+Название	Name
+Протокол	Protocol
+Docs определяет его сам	Docs detects it by itself
+Родные	Native
+Текстом	As text
+Вызов инструментов	Tool calls
+Как модель ищет и правит. «Текстом» подходит простым моделям.	How the model searches and edits. “As text” suits simple models.
+1 мин	1 min
+3 мин	3 min
+10 мин	10 min
+30 мин	30 min
+Ждать ответа	Wait for an answer
+Большие модели долго загружаются	Large models take long to load
+Заголовок для ключа	Header for the key
+Если сервер ждёт ключ не в обычном месте	If the server expects the key in an unusual place
+Дополнительные заголовки	Extra headers
+По одному в строке, «Имя: значение». Секреты сюда не пишите.	One per line, “Name: value”. Do not write secrets here.
+Выделить маркером	Highlight
+Подчеркнуть	Underline
+Зачеркнуть	Strike out
+Повернуть страницу	Rotate page
+Основное	General
+Внешний вид	Appearance
+Документы	Documents
+Открытие файлов	File opening
+Приватность	Privacy
+Меню, подсказки и ответы программы	Menus, hints and answers of the program
+Главная	Home
+Последний документ	Last document
+При запуске	At start
+Что показать, если файл не выбран	What to show when no file is chosen
+Заставка при запуске	Splash at start
+Короткая анимация логотипа, она не задерживает открытие	A short logo animation, it does not delay opening
+Сохранение	Saving
+5 мин	5 min
+Автосохранение	Autosave
+Только для уже сохранённых файлов и только без потери данных	Only for files already saved, and only when nothing is lost
+Копия оригинала	Copy of the original
+Перед первой записью Docs откладывает исходный файл и хранит его 30 дней	Before the first write Docs puts the original file aside and keeps it for 30 days
+Отложенные оригиналы	Saved originals
+Если правка не удалась, исходный файл лежит здесь	If an edit went wrong, the original file is here
+Открыть папку	Open folder
+Оформление относится к программе. Документы сохраняют свой вид и свои шрифты.	This is the look of the program. Documents keep their own look and fonts.
+Размер интерфейса	Interface size
+Текст меню, панелей и настроек	Text of menus, panels and settings
+Анимации	Animations
+Плавная прокрутка, движение иконок и появление текста	Smooth scrolling, moving icons and appearing text
+Строка состояния	Status bar
+Размер файла, слова и выделение внизу окна	File size, words and selection at the bottom of the window
+Чтение в темноте	Reading in the dark
+Книги	Books
+Все страницы	All pages
+Тёмные страницы	Dark pages
+Светлый текст на чёрном для книг, PDF и DjVu. Файл не меняется.	Light text on black for books, PDF and DjVu. The file does not change.
+Открытие	Opening
+Просмотра	Viewing
+Правки	Editing
+Открывать для	Open for
+PDF и книги всегда открываются для просмотра	PDF files and books always open for viewing
+Продолжать с места	Continue where I stopped
+Возвращаться на страницу, где вы остановились	Return to the page you were on
+Боковая панель	Side panel
+Сразу показывать страницы, слайды и оглавление	Show pages, slides and contents at once
+PDF и книги	PDF and books
+Удобный	Comfortable
+По ширине	Fit width
+Страница	Page
+Начальный масштаб	Starting zoom
+Таблицы	Spreadsheets
+Презентации	Presentations
+PDF и страницы	PDF and pages
+Комиксы	Comics
+Письма и блокноты	Mail and notebooks
+Веб-страницы	Web pages
+Сначала установите Docs в систему	Install Docs in the system first
+Нет другой программы для этих файлов	No other program for these files
+Какие файлы система открывает в Docs двойным щелчком	Which files the system opens in Docs with a double click
+Включить для всех документов	Turn on for all documents
+Удалить эти данные?	Delete this data?
+Сами документы останутся на месте.	The documents themselves stay where they are.
+Удалено	Deleted
+Docs не собирает статистику. Документ покидает программу только тогда, когда вы спрашиваете подключённого вами ИИ.	Docs collects no statistics. A document leaves the program only when you ask an AI you have connected.
+Память программы	Memory of the program
+Недавние документы	Recent documents
+Список и превью на главной	List and previews on the home screen
+История чатов с ИИ	AI chat history
+Спрашивать перед открытием ссылок	Ask before opening links
+Показывать адрес, прежде чем открыть его в браузере	Show the address before it opens in the browser
+Что сохранено на этом устройстве	Stored on this device
+Превью документов	Document previews
+Места в книгах и PDF	Places in books and PDF
+Чаты с ИИ	AI chats
+Копии оригиналов	Copies of originals
+Файл	File
+Правка	Edit
+Жирный	Bold
+Курсив	Italic
+Вид	View
+Открыть или закрыть чат	Open or close the chat
+Отправить	Send
+Новая строка	New line
+Остановить ответ	Stop the answer
+Программа	Program
+Работают в любой раскладке клавиатуры	They work in any keyboard layout
+Окно и элементы управления	Window and controls
+Текст и рисование	Text and drawing
+Векторные рисунки	Vector pictures
+Чтение офисных форматов	Reading office formats
+Связь с ИИ и хранение ключей	AI connection and key storage
+Иконки	Icons
+Логотипы ИИ-сервисов	Logos of AI services
+Документы, таблицы, презентации и книги в одном тихом окне	Documents, spreadsheets, presentations and books in one quiet window
+Форматы	Formats
+Из чего сделано	Made of
+Docs распространяется по лицензии AGPL-3.0: программу можно свободно использовать, изучать и менять. Логотипы сервисов принадлежат их владельцам.	Docs is licensed under AGPL-3.0: you may freely use, study and change it. Service logos belong to their owners.
+Скопировать сведения о системе	Copy system details
+Автосохранение не удалось	Autosave failed
+Комикс	Comic book
+Веб-страница	Web page
+Пусто	Empty
+Такую ссылку Docs не открывает	Docs does not open links like this
+Письмо	Mail
+Блокнот Jupyter	Jupyter notebook
+Без темы	No subject
+От	From
+Кому	To
+Копия	Copy
+Вложения	Attachments
+Это не блокнот Jupyter	This is not a Jupyter notebook
+[рисунок]	[picture]
+Открыть ссылку?	Open the link?
+ничего не найдено	nothing found
+Ключ действует, пока Docs открыт: хранилища паролей нет	The key works while Docs is open: there is no password store
+Описания фигур и стилей таблиц	Shape and table style definitions
+Запрещено	Denied
+Разрешено до конца чата	Allowed until the chat ends
+Разрешено	Allowed
+Всегда	Always
+Запретить	Deny
+%s запустится на этом компьютере в папке проекта и сможет читать её файлы. Текст документа и файлов уйдёт на сервер модели, которую вы там выбрали. Не отправляйте так секретные файлы.	%s will start on this computer in the project folder and will be able to read its files. The text of the document and files goes to the server of the model you chose there. Do not send secret files this way.
+Агент	Agent
+Усилие	Effort
+Сначала войдите в %s: выполните в терминале команду «%s».	Log in to %s first: run “%s” in a terminal.
+%s неожиданно завершился: %.300s	%s ended unexpectedly: %.300s
+%s неожиданно завершился	%s ended unexpectedly
+%s хочет выполнить команду	%s wants to run a command
+%s хочет изменить файлы	%s wants to change files
+%s хочет выйти в интернет	%s wants to use the internet
+%s хочет прочитать файлы	%s wants to read files
+%s хочет использовать инструмент	%s wants to use a tool
+Читает файлы	Reading files
+Правит файлы	Editing files
+Удаляет файлы	Deleting files
+Переносит файлы	Moving files
+Ищет в проекте	Searching the project
+Выполняет команду	Running a command
+Смотрит в интернете	Looking on the web
+Обдумывает	Thinking it over
+Использует инструмент	Using a tool
+По умолчанию	Default
+%s просит больше прав	%s asks for more rights
+Модель отказалась отвечать на это.	The model declined to answer this.
+Ответ оборван: достигнут предел длины.	The answer was cut off: the length limit was reached.
+%s не отвечает	%s does not respond
+Программа «%s» не найдена на этом компьютере	The program “%s” was not found on this computer
+Этой модели больше нет бесплатно (HTTP 404). Docs не переключается на платную: выберите другую модель с «:free».	This model is no longer free (HTTP 404). Docs does not switch to the paid one: choose another model ending in “:free”.
+Своя программа	My program
+Программы с агентами	Programs with agents
+Установлен на этом компьютере	Installed on this computer
+Другая программа	Another program
+opencode, Codex, Claude Code и другие: сеанс откроется в корне проекта, а общаться вы будете здесь	opencode, Codex, Claude Code and others: the session opens in the project root and you talk to it here
+Запускаются у вас, но текст отправляют на сервер своей модели.	They run on your computer but send the text to the server of their model.
+Программа сможет без спроса менять файлы проекта и выполнять команды. Текст документов уйдёт на сервер выбранной в ней модели.	The program will be able to change project files and run commands without asking. The text of documents goes to the server of the model chosen in it.
+Программа работает на этом компьютере, но текст документов отправляет на сервер выбранной в ней модели.	The program runs on this computer but sends the text of documents to the server of the model chosen in it.
+Готово к работе: %s	Ready: %s
+Запускаю и спрашиваю, что она умеет…	Starting it and asking what it can do…
+Как в программе	As set in the program
+Кем программа работает: сборка, план или ваши агенты	The role it works in: build, plan or your own agents
+Больше усилий, лучше ответ и дольше ждать	More effort gives better answers and longer waits
+Только читает файлы проекта. Команды и изменения запрещены.	Only reads project files. Commands and changes are forbidden.
+Читает сама, остальное спрашивает в чате.	Reads by itself, asks in the chat for anything else.
+Меняет файлы проекта и выполняет команды без вопросов.	Changes project files and runs commands without asking.
+Корень проекта, в котором лежит документ	The root of the project the document is in
+Рабочая папка	Working folder
+Команда запуска	Start command
+Подойдёт любая программа, которая понимает Agent Client Protocol (ACP)	Any program that speaks the Agent Client Protocol (ACP) will do
+Что ей можно	What it may do
+Читать	Read
+Спрашивать	Ask
+Всё самой	Everything
+Доступ к проекту	Access to the project
+Где открывать сеанс	Where to open the session
+Её другие подключения	Its other connections
+Почта, мессенджеры, GitHub и всё, что к ней подключено. Документ с чужим текстом мог бы ими воспользоваться.	Mail, messengers, GitHub and whatever else is connected to it. A document with someone else's text could make use of them.
+Оставлять чаты в её истории	Keep chats in its history
+Иначе сеанс удаляется вместе с чатом	Otherwise the session is deleted together with the chat
+Язык, запуск и сохранение	Language, start and saving
+Как открываются файлы и с какого места	How files open and where reading goes on
+Что Docs помнит и что покидает компьютер	What Docs remembers and what leaves this computer
+Читаю документы папки: %d из %d	Reading the folder: %d of %d
+Ищу в папке	Searching the folder
+Открываю «%s»	Opening “%s”
+Ищу в папке «%s»	Searching the folder for “%s”
+Смотрю, что в папке	Looking through the folder
+Читаю «%s»	Reading “%s”
+Этого документа больше нет на прежнем месте	This document is no longer where it was
+модели, с которой работает %s	of the model that %s uses
+Искать ответы в папке «%s»?	Look for answers in the folder “%s”?
+Файлы читает и просматривает сам Docs на этом компьютере. Но отрывки, из которых складывается ответ, уйдут на сервер %s. Если в папке есть секретные документы, выберите другую.	Docs itself reads and searches the files on this computer. But the passages an answer is made of go to the server %s. If the folder holds secret documents, choose another one.
+Папка для поиска	Folder to search
+Где искать ответы	Where to look for answers
+Только открытый документ	Only the open document
+Без папки	No folder
+Другая папка…	Another folder…
+Прочитано %d из %d	%d of %d read
+Привет, я Листик	Hi, I’m Leafy
+Спросите сразу обо всех документах папки «%s»	Ask about all documents in the folder “%s” at once
+Найди ответ в папке документов	Find an answer in a folder of documents
+Какие документы здесь лежат и о чём они?	Which documents are here and what are they about?
+Где в этих документах говорится о сроках?	Where do these documents mention deadlines?
+Собери все суммы из документов в одну таблицу	Collect all amounts from the documents into one table
+Листик	Leafy
+Листик складывается из пикселей. Открытие файла это не задерживает	Leafy is put together from pixels. It never delays opening a file
+Реакции Листика	Leafy’s reactions
+Выглядывает и радуется, когда документ сохранён	He looks out and is glad when a document is saved
+Тексты папок для поиска ИИ	Folder texts for the AI search
+Чем помочь?	How can I help?
+Помощник	Assistant
+Подключено. Помощник открывается звездой в верхней панели или Alt+A.	Connected. Open the assistant with the star in the top bar or Alt+A.
+ИИ в программе	AI in the program
+Если выключить, из Docs исчезнут чат и все кнопки ИИ. Подключения сохранятся.	When off, the chat and every AI button disappear from Docs. Your connections are kept.
+Косметика	Cosmetics
+Пиксельное оформление	Pixel art
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий чёрный вид, а у ИИ будет звезда.	The office on the home screen, Leafy, the splash and the figures. When off, a plain black look remains and the AI gets a star.
+Праздничное настроение	Holiday mood
+Docs не собирает статистику и никуда не отправляет документы.	Docs collects no statistics and sends your documents nowhere.
+Перезапустить	Restart
+Позже	Later
+Перезапустить Docs?	Restart Docs?
+Изменение вступит в силу после перезапуска. Открытые документы откроются снова.	The change takes effect after a restart. Open documents will be opened again.
+Изменится при следующем запуске	Takes effect at the next start
+Тёмная	Dark
+Полночь	Midnight
+Кофе	Coffee
+Светлая	Light
+Бумага	Paper
+Лёд	Ice
+Контраст	Contrast
+Всё меняется сразу. Документы при сохранении остаются прежними.	Everything changes at once. Saved documents stay as they are.
+Тема	Theme
+Одна	One
+Как в системе	As the system
+День и ночь	Day and night
+Когда менять	When to change
+«Как в системе» и «День и ночь» берут одну светлую и одну тёмную тему: отметьте обе. Ночь наступает с заходом солнца.	“As the system” and “Day and night” use one light and one dark theme: choose both. Night begins at sunset.
+Акцент	Accent
+Кнопки, переключатели и выбранное	Buttons, switches and what is selected
+Размер и шрифт	Size and font
+Масштаб интерфейса	Interface scale
+Кнопки, значки и текст вместе	Buttons, icons and text together
+Размер текста	Text size
+Только надписи меню, панелей и настроек	Only the words in menus, panels and settings
+Шрифт интерфейса	Interface font
+Показаны шрифты, где есть русские и английские буквы	Lists the fonts that have Russian and English letters
+Плотно	Compact
+Просторно	Roomy
+Плотность	Density
+Отступы вокруг кнопок и строк	Space around buttons and rows
+Чтение	Reading
+Белые	White
+Тёплые	Warm
+Сепия	Sepia
+Цвет страниц	Page colour
+Для PDF, DjVu и книг. Файл не меняется.	For PDF, DjVu and books. The file does not change.
+Светлый текст на тёмном для PDF, DjVu и книг. Файл не меняется.	Light text on dark for PDF, DjVu and books. The file does not change.
+Шрифт заметок	Font of notes
+Markdown и простой текст	Markdown and plain text
+Шрифт кода	Code font
+Исходный текст и блоки кода	Source text and code blocks
+Размер текста заметок	Text size of notes
+Узкая	Narrow
+Обычная	Normal
+Широкая	Wide
+Во всё окно	Full window
+Расстояние между строками	Line spacing
+Ширина колонки	Column width
+Окно	Window
+Вернуть	Restore
+Исходный вид	Original look
+Найти шрифт	Find a font
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий вид, а у ИИ будет звезда.	The office on the home screen, Leafy, the splash and the figures. When off, a plain look remains and the AI gets a star.
+Погода и время за окном	Weather and time outside
+Настоящая погода и свет вашего города. Раз в 15 минут Docs узнаёт погоду у Open-Meteo: передаётся только примерное место города.	The real weather and light of your city. Every 15 minutes Docs asks Open-Meteo for the weather and sends nothing but the rough position of the city.
+Город	City
+По нему идут рассвет, закат и погода	Sunrise, sunset and weather follow it
+Температура	Temperature
+Маленькие цифры в углу окна	Small figures in the corner of the window
+По часовому поясу компьютера	From the time zone of this computer
+Нет связи. Проверьте интернет и попробуйте ещё раз.	No connection. Check the internet and try again.
+Такого города не нашлось. Проверьте, как он написан.	No such city found. Check the spelling.
+Ищу…	Searching…
+Название города	Name of the city
+Какой город за окном?	Which city is outside?
+Погода и города, по данным GeoNames	Weather, and cities from GeoNames
+Для погоды за окном сервис Open-Meteo получает примерное место выбранного города, раз в 15 минут, пока открыта главная. Выключается в разделе «Внешний вид».	For the weather outside, the Open-Meteo service receives the rough position of the chosen city every 15 minutes while the home screen is open. You can switch it off under Appearance.
+Нет	Off
+Выбрать	Choose
+%.2f × %.2f дюйма	%.2f × %.2f in
+24 часа	24-hour
+12 часов	12-hour
+По языку	By language
+Миллиметры	Millimetres
+Дюймы	Inches
+Время	Time
+20:41 или 8:41 PM	20:41 or 8:41 PM
+В списке недавних, строке состояния и правках	In the recent list, the status bar and tracked changes
+Размер страниц	Page size
+Для страниц не из ряда A3, A4, A5, Letter, Legal	For pages other than A3, A4, A5, Letter and Legal
+Сколько показывать	How many to show
+Хеллоуин с 24 октября по 2 ноября и Новый год с 15 декабря по 14 января	Halloween from 24 October to 2 November and New Year from 15 December to 14 January
+Жизнь за окном	Life outside
+Самолёты, воздушные шары, птицы на подоконнике, листопад и светлячки	Planes, balloons, birds on the sill, falling leaves and fireflies
+Спокойный	Calm
+Обычный	Normal
+Непоседа	Restless
+Характер Листика	Leafy’s temper
+Как часто он находит себе занятие	How often he finds something to do
+Привет, я Листик, я буду помогать вам с документами	Hi, I’m Leafy, I’ll help you with your documents
+Привет, %s!	Hi, %s!
+Пиксельные буквы	Pixel letters
+Лицензия	License
+Сведения о системе	System details
+Домик Листика	Leafy’s home
+Эта кнопка сейчас не на экране	This button is not on the screen now
+Показать снова	Show again
+Сделай презентацию на пять слайдов о моём проекте	Make a five-slide presentation about my project
+Напиши заявление на отпуск	Write a leave request
+Как поставить пароль на документ?	How do I put a password on a document?
+Как сохранить документ в PDF?	How do I save a document as PDF?
+Сделай план дел на неделю в таблице	Make a weekly to-do plan in a spreadsheet
+Как сменить тему оформления?	How do I change the theme?
+Составь резюме: я расскажу о себе	Write my résumé: I will tell you about myself
+Какие горячие клавиши самые полезные?	Which shortcuts are the most useful?
+Сделай текст проще и понятнее	Make the text simpler and clearer
+Переведи документ на английский	Translate the document into English
+Составь план по заголовкам	Make an outline from the headings
+Сделай страницы альбомными	Make the pages landscape
+Какие главные мысли в документе?	What are the main ideas of the document?
+Найди все даты и суммы	Find all dates and amounts
+Составь список главных терминов	List the key terms
+Задай мне пять вопросов по тексту	Ask me five questions about the text
+Построй диаграмму по этим данным	Make a chart from this data
+Отсортируй по самому большому значению	Sort by the largest value
+Посчитай среднее по каждому столбцу	Work out the average of each column
+Закрепи первую строку	Freeze the first row
+Добавь слайд с выводами	Add a slide with conclusions
+Проверь ошибки на всех слайдах	Check all slides for mistakes
+Как показать презентацию на весь экран?	How do I show the presentation full screen?
+Найди противоречия между документами	Find contradictions between the documents
+Какие сроки истекают скоро?	Which deadlines are coming up soon?
+Без названия	Untitled
+Здесь появятся ваши разговоры с ИИ	Your conversations with the AI will appear here
+Чаты не сохраняются: так выбрано в настройках	Chats are not kept: that is how the settings are set
+Чёрная	Black
+Тёмная сепия	Dark sepia
+Голубая	Blue
+Тёмно-синяя	Dark blue
+Высокий контраст	High contrast
+Светлая или тёмная тема, как в системе, обычный размер и шрифты. Косметика останется как есть.	Light or dark theme as in the system, the usual size and fonts. Cosmetics stay as they are.
+Новогоднее и хеллоуинское; на Наурыз внизу главной появится кнопка	New Year and Halloween; at Nauryz a button appears at the bottom of the home screen
+Сегодня	Today
+Вчера	Yesterday
+Последние 7 дней	Last 7 days
+Последние 30 дней	Last 30 days
+сейчас открыт	open now
+Переименовать	Rename
+Удалить чат	Delete chat
+Спросит ещё раз прямо в строке	Asks once more right in the row
+Ничего не нашлось	Nothing found
+Удалить все	Delete all
+Удалить все чаты?	Delete all chats?
+Все разговоры с ИИ будут удалены с этого компьютера. Вернуть их будет нельзя.	All conversations with the AI will be deleted from this computer. They cannot be brought back.
+Назад к чату	Back to the chat
+История чатов	Chat history
+Поиск по чатам	Search chats
+Чаты хранятся только на этом компьютере	Chats are kept on this computer only
+Все страницы вправо	All pages right
+Все страницы влево	All pages left
+Все страницы книжные	All pages portrait
+Все страницы альбомные	All pages landscape
+Все страницы уже альбомные	All pages are already landscape
+Все страницы уже книжные	All pages are already portrait
+Перевернуть на 180°	Turn 180°
+Повёрнуто страниц: %d	Pages turned: %d
+Подчёркивание	Underline
+Зачёркивание	Strikethrough
+Заметка удалена	Note deleted
+Пустая страница	Blank page
+альбомная	landscape
+книжная	portrait
+UTF-8 с BOM	UTF-8 with BOM
+LF — Linux и macOS	LF — Linux and macOS
+CRLF — Windows	CRLF — Windows
+Кодировка при сохранении	Encoding when saving
+Концы строк	Line endings
+В кодировке %s нет некоторых букв этого текста	%s cannot store some characters of this text
+Слова — в строке, несколько строк — блоком	Words inline, several lines as a block
+Размер слайда	Slide size
+Широкоэкранный 16:9	Widescreen 16:9
+Стандартный 4:3	Standard 4:3
+Экран 16:10	Screen 16:10
+Лист A4	A4 paper
+Свой размер	Custom size
+Свой размер, см	Custom size, cm
+Содержимое слайдов масштабируется под новый размер.	The content of the slides is scaled to fit the new size.
+%.1f × %.1f см	%.1f × %.1f cm
+Изображение…	Image…
+Изображение для фона	Background image
+Сбросить фон	Reset background
+Применить ко всем слайдам	Apply to all slides
+Фон применён ко всем слайдам	The background is now on all slides
+Интервал перед абзацем и после, пт	Space before and after paragraphs, pt
+Маркеры	Bullets
+Нумерация	Numbering
+Текст по вертикали	Vertical alignment
+Цвет контура	Outline colour
+Толщина, пт	Weight, pt
+Штрих	Dash
+Сплошной	Solid
+Пунктир	Dashed
+Порядок	Order
+Переместить вперёд	Bring forward
+Переместить назад	Send backward
+Выровнять на слайде	Align on the slide
+Повернуть и отразить	Rotate and flip
+Новый слайд с макетом	New slide with a layout
+межстрочный интервал %g	line spacing %g
+перед абзацем %g пт	%g pt before the paragraph
+после абзаца %g пт	%g pt after the paragraph
+пт	pt
+сплошной	solid
+пунктир	dashed
+точки	dotted
+штрихпунктир	dash-dot
+длинный пунктир	long dash
+изображение	picture
+градиент	gradient
+фон макета	the layout's background
+поворот	rotation
+отражено по горизонтали	flipped horizontally
+отражено по вертикали	flipped vertically
+на передний план	to the front
+на задний план	to the back
+вперёд	forward
+назад	backward
+Обычные	Normal
+Узкие	Narrow
+Широкие	Wide
+ГОСТ	GOST
+Поля слишком большие для этой страницы	Margins are too wide for this page
+Размер бумаги	Paper size
+Верхнее	Top
+Нижнее	Bottom
+Левое	Left
+Правое	Right
+см	cm
+Поля	Margins
+Применить к	Apply to
+Этот раздел	This section
+Весь документ	Whole document
+Вверху	Top
+Внизу	Bottom
+Слева	Left
+Номера страниц	Page numbers
+Одинарный	Single
+Двойной	Double
+Добавить интервал перед абзацем	Add space before paragraph
+Убрать интервал перед абзацем	Remove space before paragraph
+Добавить интервал после абзаца	Add space after paragraph
+Убрать интервал после абзаца	Remove space after paragraph
+Отступ первой строки	First line indent
+Надстрочный	Superscript
+Подстрочный	Subscript
+ВСЕ ПРОПИСНЫЕ	UPPERCASE
+все строчные	lowercase
+Каждое Слово С Прописной	Title Case
+обычный текст	normal text
+надстрочный	superscript
+подстрочный	subscript
+интервал	line spacing
+перед абзацем	before paragraph
+после абзаца	after paragraph
+отступ первой строки	first line indent
+Раздел	Section
+Параметры страницы	Page setup
+Ориентация, бумага, поля, колонки, номера страниц	Orientation, paper, margins, columns, page numbers
+Интервалы	Spacing
+Между строками и абзацами, отступ первой строки	Between lines and paragraphs, first line indent
+Оформление текста	Text formatting
+Зачёркнутый, надстрочный, подстрочный, регистр букв	Strikethrough, superscript, subscript, letter case
+Без поворота	No rotation
+Вертикально	Vertical
+Выделите несколько ячеек, чтобы объединить их	Select several cells to merge them
+Двойная	Double
+Закрепите строки заголовка кнопкой с булавкой, и они будут печататься на каждой странице.	Freeze the header rows with the pin button and they will be printed on every page.
+Линии сетки	Gridlines
+Лист с таким названием уже есть	A sheet with this name already exists
+Название листа	Sheet name
+Название: до 31 знака, без [ ] : * ? / \\	Name: up to 31 characters, without [ ] : * ? / \\
+Наклон вверх	Tilt up
+Наклон вниз	Tilt down
+Объединить	Merge
+Объединить ячейки?	Merge cells?
+Обычный (100 %)	Normal (100 %)
+Останется только значение из левой верхней ячейки, остальные будут удалены.	Only the value of the top left cell is kept, the others will be deleted.
+По верхнему краю	Top
+По высоте страницы	Fit to page height
+По нижнему краю	Bottom
+По середине	Middle
+По центру страницы	Center on page
+По ширине страницы	Fit to page width
+Повернуть вверх	Rotate up
+Повернуть вниз	Rotate down
+Повторять закреплённые строки и столбцы	Repeat frozen rows and columns
+Показать скрытые столбцы	Show hidden columns
+Показать скрытые строки	Show hidden rows
+Скрыть столбец	Hide column
+Скрыть столбцы	Hide columns
+Скрыть строки	Hide rows
+Скрыть строку	Hide row
+Средняя	Medium
+Страниц: %d × %d	Pages: %d × %d
+Толстая	Thick
+Тонкая	Thin
+Уместить на странице	Fit on one page
+Цвет ярлыка	Tab colour
+Штрихи	Dashed
+Эти ячейки нельзя объединить: в них таблица или формула массива	These cells cannot be merged: they hold a table or an array formula
+без границ	no borders
+вертикальные границы	vertical borders
+внешние границы	outer borders
+внутренние границы	inner borders
+все границы	all borders
+высота строк %g	row height %g
+высота строк по содержимому	row height to fit contents
+горизонтальные границы	horizontal borders
+граница сверху	top border
+граница слева	left border
+граница снизу	bottom border
+граница справа	right border
+закрепить: строк %d, столбцов %d	freeze: %d rows, %d columns
+ничего не закреплено	nothing frozen
+объединить ячейки	merge cells
+по верхнему краю	top aligned
+по нижнему краю	bottom aligned
+по середине	middle aligned
+поворот %d°	rotation %d°
+показать столбцы	show columns
+показать строки	show rows
+разъединить ячейки	unmerge cells
+скрыть столбцы	hide columns
+скрыть строки	hide rows
+страница: %s	page: %s
+текст вертикально	vertical text
+цвет ярлыка #%06X	tab colour #%06X
+ярлык без цвета	tab without colour
+Выравнивание и поворот	Alignment and rotation
+По вертикали в ячейке, наклон и поворот текста	Vertical position in the cell, tilted and rotated text
+Границы	Borders
+Линии вокруг и внутри выделенных ячеек	Lines around and inside the selected cells
+Нажмите ещё раз, чтобы разъединить	Press again to unmerge
+Настройка страницы	Page setup
+Ориентация, бумага, поля и масштаб для печати и PDF	Orientation, paper, margins and scale for printing and PDF
+Внутренние	Inner
+Горизонтальные	Horizontal
+Вертикальные	Vertical
+Внешние	Outer
+Убрать границы	Remove borders
+Нет сети. Город можно найти, когда компьютер подключится к интернету.	No network. You can look for a city once the computer is on the internet.
+Нет сети. За окном погода из прошлого раза, свежая придёт с интернетом.	No network. The window shows the weather from last time; fresh weather comes with the internet.
+Нет сети. Погода появится, когда компьютер подключится к интернету.	No network. The weather appears once the computer is on the internet.
+Нет сети. %s обычно работает через интернет и сейчас может не ответить.	No network. %s usually works over the internet and may not answer now.
+Нет сети. %s в домашней сети сейчас недоступен.	No network. %s on the home network cannot be reached now.
+Нет сети. %s работает через интернет: отправить вопрос можно, когда сеть вернётся.	No network. %s works over the internet: you can send a question when the network is back.
+Нет сети: вопрос не отправлен, он остался в поле	No network: the question was not sent, it stays in the field
+Сеть пропала, ответ получен не полностью. Когда она вернётся, нажмите «Ещё раз».	The network is gone, the answer is incomplete. When it is back, press “Try again”.
+Сеть пропала. Когда она вернётся, нажмите «Ещё раз».	The network is gone. When it is back, press “Try again”.
+Сеть просит сначала войти: откройте браузер и пройдите страницу входа Wi-Fi.	The network wants you to sign in first: open a browser and go through the Wi-Fi login page.
+Наурыз	Nauryz
+Встретить весну по-казахски	Welcome spring the Kazakh way
+Вернуть обычный день	Back to an ordinary day
+С праздником Наурыз!	Happy Nauryz!
+Новогоднее, хеллоуинское и Наурыз: в его дни внизу главной появится шанырак	New Year, Halloween and Nauryz: in its days a shanyrak appears at the bottom of the start screen
+Новые встают первыми, самые старые уходят	Newest come first, the oldest drop off
+Лимит на 5 часов	5-hour limit
+Лимит на неделю	Weekly limit
+Лимит на %d ч	%d-hour limit
+Лимит подписки	Plan limit
+через %d ч %d мин	in %d h %d min
+через %d ч	in %d h
+через %d мин	in %d min
+Обновится в %s, %s	Resets at %s, %s
+Обновится %s в %s, %s	Resets on %s at %s, %s
+%s: %d%%	%s: %d%%
+Как слайды	As slides
+Редактировать как презентацию	Edit as a presentation
+Превращаю страницы в слайды…	Turning pages into slides…
+Превращаю страницы в слайды: %d из %d	Turning pages into slides: %d of %d
+Не получилось сделать слайды: %s	Could not make slides: %s
+Похоже на презентацию: её можно править как слайды — менять текст, двигать блоки и картинки	Looks like a presentation: you can edit it as slides — change the text, move blocks and pictures
+Слайды готовы (%d): текст и картинки можно править.	Slides ready (%d): you can edit the text and pictures.
+В презентацию вошли первые %d страниц.	The presentation has the first %d pages.
+Сканы без текста стали картинками: %d.	Scans without text became pictures: %d.
+Нет шрифтов %s, взяты похожие.	Fonts %s are missing; similar ones are used.
+Файл повреждён или это не PDF	The file is damaged or is not a PDF
+PDF становится слайдами: текст, картинки и блоки можно править и двигать. Кнопка «Как слайды» в режиме правки PDF или меню ⋮	The PDF becomes slides: text, pictures and blocks can be edited and moved. “As slides” button in PDF editing mode, or the ⋮ menu
+Формула	Formula
+$x^2$ внутри строки, $$ … $$ отдельной строкой	$x^2$ inside a line, $$ … $$ on a line of its own
+Примечание	Note
+Совет	Tip
+Важно	Important
+Внимание	Warning
+Осторожно	Caution
+Схема Mermaid этого вида не показывается, виден её текст	This kind of Mermaid diagram is not drawn; its text is shown
+Схема Mermaid слишком большая, виден её текст	The Mermaid diagram is too large; its text is shown
+Схема Mermaid пустая	The Mermaid diagram is empty
+В схеме Mermaid ошибка в строке %d, виден её текст	The Mermaid diagram has an error on line %d; its text is shown
+В схеме Mermaid ошибка, виден её текст	The Mermaid diagram has an error; its text is shown
+Править	Edit
+Размер	Size
+Заменить картинку	Replace picture
+Не удалось открыть картинку	Could not open the picture
+Презентация PowerPoint (.pptx)	PowerPoint presentation (.pptx)
+Сохранено как презентация: %s	Saved as a presentation: %s
+Щёлкните текст на странице и печатайте прямо в нём. Блоки и картинки можно перетаскивать, углы картинки меняют размер, Delete удаляет	Click text on the page and type right in it. Drag blocks and pictures to move them, drag a picture’s corners to resize it, Delete removes
+Другая картинка встанет на место этой, в тех же границах	Another picture takes this one’s place, within the same bounds
+Убрать выбранный текст или картинку со страницы	Remove the chosen text or picture from the page
+Локальный ИИ не запущен	Local AI is not running
+Все найденные локальные ИИ уже подключены	Every local AI found is already connected
+Запустите на этом компьютере Ollama, LM Studio, Jan или другую программу для локальных моделей — Docs найдёт её сам. В LM Studio и Jan включите локальный сервер.	Start Ollama, LM Studio, Jan or another app for local models on this computer and Docs will find it. In LM Studio and Jan, turn on the local server.
+Ищу локальный ИИ…	Looking for local AI…
+Новый PDF	New PDF
+Выберите размер страницы. Текст, картинки и фигуры добавите в самом документе.	Choose a page size. You will add text, pictures and shapes in the document itself.
+Размер страницы	Page size
+Плакат A3	A3 poster
+Пост 1:1	Post 1:1
+История 9:16	Story 9:16
+Слайд 16:9	Slide 16:9
+в миллиметрах	in millimetres
+Ширина, мм	Width, mm
+Высота, мм	Height, mm
+Вставить картинку	Insert picture
+Картинка…	Picture…
+Фигуры	Shapes
+Подзаголовок	Subtitle
+Размер шрифта	Font size
+Толщина линии	Line width
+Заголовок, текст, картинка или фигура на эту страницу	A title, text, picture or shape on this page
+Цвет внутри фигуры	The colour inside the shape
+Цвет контура или линии	The colour of the outline or line
+Цвет букв всего блока	The colour of all letters in the block
+Shift — сразу поверх всех	Shift: straight to the very top
+Shift — сразу под все	Shift: straight to the very bottom
+Копия рядом с этим объектом	A copy next to this object
+Щёлкните объект, чтобы выбрать его: тяните, меняйте размер за углы, поворачивайте круглой ручкой. Второй щелчок по тексту — печатать в нём. Delete удаляет	Click an object to choose it: drag it, resize it by the corners, turn it with the round handle. Click a text again to type in it. Delete removes
+Файлы с паролем	Password-protected files
+Карта мира в диаграммах	World map in charts
+Принтер…	Printer…
+Программы по умолчанию выбираются в настройках системы: Docs уже есть в списке для документов, таблиц, презентаций и PDF.	Default apps are chosen in the system settings: Docs is already on the list for documents, spreadsheets, presentations and PDF.
+Открыть настройки системы	Open system settings
+Шрифты, совместимые с Office	Fonts compatible with Office

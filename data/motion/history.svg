@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-history" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-history-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-history-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-history:hover .doc-history-1,.i-history.hover .doc-history-1{transform:translate(0px,0px) rotate(-118deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-history:hover .doc-history-2,.i-history.hover .doc-history-2{transform:translate(0px,0px) rotate(-26deg) scale(0.91,0.91);transition:transform 190ms cubic-bezier(.28,.52,.28,1.16) 30ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 8l0 4l2 2" data-part="hands" class="doc-history-1" />
+    <path d="M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5" data-part="rim" class="doc-history-2" />
+  </g>
+</svg>

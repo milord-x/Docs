@@ -1,0 +1,31 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-ruler-2" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-ruler-2-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-ruler-2-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-ruler-2-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-ruler-2-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-ruler-2-5{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-ruler-2-5{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-ruler-2-6{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-ruler-2-6{opacity:0;transition:opacity 150ms ease-out}
+.doc-ruler-2-6{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-ruler-2:hover .doc-ruler-2-1,.i-ruler-2.hover .doc-ruler-2-1{transform:translate(1px,1px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-ruler-2:hover .doc-ruler-2-2,.i-ruler-2.hover .doc-ruler-2-2{transform:translate(1px,1px) rotate(0deg) scale(1,1);transition:transform 228ms cubic-bezier(.28,.52,.28,1.16) 32ms}
+.i-ruler-2:hover .doc-ruler-2-3,.i-ruler-2.hover .doc-ruler-2-3{transform:translate(1px,1px) rotate(0deg) scale(1,1);transition:transform 196ms cubic-bezier(.28,.52,.28,1.16) 64ms}
+.i-ruler-2:hover .doc-ruler-2-4,.i-ruler-2.hover .doc-ruler-2-4{transform:translate(1px,1px) rotate(0deg) scale(1,1);transition:transform 164ms cubic-bezier(.28,.52,.28,1.16) 96ms}
+.i-ruler-2:hover .doc-ruler-2-5,.i-ruler-2.hover .doc-ruler-2-5{animation:doc-ruler-2-5 206ms cubic-bezier(.25,.05,.36,1) 54ms both;stroke-dashoffset:0;transition:none}
+.i-ruler-2:hover .doc-ruler-2-6,.i-ruler-2.hover .doc-ruler-2-6{animation:doc-ruler-2-6 206ms cubic-bezier(.32,.06,.34,1) 54ms both;opacity:1;transition:none}
+.i-ruler-2:hover .doc-ruler-2-6,.i-ruler-2.hover .doc-ruler-2-6{animation:doc-ruler-2-5 206ms cubic-bezier(.25,.05,.36,1) 54ms both,doc-ruler-2-6 206ms cubic-bezier(.32,.06,.34,1) 54ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M17 3l4 4l-14 14l-4 -4z" data-part="body" />
+    <path d="M16 7l-1.5 -1.5" data-part="t1" class="doc-ruler-2-1" />
+    <path d="M13 10l-1.5 -1.5" data-part="t2" class="doc-ruler-2-2" />
+    <path d="M10 13l-1.5 -1.5" data-part="t3" class="doc-ruler-2-3" />
+    <path d="M7 16l-1.5 -1.5" data-part="t4" class="doc-ruler-2-4" />
+    <path d="M10 22L22 10" stroke-width="1.4" data-part="detail6" pathLength="1" class="doc-ruler-2-5 doc-ruler-2-6" />
+  </g>
+</svg>

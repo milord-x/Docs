@@ -1,0 +1,68 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-border-bottom" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-border-bottom-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-bottom-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-bottom-2{0%{stroke-dashoffset:-1.08}100%{stroke-dashoffset:0}}
+.doc-border-bottom-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-border-bottom-3{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-border-bottom-4{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-5{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-6{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-7{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-8{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-9{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-10{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-11{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-12{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-13{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-14{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-15{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-16{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-17{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-18{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-19{opacity:1;transition:opacity 150ms ease-out}
+.doc-border-bottom-3{transition:stroke-dashoffset 150ms ease-out,stroke-width 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-border-bottom:hover .doc-border-bottom-1,.i-border-bottom.hover .doc-border-bottom-1{animation:doc-border-bottom-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-border-bottom:hover .doc-border-bottom-2,.i-border-bottom.hover .doc-border-bottom-2{animation:doc-border-bottom-2 200ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-border-bottom:hover .doc-border-bottom-3,.i-border-bottom.hover .doc-border-bottom-3{stroke-width:2.9;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-bottom:hover .doc-border-bottom-4,.i-border-bottom.hover .doc-border-bottom-4{opacity:0.38;transition:opacity 136ms cubic-bezier(.28,.52,.28,1) 64ms}
+.i-border-bottom:hover .doc-border-bottom-5,.i-border-bottom.hover .doc-border-bottom-5{opacity:0.38;transition:opacity 136ms cubic-bezier(.28,.52,.28,1) 64ms}
+.i-border-bottom:hover .doc-border-bottom-6,.i-border-bottom.hover .doc-border-bottom-6{opacity:0.38;transition:opacity 136ms cubic-bezier(.28,.52,.28,1) 64ms}
+.i-border-bottom:hover .doc-border-bottom-7,.i-border-bottom.hover .doc-border-bottom-7{opacity:0.38;transition:opacity 136ms cubic-bezier(.28,.52,.28,1) 64ms}
+.i-border-bottom:hover .doc-border-bottom-8,.i-border-bottom.hover .doc-border-bottom-8{opacity:0.38;transition:opacity 136ms cubic-bezier(.28,.52,.28,1) 64ms}
+.i-border-bottom:hover .doc-border-bottom-9,.i-border-bottom.hover .doc-border-bottom-9{opacity:0.38;transition:opacity 152ms cubic-bezier(.28,.52,.28,1) 48ms}
+.i-border-bottom:hover .doc-border-bottom-10,.i-border-bottom.hover .doc-border-bottom-10{opacity:0.38;transition:opacity 152ms cubic-bezier(.28,.52,.28,1) 48ms}
+.i-border-bottom:hover .doc-border-bottom-11,.i-border-bottom.hover .doc-border-bottom-11{opacity:0.38;transition:opacity 152ms cubic-bezier(.28,.52,.28,1) 48ms}
+.i-border-bottom:hover .doc-border-bottom-12,.i-border-bottom.hover .doc-border-bottom-12{opacity:0.38;transition:opacity 168ms cubic-bezier(.28,.52,.28,1) 32ms}
+.i-border-bottom:hover .doc-border-bottom-13,.i-border-bottom.hover .doc-border-bottom-13{opacity:0.38;transition:opacity 168ms cubic-bezier(.28,.52,.28,1) 32ms}
+.i-border-bottom:hover .doc-border-bottom-14,.i-border-bottom.hover .doc-border-bottom-14{opacity:0.38;transition:opacity 168ms cubic-bezier(.28,.52,.28,1) 32ms}
+.i-border-bottom:hover .doc-border-bottom-15,.i-border-bottom.hover .doc-border-bottom-15{opacity:0.38;transition:opacity 168ms cubic-bezier(.28,.52,.28,1) 32ms}
+.i-border-bottom:hover .doc-border-bottom-16,.i-border-bottom.hover .doc-border-bottom-16{opacity:0.38;transition:opacity 168ms cubic-bezier(.28,.52,.28,1) 32ms}
+.i-border-bottom:hover .doc-border-bottom-17,.i-border-bottom.hover .doc-border-bottom-17{opacity:0.38;transition:opacity 184ms cubic-bezier(.28,.52,.28,1) 16ms}
+.i-border-bottom:hover .doc-border-bottom-18,.i-border-bottom.hover .doc-border-bottom-18{opacity:0.38;transition:opacity 184ms cubic-bezier(.28,.52,.28,1) 16ms}
+.i-border-bottom:hover .doc-border-bottom-19,.i-border-bottom.hover .doc-border-bottom-19{opacity:0.38;transition:opacity 184ms cubic-bezier(.28,.52,.28,1) 16ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M20 20l-16 0" stroke-width="2" data-part="guide18" class="doc-border-bottom-1" />
+    <path d="M20 20l-16 0" data-part="edge" pathLength="1" class="doc-border-bottom-2 doc-border-bottom-3" />
+    <path d="M4 4l0 .01" data-part="p1" class="doc-border-bottom-4" />
+    <path d="M8 4l0 .01" data-part="p2" class="doc-border-bottom-5" />
+    <path d="M12 4l0 .01" data-part="p3" class="doc-border-bottom-6" />
+    <path d="M16 4l0 .01" data-part="p4" class="doc-border-bottom-7" />
+    <path d="M20 4l0 .01" data-part="p5" class="doc-border-bottom-8" />
+    <path d="M4 8l0 .01" data-part="p6" class="doc-border-bottom-9" />
+    <path d="M12 8l0 .01" data-part="p7" class="doc-border-bottom-10" />
+    <path d="M20 8l0 .01" data-part="p8" class="doc-border-bottom-11" />
+    <path d="M4 12l0 .01" data-part="p9" class="doc-border-bottom-12" />
+    <path d="M8 12l0 .01" data-part="p10" class="doc-border-bottom-13" />
+    <path d="M12 12l0 .01" data-part="p11" class="doc-border-bottom-14" />
+    <path d="M16 12l0 .01" data-part="p12" class="doc-border-bottom-15" />
+    <path d="M20 12l0 .01" data-part="p13" class="doc-border-bottom-16" />
+    <path d="M4 16l0 .01" data-part="p14" class="doc-border-bottom-17" />
+    <path d="M12 16l0 .01" data-part="p15" class="doc-border-bottom-18" />
+    <path d="M20 16l0 .01" data-part="p16" class="doc-border-bottom-19" />
+  </g>
+</svg>

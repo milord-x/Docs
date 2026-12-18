@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-pencil" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-pencil-1{transform-origin:4px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-pencil-2{transform-origin:4px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-pencil-3{transform-origin:4px 20px;transform:scale(0,1);transition:transform 150ms}
+@media (prefers-reduced-motion:no-preference){
+.i-pencil:hover .doc-pencil-1,.i-pencil.hover .doc-pencil-1{transform:translate(6px,0px) rotate(-16deg) scale(0.86,0.86);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-pencil:hover .doc-pencil-2,.i-pencil.hover .doc-pencil-2{transform:translate(6px,0px) rotate(-16deg) scale(0.86,0.86);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-pencil:hover .doc-pencil-3,.i-pencil.hover .doc-pencil-3{transform:scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1)}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" data-part="body" class="doc-pencil-1" />
+    <path d="M13.5 6.5l4 4" data-part="band" class="doc-pencil-2" />
+    <path d="M4 20h6" stroke-width="2" data-part="detail3" class="doc-pencil-3" />
+  </g>
+</svg>

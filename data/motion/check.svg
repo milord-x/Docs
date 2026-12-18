@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-check" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-check-1{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-check-1{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-check-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}43%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}85%{transform:translate(0px,0px) rotate(0deg) scale(1.09,1.09)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.035,1.035)}}
+.doc-check-2{transform-origin:10px 17px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-check:hover .doc-check-1,.i-check.hover .doc-check-1{animation:doc-check-1 178ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-check:hover .doc-check-2,.i-check.hover .doc-check-2{animation:doc-check-2 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1.035,1.035);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-check-2">
+    <path d="M5 12l5 5l10 -10" data-part="p0" pathLength="1" class="doc-check-1" />
+  </g>
+</svg>

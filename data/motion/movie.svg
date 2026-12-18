@@ -1,0 +1,41 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-movie" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-movie-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-7{opacity:0;transition:opacity 150ms ease-out}
+.doc-movie-8{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-movie-9{opacity:0;transition:opacity 150ms ease-out}
+.doc-movie-7{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+.doc-movie-9{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-movie:hover .doc-movie-1,.i-movie.hover .doc-movie-1{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-2,.i-movie.hover .doc-movie-2{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-3,.i-movie.hover .doc-movie-3{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-4,.i-movie.hover .doc-movie-4{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-5,.i-movie.hover .doc-movie-5{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-6,.i-movie.hover .doc-movie-6{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-7,.i-movie.hover .doc-movie-7{opacity:1;transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-8,.i-movie.hover .doc-movie-8{transform:translate(0px,3.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-9,.i-movie.hover .doc-movie-9{opacity:1;transition:opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-7,.i-movie.hover .doc-movie-7{transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms,opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-movie:hover .doc-movie-9,.i-movie.hover .doc-movie-9{transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms,opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" data-part="frame" />
+    <path d="M8 4l0 16" data-part="s1" />
+    <path d="M16 4l0 16" data-part="s2" />
+    <path d="M4 8l4 0" data-part="h1" class="doc-movie-1" />
+    <path d="M4 16l4 0" data-part="h2" class="doc-movie-2" />
+    <path d="M4 12l16 0" data-part="mid" class="doc-movie-5" />
+    <path d="M16 8l4 0" data-part="h3" class="doc-movie-3" />
+    <path d="M16 16l4 0" data-part="h4" class="doc-movie-4" />
+    <path d="M4 4h4" stroke-width="2" data-part="detail9" class="doc-movie-6 doc-movie-7" />
+    <path d="M16 4h4" stroke-width="2" data-part="detail10" class="doc-movie-8 doc-movie-9" />
+  </g>
+</svg>

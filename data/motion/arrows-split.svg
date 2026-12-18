@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-arrows-split" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-arrows-split-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-split-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-split-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-split-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-arrows-split:hover .doc-arrows-split-1,.i-arrows-split.hover .doc-arrows-split-1{transform:translate(0px,0px) rotate(0deg) scale(1,1.42);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-split:hover .doc-arrows-split-2,.i-arrows-split.hover .doc-arrows-split-2{transform:translate(0px,0px) rotate(0deg) scale(1,1.42);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-split:hover .doc-arrows-split-3,.i-arrows-split.hover .doc-arrows-split-3{transform:translate(0px,-2.1px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-split:hover .doc-arrows-split-4,.i-arrows-split.hover .doc-arrows-split-4{transform:translate(0px,2.1px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M21 17h-8l-3.5 -5h-6.5" data-part="lo" class="doc-arrows-split-2" />
+    <path d="M21 7h-8l-3.495 5" data-part="hi" class="doc-arrows-split-1" />
+    <path d="M18 10l3 -3l-3 -3" data-part="hih" class="doc-arrows-split-3" />
+    <path d="M18 20l3 -3l-3 -3" data-part="loh" class="doc-arrows-split-4" />
+  </g>
+</svg>

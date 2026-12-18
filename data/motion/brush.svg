@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-brush" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-brush-1{transform-origin:10px 14px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-brush-2{transform-origin:10px 14px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-brush-3{transform-origin:10px 14px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-brush-4{transform-origin:3px 21px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-brush-5{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-brush:hover .doc-brush-1,.i-brush.hover .doc-brush-1{transform:translate(0.5px,1px) rotate(8deg) scale(0.81,0.81);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-brush:hover .doc-brush-2,.i-brush.hover .doc-brush-2{transform:translate(0.5px,1px) rotate(8deg) scale(0.81,0.81);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-brush:hover .doc-brush-3,.i-brush.hover .doc-brush-3{transform:translate(0.5px,1px) rotate(8deg) scale(0.81,0.81);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-brush:hover .doc-brush-4,.i-brush.hover .doc-brush-4{transform:translate(0px,0px) rotate(0deg) scale(1.18,0.84);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-brush:hover .doc-brush-5,.i-brush.hover .doc-brush-5{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 62ms,stroke-dashoffset 138ms cubic-bezier(.36,.02,.4,1) 62ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 21v-4a4 4 0 1 1 4 4h-4" data-part="blob" class="doc-brush-4" />
+    <path d="M21 3a16 16 0 0 0 -12.8 10.2" data-part="h1" class="doc-brush-1" />
+    <path d="M21 3a16 16 0 0 1 -10.2 12.8" data-part="h2" class="doc-brush-2" />
+    <path d="M10.6 9a9 9 0 0 1 4.4 4.4" data-part="h3" class="doc-brush-3" />
+    <path d="M4 21h13" stroke-width="2" data-part="detail5" pathLength="1" class="doc-brush-5" />
+  </g>
+</svg>

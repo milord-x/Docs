@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-minimize" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-minimize-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-minimize-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-minimize-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-minimize-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-minimize:hover .doc-minimize-1,.i-minimize.hover .doc-minimize-1{transform:translate(1.2px,1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-minimize:hover .doc-minimize-2,.i-minimize.hover .doc-minimize-2{transform:translate(-1.2px,1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-minimize:hover .doc-minimize-3,.i-minimize.hover .doc-minimize-3{transform:translate(1.2px,-1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-minimize:hover .doc-minimize-4,.i-minimize.hover .doc-minimize-4{transform:translate(-1.2px,-1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M15 19v-2a2 2 0 0 1 2 -2h2" data-part="br" class="doc-minimize-4" />
+    <path d="M15 5v2a2 2 0 0 0 2 2h2" data-part="tr" class="doc-minimize-2" />
+    <path d="M5 15h2a2 2 0 0 1 2 2v2" data-part="bl" class="doc-minimize-3" />
+    <path d="M5 9h2a2 2 0 0 0 2 -2v-2" data-part="tl" class="doc-minimize-1" />
+  </g>
+</svg>

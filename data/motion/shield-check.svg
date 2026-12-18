@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-shield-check" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-shield-check-1{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-shield-check-1{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-shield-check-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-shield-check-3{transform-origin:18px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-shield-check-3{transition:stroke-dashoffset 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-shield-check:hover .doc-shield-check-1,.i-shield-check.hover .doc-shield-check-1{animation:doc-shield-check-1 196ms cubic-bezier(.25,.05,.36,1) 24ms both;stroke-dashoffset:0;transition:none}
+.i-shield-check:hover .doc-shield-check-2,.i-shield-check.hover .doc-shield-check-2{fill-opacity:0.16;transition:fill-opacity 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-shield-check:hover .doc-shield-check-3,.i-shield-check.hover .doc-shield-check-3{transform:translate(-0.68px,-0.65px) rotate(0deg) scale(1.2,1.2);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" data-part="shield" fill="currentColor" class="doc-shield-check-2" />
+    <path d="M15 19l2 2l4 -4" data-part="check" pathLength="1" class="doc-shield-check-1 doc-shield-check-3" />
+  </g>
+</svg>

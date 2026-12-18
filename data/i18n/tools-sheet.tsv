@@ -1,0 +1,37 @@
+Столбцы	Columns
+Полосы	Bars
+Линии	Lines
+Области	Areas
+Круговая	Pie
+Кольцо	Doughnut
+Точки	Scatter
+В этой диаграмме есть особые настройки: её можно двигать и удалять, но не менять	This chart has special settings: you can move and delete it, but not change it
+Данные	Data
+Ячейки из разных мест	Cells from different places
+Строки ↔ столбцы	Rows ↔ columns
+Первая строка — названия	First row has names
+Первый столбец — названия	First column has names
+Рядом	Side by side
+Друг на друге	Stacked
+Доли, %	Shares, %
+Снизу	Bottom
+Справа	Right
+Сверху	Top
+Легенда	Legend
+Подписать значения	Show values
+Выделите ячейки с числами, по ним построится диаграмма	Select cells with numbers to make a chart from them
+сложные диаграммы (станут картинками)	complex charts (will become pictures)
+Этот лист	This sheet
+Вся книга	Whole workbook
+Выделенные ячейки	Selected cells
+В книге ничего нет	The workbook is empty
+На этом листе ничего нет	This sheet is empty
+Закрепить первую строку	Freeze the first row
+Закрепить первый столбец	Freeze the first column
+Закрепить всё выше %s	Freeze everything above %s
+Закрепить всё левее %s	Freeze everything left of %s
+Закрепить всё выше и левее %s	Freeze everything above and left of %s
+Открепить	Unfreeze
+Изменить диаграмму	Edit chart
+Построить диаграмму	Make a chart
+Диаграмма %d	Chart %d

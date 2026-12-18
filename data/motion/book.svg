@@ -1,0 +1,26 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-book" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-book-1{0%{opacity:0}14%{opacity:1}86%{opacity:1}100%{opacity:0}}
+.doc-book-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-book-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-2px) rotate(0deg) scale(0.035,1.1)}100%{transform:translate(0px,0px) rotate(0deg) scale(-1,1)}}
+.doc-book-2{transform-origin:12px 6px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-book-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-book-2{transition:opacity 150ms ease-out,transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-book:hover .doc-book-1,.i-book.hover .doc-book-1{animation:doc-book-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-book:hover .doc-book-2,.i-book.hover .doc-book-2{animation:doc-book-2 220ms linear 0ms both;transform:translate(0px,0px) rotate(0deg) scale(-1,1);transition:none}
+.i-book:hover .doc-book-3,.i-book.hover .doc-book-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 88ms,stroke-dashoffset 132ms cubic-bezier(.36,.02,.4,1) 88ms}
+.i-book:hover .doc-book-2,.i-book.hover .doc-book-2{animation:doc-book-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-book-2 220ms linear 0ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" data-part="bot" />
+    <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" data-part="top" />
+    <path d="M3 6l0 13" data-part="le" />
+    <path d="M12 6l0 13" data-part="spine" />
+    <path d="M21 6l0 13" data-part="re" />
+    <path d="M12 6Q16 3 21 6V19Q16 16 12 19Z" stroke-width="1.8" data-part="detail6" class="doc-book-1 doc-book-2" />
+    <path d="M6 5.5v7l1.6 -1.6L9 12.5v-7" stroke-width="1.45" data-part="detail7" pathLength="1" class="doc-book-3" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-player-play" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-player-play-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-player-play-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-player-play-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-player-play-2{transition:transform 150ms cubic-bezier(.3,0,.25,1),fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-player-play:hover .doc-player-play-1,.i-player-play.hover .doc-player-play-1{transform:translate(2px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-player-play:hover .doc-player-play-2,.i-player-play.hover .doc-player-play-2{fill-opacity:0.8;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-player-play:hover .doc-player-play-3,.i-player-play.hover .doc-player-play-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 55ms,stroke-dashoffset 145ms cubic-bezier(.36,.02,.4,1) 55ms}
+.i-player-play:hover .doc-player-play-2,.i-player-play.hover .doc-player-play-2{transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms,fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 4v16l13 -8l-13 -8" data-part="p0" class="doc-player-play-1 doc-player-play-2" fill="currentColor" />
+    <path d="M5 7v10" stroke-width="1.7" data-part="detail2" pathLength="1" class="doc-player-play-3" />
+  </g>
+</svg>

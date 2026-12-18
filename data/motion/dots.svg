@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-dots" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-dots-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-dots-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-dots-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-dots-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-dots-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(0px,-3px) rotate(0deg) scale(1,1)}67%{transform:translate(0px,0.5px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-dots-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-dots:hover .doc-dots-1,.i-dots.hover .doc-dots-1{animation:doc-dots-1 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-dots:hover .doc-dots-2,.i-dots.hover .doc-dots-2{animation:doc-dots-2 198ms cubic-bezier(.34,.06,.27,1) 42ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-dots:hover .doc-dots-3,.i-dots.hover .doc-dots-3{animation:doc-dots-3 156ms cubic-bezier(.34,.06,.27,1) 84ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d1" class="doc-dots-1" />
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d2" class="doc-dots-2" />
+    <path d="M18 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d3" class="doc-dots-3" />
+  </g>
+</svg>

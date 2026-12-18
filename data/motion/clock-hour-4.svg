@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-clock-hour-4" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-clock-hour-4-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-clock-hour-4-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-clock-hour-4-3{0%{stroke-width:2}50%{stroke-width:2.45}100%{stroke-width:2}}
+.doc-clock-hour-4-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-clock-hour-4:hover .doc-clock-hour-4-1,.i-clock-hour-4.hover .doc-clock-hour-4-1{transform:translate(0px,0px) rotate(90deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-clock-hour-4:hover .doc-clock-hour-4-2,.i-clock-hour-4.hover .doc-clock-hour-4-2{transform:translate(0px,0px) rotate(7.5deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-clock-hour-4:hover .doc-clock-hour-4-3,.i-clock-hour-4.hover .doc-clock-hour-4-3{animation:doc-clock-hour-4-3 155ms cubic-bezier(.34,.06,.27,1) 85ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" data-part="face" class="doc-clock-hour-4-3" />
+    <path d="M12 12l3 2" data-part="hour" class="doc-clock-hour-4-2" />
+    <path d="M12 7v5" data-part="minute" class="doc-clock-hour-4-1" />
+  </g>
+</svg>

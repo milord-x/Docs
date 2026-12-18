@@ -1,0 +1,33 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-device-desktop" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-device-desktop-1{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-device-desktop-1{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-device-desktop-2{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-device-desktop-2{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-device-desktop-3{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-device-desktop-3{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-device-desktop-4{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-device-desktop-4{opacity:0;transition:opacity 150ms ease-out}
+.doc-device-desktop-5{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-device-desktop-2{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+.doc-device-desktop-4{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-device-desktop:hover .doc-device-desktop-1,.i-device-desktop.hover .doc-device-desktop-1{animation:doc-device-desktop-1 128ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-device-desktop:hover .doc-device-desktop-2,.i-device-desktop.hover .doc-device-desktop-2{animation:doc-device-desktop-2 128ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:1;transition:none}
+.i-device-desktop:hover .doc-device-desktop-3,.i-device-desktop.hover .doc-device-desktop-3{animation:doc-device-desktop-3 100ms cubic-bezier(.25,.05,.36,1) 117ms both;stroke-dashoffset:0;transition:none}
+.i-device-desktop:hover .doc-device-desktop-4,.i-device-desktop.hover .doc-device-desktop-4{animation:doc-device-desktop-4 100ms cubic-bezier(.32,.06,.34,1) 117ms both;opacity:1;transition:none}
+.i-device-desktop:hover .doc-device-desktop-5,.i-device-desktop.hover .doc-device-desktop-5{fill-opacity:0.1;transition:fill-opacity 240ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-device-desktop:hover .doc-device-desktop-2,.i-device-desktop.hover .doc-device-desktop-2{animation:doc-device-desktop-1 128ms cubic-bezier(.25,.05,.36,1) 0ms both,doc-device-desktop-2 128ms cubic-bezier(.32,.06,.34,1) 0ms both}
+.i-device-desktop:hover .doc-device-desktop-4,.i-device-desktop.hover .doc-device-desktop-4{animation:doc-device-desktop-3 100ms cubic-bezier(.25,.05,.36,1) 117ms both,doc-device-desktop-4 100ms cubic-bezier(.32,.06,.34,1) 117ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" data-part="screen" fill="currentColor" class="doc-device-desktop-5" />
+    <path d="M7 20h10" data-part="foot" />
+    <path d="M9 16v4" data-part="leg" />
+    <path d="M15 16v4" data-part="leg2" />
+    <path d="M7 8l2.5 2L7 12" stroke-width="1.8" data-part="detail5" pathLength="1" class="doc-device-desktop-1 doc-device-desktop-2" />
+    <path d="M12 12h4" stroke-width="1.7" data-part="detail6" pathLength="1" class="doc-device-desktop-3 doc-device-desktop-4" />
+  </g>
+</svg>

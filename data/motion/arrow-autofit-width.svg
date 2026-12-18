@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-arrow-autofit-width" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-arrow-autofit-width-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-autofit-width-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-autofit-width-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-autofit-width-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrow-autofit-width-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-arrow-autofit-width:hover .doc-arrow-autofit-width-1,.i-arrow-autofit-width.hover .doc-arrow-autofit-width-1{transform:translate(-1.6px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-autofit-width:hover .doc-arrow-autofit-width-2,.i-arrow-autofit-width.hover .doc-arrow-autofit-width-2{transform:translate(-1.6px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-autofit-width:hover .doc-arrow-autofit-width-3,.i-arrow-autofit-width.hover .doc-arrow-autofit-width-3{transform:translate(1.6px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-autofit-width:hover .doc-arrow-autofit-width-4,.i-arrow-autofit-width.hover .doc-arrow-autofit-width-4{transform:translate(1.6px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrow-autofit-width:hover .doc-arrow-autofit-width-5,.i-arrow-autofit-width.hover .doc-arrow-autofit-width-5{transform:translate(0px,0px) rotate(0deg) scale(1.18,1);transition:transform 175ms cubic-bezier(.28,.52,.28,1.16) 25ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 12v-6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6" data-part="frame" class="doc-arrow-autofit-width-5" />
+    <path d="M10 18h-7" data-part="ll" class="doc-arrow-autofit-width-2" />
+    <path d="M21 18h-7" data-part="rl" class="doc-arrow-autofit-width-4" />
+    <path d="M6 15l-3 3l3 3" data-part="lh" class="doc-arrow-autofit-width-1" />
+    <path d="M18 15l3 3l-3 3" data-part="rh" class="doc-arrow-autofit-width-3" />
+  </g>
+</svg>

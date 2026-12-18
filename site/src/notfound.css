@@ -1,0 +1,24 @@
+.nf-body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: var(--bg); overflow-x: hidden;
+  background-image: radial-gradient(var(--rule) 1px, transparent 1.2px); background-size: 24px 24px; background-position: 12px 12px; }
+.nf-bar { position: relative; z-index: 2; padding: 20px var(--gut); display: flex; align-items: center; justify-content: space-between; color: var(--ink); }
+.nf-bar .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 19px; }
+.nf { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  padding: 8px var(--gut) 40px; }
+.nf > :not(.nf-air) { position: relative; z-index: 1; }
+.nf-air { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+.nf-art { width: min(720px, 100%); display: flex; justify-content: center; margin-bottom: 28px; }
+.nf-art canvas { display: block; }
+.nf-kicker { margin: 0 0 12px; font-size: 16px; color: var(--ink-3); letter-spacing: .02em; }
+.nf-title { margin: 0 0 16px; font-size: clamp(32px, 5vw, 56px); line-height: 1.05; color: var(--ink); }
+.nf-text { margin: 0 0 32px; max-width: 34em; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+.nf-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.btn-line { background: var(--bg); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn-line:hover { background: var(--bg-2); }
+.nf-ground { position: relative; z-index: 1; display: flex; justify-content: center; border-top: 2px solid var(--rule); height: 2px; margin-top: 108px; }
+.nf-ground canvas { position: absolute; bottom: 2px; image-rendering: pixelated; image-rendering: crisp-edges; cursor: pointer; max-width: 100vw; }
+.nf-ground::after { content: ""; display: block; height: 40px; }
+.nf-kicker, .nf-title, .nf-text, .nf-actions { animation: nf-up .6s cubic-bezier(.2, .9, .3, 1.2) both; }
+.nf-kicker { animation-delay: 1.05s; } .nf-title { animation-delay: 1.15s; } .nf-text { animation-delay: 1.25s; } .nf-actions { animation-delay: 1.35s; }
+@keyframes nf-up { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .nf-kicker, .nf-title, .nf-text, .nf-actions { animation: none; } }
+@media (max-height: 760px) { .nf-art { margin-bottom: 16px; } .nf-text { margin-bottom: 24px; } }

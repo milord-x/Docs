@@ -1,0 +1,23 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-bold" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-bold-1{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-bold-2{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-bold-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-bold-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-bold-3{transition:stroke-width 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-bold-4{transition:stroke-width 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-bold:hover .doc-bold-1,.i-bold.hover .doc-bold-1{stroke-width:3.65;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-bold:hover .doc-bold-2,.i-bold.hover .doc-bold-2{stroke-width:3.65;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-bold:hover .doc-bold-3,.i-bold.hover .doc-bold-3{transform:translate(0px,0px) rotate(0deg) scale(1.1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-bold:hover .doc-bold-4,.i-bold.hover .doc-bold-4{transform:translate(0px,0px) rotate(0deg) scale(1.1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-bold:hover .doc-bold-3,.i-bold.hover .doc-bold-3{transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms,transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-bold:hover .doc-bold-4,.i-bold.hover .doc-bold-4{transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms,transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 5h6a3.5 3.5 0 0 1 0 7h-6l0 -7" data-part="p0" class="doc-bold-1 doc-bold-3" />
+    <path d="M13 12h1a3.5 3.5 0 0 1 0 7h-7v-7" data-part="p1" class="doc-bold-2 doc-bold-4" />
+  </g>
+</svg>

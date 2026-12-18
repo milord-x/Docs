@@ -1,0 +1,3 @@
+option('sheet', type: 'boolean', value: true, description: 'Spreadsheet module')
+option('word', type: 'boolean', value: true, description: 'Word processor module')
+option('slides', type: 'boolean', value: true, description: 'Presentation module')

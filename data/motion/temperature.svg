@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-temperature" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-temperature-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-temperature-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-temperature-3{transform-origin:12px 17px;transform:scale(0);opacity:0;transition:all 125ms}
+@media (prefers-reduced-motion:no-preference){
+.i-temperature:hover .doc-temperature-1,.i-temperature.hover .doc-temperature-1{transform:translate(0px,-3px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-temperature:hover .doc-temperature-2,.i-temperature.hover .doc-temperature-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 0ms,stroke-dashoffset 200ms cubic-bezier(.36,.02,.4,1) 0ms}
+.i-temperature:hover .doc-temperature-3,.i-temperature.hover .doc-temperature-3{transform:scale(1);opacity:1;transition:transform 200ms cubic-bezier(.2,.8,.25,1.25) 0ms,opacity 80ms 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M10 13.5a4 4 0 1 0 4 0v-8.5a2 2 0 0 0 -4 0v8.5" data-part="tube" />
+    <path d="M10 9l4 0" data-part="level" class="doc-temperature-1" />
+    <path d="M12 17V6" stroke-width="1.5" data-part="detail3" pathLength="1" class="doc-temperature-2" />
+    <path d="M12 17h.01" stroke-width="4" data-part="detail4" class="doc-temperature-3" />
+  </g>
+</svg>

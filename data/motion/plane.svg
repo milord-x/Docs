@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-plane" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-plane-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plane-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-plane:hover .doc-plane-1,.i-plane.hover .doc-plane-1{transform:translate(1px,-1px) rotate(-13deg) scale(0.88,0.88);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-plane:hover .doc-plane-2,.i-plane.hover .doc-plane-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 58ms,stroke-dashoffset 142ms cubic-bezier(.36,.02,.4,1) 58ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z" data-part="p0" class="doc-plane-1" />
+    <path d="M2 14h3M2 17h5" stroke-width="1.35" data-part="detail2" pathLength="1" class="doc-plane-2" />
+  </g>
+</svg>

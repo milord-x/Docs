@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-player-stop" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-player-stop-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.72,0.72)}100%{transform:translate(0px,0px) rotate(0deg) scale(0.9,0.9)}}
+.doc-player-stop-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-player-stop-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-player-stop-2{transition:transform 140ms ease-out,fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-player-stop:hover .doc-player-stop-1,.i-player-stop.hover .doc-player-stop-1{animation:doc-player-stop-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(0.9,0.9);transition:none}
+.i-player-stop:hover .doc-player-stop-2,.i-player-stop.hover .doc-player-stop-2{fill-opacity:0.87;transition:fill-opacity 165ms cubic-bezier(.28,.52,.28,1) 35ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 7a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -10" data-part="p0" class="doc-player-stop-1 doc-player-stop-2" fill="currentColor" />
+  </g>
+</svg>

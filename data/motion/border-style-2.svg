@@ -1,0 +1,63 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-border-style-2" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-border-style-2-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-style-2-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-style-2-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-border-style-2-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-border-style-2-3{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-style-2-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-style-2-4{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-border-style-2-4{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-border-style-2-5{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-style-2-5{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-style-2-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-border-style-2-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-border-style-2-7{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-border-style-2-7{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-border-style-2-8{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-border-style-2-8{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-border-style-2-9{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-style-2-9{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-border-style-2-10{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-style-2-10{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-border-style-2-11{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-style-2-11{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-border-style-2-12{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-style-2-12{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-border-style-2-13{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-style-2-13{stroke-width:2;transition:stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-border-style-2:hover .doc-border-style-2-1,.i-border-style-2.hover .doc-border-style-2-1{animation:doc-border-style-2-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-2,.i-border-style-2.hover .doc-border-style-2-2{animation:doc-border-style-2-2 260ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-3,.i-border-style-2.hover .doc-border-style-2-3{animation:doc-border-style-2-3 220ms cubic-bezier(.32,.06,.34,1) 40ms both;opacity:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-4,.i-border-style-2.hover .doc-border-style-2-4{animation:doc-border-style-2-4 220ms cubic-bezier(.25,.05,.36,1) 40ms both;stroke-dashoffset:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-5,.i-border-style-2.hover .doc-border-style-2-5{animation:doc-border-style-2-5 220ms cubic-bezier(.32,.06,.34,1) 40ms both;opacity:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-6,.i-border-style-2.hover .doc-border-style-2-6{animation:doc-border-style-2-6 220ms cubic-bezier(.25,.05,.36,1) 40ms both;stroke-dashoffset:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-7,.i-border-style-2.hover .doc-border-style-2-7{animation:doc-border-style-2-7 220ms cubic-bezier(.32,.06,.34,1) 40ms both;opacity:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-8,.i-border-style-2.hover .doc-border-style-2-8{animation:doc-border-style-2-8 220ms cubic-bezier(.25,.05,.36,1) 40ms both;stroke-dashoffset:0;transition:none}
+.i-border-style-2:hover .doc-border-style-2-9,.i-border-style-2.hover .doc-border-style-2-9{animation:doc-border-style-2-9 220ms cubic-bezier(.34,.06,.27,1) 40ms both;stroke-width:2;transition:none}
+.i-border-style-2:hover .doc-border-style-2-10,.i-border-style-2.hover .doc-border-style-2-10{animation:doc-border-style-2-10 195ms cubic-bezier(.34,.06,.27,1) 65ms both;stroke-width:2;transition:none}
+.i-border-style-2:hover .doc-border-style-2-11,.i-border-style-2.hover .doc-border-style-2-11{animation:doc-border-style-2-11 170ms cubic-bezier(.34,.06,.27,1) 90ms both;stroke-width:2;transition:none}
+.i-border-style-2:hover .doc-border-style-2-12,.i-border-style-2.hover .doc-border-style-2-12{animation:doc-border-style-2-12 145ms cubic-bezier(.34,.06,.27,1) 115ms both;stroke-width:2;transition:none}
+.i-border-style-2:hover .doc-border-style-2-13,.i-border-style-2.hover .doc-border-style-2-13{animation:doc-border-style-2-13 120ms cubic-bezier(.34,.06,.27,1) 140ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 18v.01" data-part="d1" class="doc-border-style-2-9" />
+    <path d="M8 18v.01" data-part="d2" class="doc-border-style-2-10" />
+    <path d="M12 18v.01" data-part="d3" class="doc-border-style-2-11" />
+    <path d="M16 18v.01" data-part="d4" class="doc-border-style-2-12" />
+    <path d="M20 18v.01" data-part="d5" class="doc-border-style-2-13" />
+    <g data-part="dash">
+      <path d="M18 12h2" stroke-width="2" data-part="guide10" class="doc-border-style-2-3" />
+      <path d="M18 12h2" data-part="seg9" pathLength="1" class="doc-border-style-2-4" />
+      <path d="M11 12h2" stroke-width="2" data-part="guide12" class="doc-border-style-2-5" />
+      <path d="M11 12h2" data-part="seg11" pathLength="1" class="doc-border-style-2-6" />
+      <path d="M4 12h2" stroke-width="2" data-part="guide14" class="doc-border-style-2-7" />
+      <path d="M4 12h2" data-part="seg13" pathLength="1" class="doc-border-style-2-8" />
+    </g>
+    <path d="M4 6h16" stroke-width="2" data-part="guide8" class="doc-border-style-2-1" />
+    <path d="M4 6h16" data-part="solid" pathLength="1" class="doc-border-style-2-2" />
+  </g>
+</svg>

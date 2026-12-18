@@ -1,0 +1,49 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-background" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-background-1{0%{opacity:0.32}74%{opacity:0.32}100%{opacity:0}}
+.doc-background-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-background-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-background-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-background-3{0%{opacity:0.32}74%{opacity:0.32}100%{opacity:0}}
+.doc-background-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-background-4{0%{stroke-dashoffset:-1.08}100%{stroke-dashoffset:0}}
+.doc-background-4{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-background-5{0%{opacity:0.32}74%{opacity:0.32}100%{opacity:0}}
+.doc-background-5{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-background-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-background-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-background-7{0%{opacity:0.32}74%{opacity:0.32}100%{opacity:0}}
+.doc-background-7{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-background-8{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-background-8{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-background-9{0%{opacity:0.32}74%{opacity:0.32}100%{opacity:0}}
+.doc-background-9{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-background-10{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-background-10{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-background:hover .doc-background-1,.i-background.hover .doc-background-1{animation:doc-background-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-background:hover .doc-background-2,.i-background.hover .doc-background-2{animation:doc-background-2 260ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-background:hover .doc-background-3,.i-background.hover .doc-background-3{animation:doc-background-3 230ms cubic-bezier(.32,.06,.34,1) 30ms both;opacity:0;transition:none}
+.i-background:hover .doc-background-4,.i-background.hover .doc-background-4{animation:doc-background-4 230ms cubic-bezier(.25,.05,.36,1) 30ms both;stroke-dashoffset:0;transition:none}
+.i-background:hover .doc-background-5,.i-background.hover .doc-background-5{animation:doc-background-5 200ms cubic-bezier(.32,.06,.34,1) 60ms both;opacity:0;transition:none}
+.i-background:hover .doc-background-6,.i-background.hover .doc-background-6{animation:doc-background-6 200ms cubic-bezier(.25,.05,.36,1) 60ms both;stroke-dashoffset:0;transition:none}
+.i-background:hover .doc-background-7,.i-background.hover .doc-background-7{animation:doc-background-7 170ms cubic-bezier(.32,.06,.34,1) 90ms both;opacity:0;transition:none}
+.i-background:hover .doc-background-8,.i-background.hover .doc-background-8{animation:doc-background-8 170ms cubic-bezier(.25,.05,.36,1) 90ms both;stroke-dashoffset:0;transition:none}
+.i-background:hover .doc-background-9,.i-background.hover .doc-background-9{animation:doc-background-9 140ms cubic-bezier(.32,.06,.34,1) 120ms both;opacity:0;transition:none}
+.i-background:hover .doc-background-10,.i-background.hover .doc-background-10{animation:doc-background-10 140ms cubic-bezier(.25,.05,.36,1) 120ms both;stroke-dashoffset:0;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 8l4 -4" stroke-width="2" data-part="guide6" class="doc-background-1" />
+    <path d="M4 8l4 -4" data-part="h1" pathLength="1" class="doc-background-2" />
+    <path d="M14 4l-10 10" stroke-width="2" data-part="guide7" class="doc-background-3" />
+    <path d="M14 4l-10 10" data-part="h2" pathLength="1" class="doc-background-4" />
+    <path d="M4 20l16 -16" stroke-width="2" data-part="guide8" class="doc-background-5" />
+    <path d="M4 20l16 -16" data-part="h3" pathLength="1" class="doc-background-6" />
+    <path d="M20 10l-10 10" stroke-width="2" data-part="guide9" class="doc-background-7" />
+    <path d="M20 10l-10 10" data-part="h4" pathLength="1" class="doc-background-8" />
+    <path d="M20 16l-4 4" stroke-width="2" data-part="guide10" class="doc-background-9" />
+    <path d="M20 16l-4 4" data-part="h5" pathLength="1" class="doc-background-10" />
+  </g>
+</svg>

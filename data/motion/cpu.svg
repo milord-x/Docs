@@ -1,0 +1,45 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-cpu" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-cpu-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.44,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cpu-1{transform-origin:5px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-cpu-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.44)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cpu-2{transform-origin:12px 5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-cpu-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.44,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cpu-3{transform-origin:19px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-cpu-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.44)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-cpu-4{transform-origin:12px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-cpu-5{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-cpu-6{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.68,0.68)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.08,1.08)}}
+.doc-cpu-6{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-cpu-6{transition:fill-opacity 150ms ease-out,transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-cpu:hover .doc-cpu-1,.i-cpu.hover .doc-cpu-1{animation:doc-cpu-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cpu:hover .doc-cpu-2,.i-cpu.hover .doc-cpu-2{animation:doc-cpu-2 206ms cubic-bezier(.34,.06,.27,1) 14ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cpu:hover .doc-cpu-3,.i-cpu.hover .doc-cpu-3{animation:doc-cpu-3 192ms cubic-bezier(.34,.06,.27,1) 28ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cpu:hover .doc-cpu-4,.i-cpu.hover .doc-cpu-4{animation:doc-cpu-4 178ms cubic-bezier(.34,.06,.27,1) 42ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-cpu:hover .doc-cpu-5,.i-cpu.hover .doc-cpu-5{fill-opacity:0.72;transition:fill-opacity 186ms cubic-bezier(.28,.52,.28,1) 34ms}
+.i-cpu:hover .doc-cpu-6,.i-cpu.hover .doc-cpu-6{animation:doc-cpu-6 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1.08,1.08);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12" data-part="chip" />
+    <path d="M9 9h6v6h-6l0 -6" data-part="core" fill="currentColor" class="doc-cpu-5 doc-cpu-6" />
+    <g data-part="pl" class="doc-cpu-1">
+      <path d="M3 10h2" />
+      <path d="M3 14h2" />
+    </g>
+    <g data-part="pt" class="doc-cpu-2">
+      <path d="M10 3v2" />
+      <path d="M14 3v2" />
+    </g>
+    <g data-part="pr" class="doc-cpu-3">
+      <path d="M21 10h-2" />
+      <path d="M21 14h-2" />
+    </g>
+    <g data-part="pb" class="doc-cpu-4">
+      <path d="M14 21v-2" />
+      <path d="M10 21v-2" />
+    </g>
+  </g>
+</svg>

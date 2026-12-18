@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-signature" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-signature-1{0%{opacity:0.14}74%{opacity:0.14}100%{opacity:0}}
+.doc-signature-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-signature-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-signature-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-signature-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-signature:hover .doc-signature-1,.i-signature.hover .doc-signature-1{animation:doc-signature-1 240ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-signature:hover .doc-signature-2,.i-signature.hover .doc-signature-2{animation:doc-signature-2 240ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-signature:hover .doc-signature-3,.i-signature.hover .doc-signature-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 115ms,stroke-dashoffset 125ms cubic-bezier(.36,.02,.4,1) 115ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 17c3.333 -3.333 5 -6 5 -8c0 -3 -1 -3 -2 -3s-2.032 1.085 -2 3c.034 2.048 1.658 4.877 2.5 6c1.5 2 2.5 2.5 3.5 1l2 -3c.333 2.667 1.333 4 3 4c.53 0 2.639 -2 3 -2c.517 0 1.517 .667 3 2" stroke-width="2" data-part="guide2" class="doc-signature-1" />
+    <path d="M3 17c3.333 -3.333 5 -6 5 -8c0 -3 -1 -3 -2 -3s-2.032 1.085 -2 3c.034 2.048 1.658 4.877 2.5 6c1.5 2 2.5 2.5 3.5 1l2 -3c.333 2.667 1.333 4 3 4c.53 0 2.639 -2 3 -2c.517 0 1.517 .667 3 2" data-part="p0" pathLength="1" class="doc-signature-2" />
+    <path d="M5 21l15 -2" stroke-width="1.5" data-part="detail3" pathLength="1" class="doc-signature-3" />
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Docs</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f1ede4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101115" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/docs-pixel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <script vite-ignore src="/theme.js"></script>
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="/src/notfound.css">
+</head>
+<body class="nf-body">
+  <header class="nf-bar">
+    <a class="brand" href="/" translate="no"><img src="/logo.svg" alt="" width="28" height="28"><span>Docs</span></a>
+    <button class="font-pick" type="button" data-font-pick aria-pressed="false" aria-label="Pixel or regular font" title="Pixel or regular font"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 10 3 L 14 3 L 15.17 6 L 15.17 6 L 21 21 L 17.1 21 L 15.15 16 L 8.85 16 L 6.9 21 L 3 21 L 8.833 6 L 8.833 6 Z M 12 6.9 L 12 6.9 L 14.25 12.8 L 9.75 12.8 Z"/></svg></button>
+  </header>
+
+  <main class="nf" id="main">
+    <canvas class="nf-air" id="nf-air" aria-hidden="true"></canvas>
+    <div class="nf-art" id="nf-art" role="img" aria-label="404"><canvas id="nf-digits"></canvas></div>
+    <p class="nf-kicker px">error 404</p>
+    <h1 class="nf-title px">This page got lost.</h1>
+    <p class="nf-text">Leafy has looked through every sheet in the pile, and it is not there. The link may have a typo, or the page has moved.</p>
+    <div class="nf-actions">
+      <a class="btn btn-solid btn-big" href="/">Back to the start</a>
+      <a class="btn btn-line btn-big" href="/#download">Download Docs</a>
+    </div>
+  </main>
+
+  <div class="nf-ground" aria-hidden="true">
+    <canvas id="nf-leafy"></canvas>
+  </div>
+
+  <script type="module" src="/src/notfound.js"></script>
+</body>
+</html>

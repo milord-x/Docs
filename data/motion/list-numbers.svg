@@ -1,0 +1,26 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-list-numbers" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-list-numbers-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}37%{transform:translate(0px,-1.6px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-list-numbers-1{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-list-numbers-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-list-numbers-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}37%{transform:translate(0px,-1.6px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-list-numbers-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-list-numbers-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-list-numbers-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-list-numbers:hover .doc-list-numbers-1,.i-list-numbers.hover .doc-list-numbers-1{animation:doc-list-numbers-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-list-numbers:hover .doc-list-numbers-2,.i-list-numbers.hover .doc-list-numbers-2{transform:translate(0px,0px) rotate(0deg) scale(1.0,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-list-numbers:hover .doc-list-numbers-3,.i-list-numbers.hover .doc-list-numbers-3{animation:doc-list-numbers-3 201ms cubic-bezier(.32,.06,.34,1) 59ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-list-numbers:hover .doc-list-numbers-4,.i-list-numbers.hover .doc-list-numbers-4{transform:translate(0px,0px) rotate(0deg) scale(0.865,1);transition:transform 201ms cubic-bezier(.28,.52,.28,1.16) 59ms}
+.i-list-numbers:hover .doc-list-numbers-5,.i-list-numbers.hover .doc-list-numbers-5{transform:translate(0px,0px) rotate(0deg) scale(0.73,1);transition:transform 142ms cubic-bezier(.28,.52,.28,1.16) 118ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M11 6h9" data-part="l1" class="doc-list-numbers-2" />
+    <path d="M11 12h9" data-part="l2" class="doc-list-numbers-4" />
+    <path d="M12 18h8" data-part="l3" class="doc-list-numbers-5" />
+    <path d="M4 16a2 2 0 1 1 4 0c0 .591 -.5 1 -1 1.5l-3 2.5h4" data-part="n2" class="doc-list-numbers-3" />
+    <path d="M6 10v-6l-2 2" data-part="n1" class="doc-list-numbers-1" />
+  </g>
+</svg>

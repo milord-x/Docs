@@ -1,0 +1,2201 @@
+@months	Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık
+@months-of	Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık
+@mon	Oca|Şub|Mar|Nis|May|Haz|Tem|Ağu|Eyl|Eki|Kas|Ara
+@days	Pazar|Pazartesi|Salı|Çarşamba|Perşembe|Cuma|Cumartesi
+@day	Paz|Pzt|Sal|Çar|Per|Cum|Cmt
+Ответ оборван: достигнут предел длины. Его можно увеличить в настройках сервиса.	Yanıt yarıda kesildi: uzunluk sınırına ulaşıldı. Hizmet ayarlarından artırabilirsiniz.
+Модель ничего не ответила. Попробуйте спросить иначе или выберите другую модель.	Model hiçbir şey yanıtlamadı. Başka türlü sormayı deneyin veya başka bir model seçin.
+Сначала подключите ИИ и выберите модель	Önce bir YZ bağlayın ve model seçin
+Слишком много шагов подряд, остановился. Уточните задачу.	Art arda çok fazla adım atıldı, durduruldu. Görevi biraz daha belirtin.
+Не получилось	Olmadı
+Модель повторяет одно и то же действие, остановился.	Model aynı adımı tekrarlıyor, durduruldu.
+Смотрю руководство	Kılavuz okunuyor
+Показываю кнопку	Düğme gösteriliyor
+Создаю документ	Belge oluşturuluyor
+Читаю документ	Belge okunuyor
+Ищу «%s»	“%s” aranıyor
+Показываю место	Yer gösteriliyor
+Готовлю правку	Düzenleme hazırlanıyor
+Это место уже не найти: документ изменился	Bu yer artık yok: belge değişti
+Подумал	Düşünüldü
+Думал %d с	%d sn düşünüldü
+Думаю…	Düşünüyor…
+не вышло	başarısız
+Изменения в документе	Belgedeki değişiklikler
+Ещё %d	%d tane daha
+Отменено	Geri alındı
+Документ уже менялся после этой правки. Используйте Ctrl+Z.	Belge bu düzenlemeden sonra değişti. Ctrl+Z kullanın.
+Применено	Uygulandı
+Отклонено	Reddedildi
+Отклонить	Reddet
+Ещё раз	Yeniden dene
+Текст открытых документов будет уходить по домашней сети на %s. Подключайте только свой сервер.	Açık belgelerin metni ev ağınız üzerinden %s adresine gidecek. Yalnızca kendi sunucunuzu bağlayın.
+Текст открытых документов будет уходить через интернет на %s. Владелец сервера сможет его прочитать. Не отправляйте так секретные файлы.	Açık belgelerin metni internet üzerinden %s adresine gidecek. Sunucunun sahibi bunu okuyabilecek. Gizli dosyaları bu yolla göndermeyin.
+Разрешить	İzin ver
+Отправлять документы этому сервису?	Belgeler bu hizmete gönderilsin mi?
+Найти модель	Model bul
+Настройки ИИ	YZ ayarları
+Подключите свой ИИ	YZ'nizi bağlayın
+Спросите о документе, попросите что-то найти или изменить	Belgeyi sorun ya da bir şey bulmasını veya değiştirmesini isteyin
+Спросите, как что-то сделать в Docs, или попросите создать документ	Docs'ta bir şeyin nasıl yapılacağını sorun veya yeni bir belge isteyin
+Ollama, LM Studio и другие программы на этом компьютере работают без интернета. Ещё можно подключить свой сервер или сервис с ключом.	Bu bilgisayardaki Ollama, LM Studio ve diğer programlar internetsiz çalışır. Kendi sunucunuzu veya anahtarlı bir hizmeti de bağlayabilirsiniz.
+Подключить	Bağla
+Какие главные выводы из этой таблицы?	Bu tablodaki ana bulgular neler?
+Добавь строку с итогами	Toplamlar satırı ekle
+Найди ошибки и странные значения	Hataları ve garip değerleri bul
+О чём эта презентация?	Bu sunum ne hakkında?
+Сделай заголовки короче и ярче	Başlıkları kısalt ve güçlendir
+Напиши, что говорить на каждом слайде	Her slaytta ne söyleneceğini yaz
+Перескажи документ коротко	Belgeyi kısaca özetle
+Где говорится о сроках и деньгах?	Süreler ve para nerede geçiyor?
+Найди и исправь ошибки в тексте	Metindeki hataları bul ve düzelt
+Объясни эту страницу простыми словами	Bu sayfayı basit sözcüklerle açıkla
+Создай таблицу расходов на месяц	Aylık giderler tablosu oluştur
+Что умеет Docs?	Docs neler yapabilir?
+Как выделить текст маркером в PDF?	PDF'de metin nasıl vurgulanır?
+Подключить ИИ	YZ bağla
+Выбрать модель	Model seçin
+Спросите что-нибудь	Her şeyi sorun
+Сервис не принял ключ	Hizmet anahtarı kabul etmedi
+На счёте сервиса закончились средства	Hizmet hesabındaki bakiye bitti
+Адрес или модель не найдены	Adres veya model bulunamadı
+Запрос слишком большой для этой модели	İstek bu model için çok büyük
+Слишком много запросов, подождите немного	Çok fazla istek, biraz bekleyin
+Сервер перенаправляет на другой адрес. Укажите конечный адрес.	Sunucu başka bir adrese yönlendiriyor. Son adresi girin.
+Сервер сообщил об ошибке	Sunucu hata bildirdi
+Сервер не принял запрос	Sunucu isteği kabul etmedi
+Остановлено	Durduruldu
+Не удалось проверить сертификат сервера	Sunucu sertifikası doğrulanamadı
+%s не отвечает. Запущен ли сервер?	%s yanıt vermiyor. Sunucu çalışıyor mu?
+Адрес не найден. Проверьте его и подключение к сети.	Adres bulunamadı. Adresi ve ağ bağlantınızı kontrol edin.
+Сервер слишком долго не отвечает	Sunucu çok geç yanıt veriyor
+Нет связи с сервером: %s	Sunucuyla bağlantı yok: %s
+Сервис отказался отвечать (%s)	Hizmet yanıt vermeyi reddetti (%s)
+Сервер прислал пустой ответ	Sunucu boş yanıt gönderdi
+Связь оборвалась, ответ получен не полностью	Bağlantı koptu, yanıt eksik
+Ответ сервера слишком большой	Sunucunun yanıtı çok büyük
+Неверный адрес сервера	Geçersiz sunucu adresi
+Сервер отвечает, но в нём нет ни одной модели	Sunucu yanıt veriyor ama model yok
+По этому адресу отвечает не ИИ-сервис	Bu adreste yanıt veren şey bir YZ hizmeti değil
+Мой сервер	Sunucum
+Ключ не найден в хранилище паролей. Введите его заново.	Anahtar parola deposunda yok. Yeniden girin.
+На устройстве	Bu cihazda
+Своя сеть	Kendi ağım
+Интернет	İnternet
+ИИ-сервер	YZ sunucusu
+Ищу программы с ИИ…	YZ programları aranıyor…
+Всё найденное уже подключено	Bulunan her şey zaten bağlı
+Запущенных программ не видно	Çalışan program bulunamadı
+Docs узнаёт Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All и другие. В LM Studio и Jan нужно включить локальный сервер.	Docs; Ollama, LM Studio, llama.cpp, Jan, KoboldCpp, vLLM, LocalAI, GPT4All ve diğerlerini tanır. LM Studio ve Jan'da yerel sunucu açık olmalıdır.
+Искать снова	Yeniden ara
+ИИ-помощник	YZ asistanı
+Docs не содержит своего ИИ. Подключите тот, что уже работает у вас: он будет искать по документам, объяснять и править их.	Docs'un kendi YZ'si yoktur. Zaten kullandığınızı bağlayın: belgelerinizde arama yapar, onları açıklar ve düzenler.
+Подключено	Bağlandı
+модель не выбрана	model seçilmedi
+На этом устройстве	Bu cihazda
+Так безопаснее всего: документы не покидают компьютер.	En güvenli yol: belgeler bilgisayardan çıkmaz.
+Через интернет или по сети	İnternet veya ağ üzerinden
+Подключить по API	API ile bağla
+Текст документов уходит на чужой сервер и может утечь	Belge metni başkasının sunucusuna gider ve sızabilir
+Добавить	Ekle
+Поведение	Davranış
+Спрашивать перед правкой	Düzenlemeden önce sor
+Показывать, что изменится, и ждать вашего согласия	Nelerin değişeceğini göster ve onayınızı bekle
+Помнить чаты	Sohbetleri hatırla
+Хранится только на этом устройстве, не дольше 30 дней	Yalnızca bu cihazda, en fazla 30 gün saklanır
+Не вижу здесь адреса сервера или ключа	Burada sunucu adresi ya da anahtar görmüyorum
+Файл с настройками	Ayar dosyası
+Другой адрес	Başka adres
+Вставьте что есть	Elinizdekini yapıştırın
+Дальше	İleri
+Адрес, ключ, строки из .env или команда curl	Adres, anahtar, .env satırları veya bir curl komutu
+Из файла	Dosyadan
+Docs сам найдёт адрес, ключ и модель и узнает сервис	Docs adresi, anahtarı ve modeli bulur, hizmeti tanır
+Своя программа или домашний сервер	Kendi programım veya ev sunucusu
+Сервисы в интернете получают текст ваших документов. Данные могут утечь.	İnternetteki hizmetler belgelerinizin metnini alır. Veriler sızabilir.
+Ключ пойдёт по открытому соединению, его могут перехватить. Используйте адрес с https.	Anahtar açık bir bağlantıdan gidecek ve ele geçirilebilir. https adresi kullanın.
+Текст документов будет уходить на этот сервер. Данные могут утечь.	Belge metni bu sunucuya gidecek. Veriler sızabilir.
+Эта модель работает не на вашем компьютере, а в облаке её владельца.	Bu model bilgisayarınızda değil, sahibinin bulutunda çalışır.
+Данные идут по домашней сети без шифрования. Подключайте только свой сервер.	Veriler ev ağınızdan şifrelenmeden geçer. Yalnızca kendi sunucunuzu bağlayın.
+Ключ сохранён в хранилище паролей	Anahtar parola deposunda saklanıyor
+Работает. Найдено: %d %s	Çalışıyor. Bulundu: %d %s
+Сервер найден. Ему нужен ключ.	Sunucu bulundu. Anahtar gerekiyor.
+Введите ключ, чтобы проверить связь	Bağlantıyı denetlemek için anahtarı girin
+Проверяю связь…	Bağlantı denetleniyor…
+Подключено. Помощник открывается листком в верхней панели или Alt+A.	Bağlandı. Asistanı üst çubuktaki küçük kâğıtla veya Alt+A ile açın.
+Отключить	Bağlantıyı kes
+Отключить «%s»?	“%s” bağlantısı kesilsin mi?
+Адрес, настройки и ключ будут удалены из Docs. Сам сервис не изменится.	Adres, ayarlar ve anahtar Docs'tan silinecek. Hizmetin kendisi değişmez.
+Свой сервер	Kendi sunucum
+Адрес	Adres
+Обычно не нужен	Genellikle gerekmez
+Вставьте ключ	Anahtarı yapıştırın
+Получить ключ	Anahtar al
+Ключ	Anahtar
+Выберите из списка или впишите	Listeden seçin veya yazın
+Список	Liste
+Модель	Model
+Доверять серверу	Bu sunucuya güven
+Проверить связь	Bağlantıyı denetle
+Подробные настройки	Ayrıntılı ayarlar
+Ответы	Yanıtlar
+Авто	Otomatik
+Точнее	Kesin
+Обычно	Normal
+Свободнее	Serbest
+Характер	Karakter
+Температура модели	Modelin sıcaklığı
+Выкл.	Kapalı
+Вкл.	Açık
+Размышления	Akıl yürütme
+Медленнее, но лучше на сложных вопросах	Daha yavaş ama zor sorularda daha iyi
+Память на разговор	Konuşma belleği
+Сколько текста помещается за раз. Больше нужно для длинных документов.	Aynı anda ne kadar metin sığar. Uzun belgeler için daha fazlası gerekir.
+Длина ответа	Yanıt uzunluğu
+Предел в токенах	Belirteç cinsinden sınır
+Ваши пожелания	İstekleriniz
+Например: отвечай коротко, обращайся на «ты»	Örneğin: kısa yanıt ver, basit sözcükler kullan
+Соединение	Bağlantı
+Название	Ad
+Протокол	Protokol
+Docs определяет его сам	Docs bunu kendisi algılar
+Родные	Yerel
+Текстом	Metin olarak
+Вызов инструментов	Araç çağrıları
+Как модель ищет и правит. «Текстом» подходит простым моделям.	Modelin nasıl arayıp düzenlediği. “Metin olarak” basit modellere uygundur.
+1 мин	1 dk
+3 мин	3 dk
+10 мин	10 dk
+30 мин	30 dk
+Ждать ответа	Yanıt bekleme
+Большие модели долго загружаются	Büyük modellerin yüklenmesi uzun sürer
+Заголовок для ключа	Anahtar başlığı
+Если сервер ждёт ключ не в обычном месте	Sunucu anahtarı olağandışı bir yerde bekliyorsa
+Дополнительные заголовки	Ek başlıklar
+По одному в строке, «Имя: значение». Секреты сюда не пишите.	Her satıra bir tane, “Ad: değer”. Buraya gizli bilgi yazmayın.
+Выделить маркером	Vurgulama
+Подчеркнуть	Altını çizme
+Зачеркнуть	Üstünü çizme
+Повернуть страницу	Sayfayı döndür
+Основное	Genel
+Внешний вид	Görünüm
+Документы	Belgeler
+Открытие файлов	Dosya açma
+Приватность	Gizlilik
+Меню, подсказки и ответы программы	Programın menüleri, ipuçları ve yanıtları
+Главная	Ana ekran
+Последний документ	Son belge
+При запуске	Açılışta
+Что показать, если файл не выбран	Dosya seçilmediğinde ne gösterilsin
+Заставка при запуске	Açılış ekranı
+Короткая анимация логотипа, она не задерживает открытие	Kısa bir logo animasyonu, açılışı geciktirmez
+Сохранение	Kaydetme
+5 мин	5 dk
+Автосохранение	Otomatik kaydet
+Только для уже сохранённых файлов и только без потери данных	Yalnızca kaydedilmiş dosyalar için ve yalnızca hiçbir şey kaybolmayacaksa
+Копия оригинала	Orijinalin kopyası
+Перед первой записью Docs откладывает исходный файл и хранит его 30 дней	İlk yazmadan önce Docs orijinal dosyayı ayırır ve 30 gün saklar
+Отложенные оригиналы	Kaydedilen orijinaller
+Если правка не удалась, исходный файл лежит здесь	Bir düzenleme ters giderse orijinal dosya burada
+Открыть папку	Klasörü aç
+Оформление относится к программе. Документы сохраняют свой вид и свои шрифты.	Bu, programın görünümüdür. Belgeler kendi görünümlerini ve yazı tiplerini korur.
+Размер интерфейса	Arayüz boyutu
+Текст меню, панелей и настроек	Menü, panel ve ayar metinleri
+Анимации	Animasyonlar
+Плавная прокрутка, движение иконок и появление текста	Yumuşak kaydırma, hareket eden simgeler ve beliren metin
+Строка состояния	Durum çubuğu
+Размер файла, слова и выделение внизу окна	Pencerenin altında dosya boyutu, sözcükler ve seçim
+Чтение в темноте	Karanlıkta okuma
+Книги	Kitaplar
+Все страницы	Tüm sayfalar
+Тёмные страницы	Koyu sayfalar
+Светлый текст на чёрном для книг, PDF и DjVu. Файл не меняется.	Kitaplar, PDF ve DjVu için siyah üzerine açık metin. Dosya değişmez.
+Открытие	Açma
+Просмотра	Görüntüleme
+Правки	Düzenleme
+Открывать для	Şunun için aç
+PDF и книги всегда открываются для просмотра	PDF dosyaları ve kitaplar her zaman görüntüleme için açılır
+Продолжать с места	Kaldığım yerden devam et
+Возвращаться на страницу, где вы остановились	Kaldığınız sayfaya dönün
+Боковая панель	Yan panel
+Сразу показывать страницы, слайды и оглавление	Sayfaları, slaytları ve içindekileri hemen göster
+PDF и книги	PDF ve kitaplar
+Удобный	Rahat
+По ширине	Genişliğe sığdır
+Страница	Sayfa
+Начальный масштаб	Başlangıç yakınlaştırması
+Таблицы	Hesap tabloları
+Презентации	Sunumlar
+PDF и страницы	PDF ve sayfalar
+Комиксы	Çizgi romanlar
+Письма и блокноты	Posta ve defterler
+Веб-страницы	Web sayfaları
+Сначала установите Docs в систему	Önce Docs'u sisteme kurun
+Нет другой программы для этих файлов	Bu dosyalar için başka program yok
+Какие файлы система открывает в Docs двойным щелчком	Sistemin çift tıklamayla Docs'ta açacağı dosyalar
+Включить для всех документов	Tüm belgeler için aç
+Удалить эти данные?	Bu veriler silinsin mi?
+Сами документы останутся на месте.	Belgelerin kendisi yerinde kalır.
+Удалено	Silindi
+Docs не собирает статистику. Документ покидает программу только тогда, когда вы спрашиваете подключённого вами ИИ.	Docs istatistik toplamaz. Belge programdan yalnızca bağladığınız bir YZ'ye sorduğunuzda çıkar.
+Память программы	Programın belleği
+Недавние документы	Son belgeler
+Список и превью на главной	Ana ekrandaki liste ve önizlemeler
+История чатов с ИИ	YZ sohbet geçmişi
+Спрашивать перед открытием ссылок	Bağlantıları açmadan önce sor
+Показывать адрес, прежде чем открыть его в браузере	Tarayıcıda açılmadan önce adresi göster
+Что сохранено на этом устройстве	Bu cihazda saklanır
+Превью документов	Belge önizlemeleri
+Места в книгах и PDF	Kitaplarda ve PDF'de yerler
+Чаты с ИИ	YZ sohbetleri
+Копии оригиналов	Orijinal kopyaları
+Файл	Dosya
+Правка	Düzen
+Жирный	Kalın
+Курсив	İtalik
+Вид	Görünüm
+Открыть или закрыть чат	Sohbeti aç veya kapat
+Отправить	Gönder
+Новая строка	Yeni satır
+Остановить ответ	Yanıtı durdur
+Программа	Program
+Работают в любой раскладке клавиатуры	Her klavye düzeninde çalışırlar
+Окно и элементы управления	Pencere ve denetimler
+Текст и рисование	Metin ve çizim
+Векторные рисунки	Vektör resimler
+Чтение офисных форматов	Ofis biçimlerini okuma
+Связь с ИИ и хранение ключей	YZ bağlantısı ve anahtar saklama
+Иконки	Simgeler
+Логотипы ИИ-сервисов	YZ hizmetlerinin logoları
+Документы, таблицы, презентации и книги в одном тихом окне	Belgeler, tablolar, sunumlar ve kitaplar tek sakin pencerede
+Форматы	Biçimler
+Из чего сделано	Şunlarla yapıldı
+Docs распространяется по лицензии AGPL-3.0: программу можно свободно использовать, изучать и менять. Логотипы сервисов принадлежат их владельцам.	Docs, AGPL-3.0 lisansıyla sunulur: özgürce kullanabilir, inceleyebilir ve değiştirebilirsiniz. Hizmet logoları sahiplerine aittir.
+Скопировать сведения о системе	Sistem bilgilerini kopyala
+Автосохранение не удалось	Otomatik kaydetme başarısız oldu
+Комикс	Çizgi roman
+Веб-страница	Web sayfası
+Пусто	Boş
+Такую ссылку Docs не открывает	Docs bu tür bağlantıları açmaz
+Письмо	Posta
+Блокнот Jupyter	Jupyter defteri
+Без темы	Konu yok
+От	Kimden
+Кому	Kime
+Копия	Bilgi
+Вложения	Ekler
+Это не блокнот Jupyter	Bu bir Jupyter defteri değil
+[рисунок]	[resim]
+Открыть ссылку?	Bağlantı açılsın mı?
+ничего не найдено	hiçbir şey bulunamadı
+Ключ действует, пока Docs открыт: хранилища паролей нет	Anahtar Docs açıkken çalışır: parola deposu yok
+Описания фигур и стилей таблиц	Şekil ve tablo stili tanımları
+Запрещено	Reddedildi
+Разрешено до конца чата	Sohbet bitene kadar izin verildi
+Разрешено	İzin verildi
+Всегда	Her zaman
+Запретить	Reddet
+%s запустится на этом компьютере в папке проекта и сможет читать её файлы. Текст документа и файлов уйдёт на сервер модели, которую вы там выбрали. Не отправляйте так секретные файлы.	%s bu bilgisayarda proje klasöründe başlayacak ve dosyalarını okuyabilecek. Belgenin ve dosyaların metni orada seçtiğiniz modelin sunucusuna gider. Gizli dosyaları bu yolla göndermeyin.
+Агент	Ajan
+Усилие	Çaba
+Сначала войдите в %s: выполните в терминале команду «%s».	Önce %s oturumu açın: terminalde “%s” komutunu çalıştırın.
+%s неожиданно завершился: %.300s	%s beklenmedik biçimde sonlandı: %.300s
+%s неожиданно завершился	%s beklenmedik biçimde sonlandı
+%s хочет выполнить команду	%s bir komut çalıştırmak istiyor
+%s хочет изменить файлы	%s dosyaları değiştirmek istiyor
+%s хочет выйти в интернет	%s interneti kullanmak istiyor
+%s хочет прочитать файлы	%s dosyaları okumak istiyor
+%s хочет использовать инструмент	%s bir araç kullanmak istiyor
+Читает файлы	Dosyalar okunuyor
+Правит файлы	Dosyalar düzenleniyor
+Удаляет файлы	Dosyalar siliniyor
+Переносит файлы	Dosyalar taşınıyor
+Ищет в проекте	Projede aranıyor
+Выполняет команду	Komut çalıştırılıyor
+Смотрит в интернете	Web'de bakılıyor
+Обдумывает	Düşünülüyor
+Использует инструмент	Araç kullanılıyor
+По умолчанию	Varsayılan
+%s просит больше прав	%s daha fazla yetki istiyor
+Модель отказалась отвечать на это.	Model buna yanıt vermeyi reddetti.
+Ответ оборван: достигнут предел длины.	Yanıt yarıda kesildi: uzunluk sınırına ulaşıldı.
+%s не отвечает	%s yanıt vermiyor
+Программа «%s» не найдена на этом компьютере	“%s” programı bu bilgisayarda bulunamadı
+Этой модели больше нет бесплатно (HTTP 404). Docs не переключается на платную: выберите другую модель с «:free».	Bu model artık ücretsiz değil (HTTP 404). Docs ücretliye geçmez: sonu “:free” ile biten başka bir model seçin.
+Своя программа	Programım
+Программы с агентами	Ajanlı programlar
+Установлен на этом компьютере	Bu bilgisayarda kurulu
+Другая программа	Başka program
+opencode, Codex, Claude Code и другие: сеанс откроется в корне проекта, а общаться вы будете здесь	opencode, Codex, Claude Code ve diğerleri: oturum projenin kök klasöründe açılır, onunla burada konuşursunuz
+Запускаются у вас, но текст отправляют на сервер своей модели.	Bilgisayarınızda çalışırlar ama metni kendi modellerinin sunucusuna gönderirler.
+Программа сможет без спроса менять файлы проекта и выполнять команды. Текст документов уйдёт на сервер выбранной в ней модели.	Program, sormadan proje dosyalarını değiştirebilecek ve komut çalıştırabilecek. Belge metni, içinde seçilen modelin sunucusuna gider.
+Программа работает на этом компьютере, но текст документов отправляет на сервер выбранной в ней модели.	Program bu bilgisayarda çalışır ama belge metnini içinde seçilen modelin sunucusuna gönderir.
+Готово к работе: %s	Hazır: %s
+Запускаю и спрашиваю, что она умеет…	Başlatılıp neler yapabildiği soruluyor…
+Как в программе	Programdaki gibi
+Кем программа работает: сборка, план или ваши агенты	Çalıştığı rol: derleme, planlama veya kendi ajanlarınız
+Больше усилий, лучше ответ и дольше ждать	Daha fazla çaba daha iyi yanıt ve daha uzun bekleme demektir
+Только читает файлы проекта. Команды и изменения запрещены.	Yalnızca proje dosyalarını okur. Komutlar ve değişiklikler yasaktır.
+Читает сама, остальное спрашивает в чате.	Kendisi okur, gerisini sohbette sorar.
+Меняет файлы проекта и выполняет команды без вопросов.	Proje dosyalarını değiştirir ve sormadan komut çalıştırır.
+Корень проекта, в котором лежит документ	Belgenin bulunduğu projenin kök klasörü
+Рабочая папка	Çalışma klasörü
+Команда запуска	Başlatma komutu
+Подойдёт любая программа, которая понимает Agent Client Protocol (ACP)	Agent Client Protocol (ACP) konuşan her program olur
+Что ей можно	Neler yapabilir
+Читать	Okuma
+Спрашивать	Sorma
+Всё самой	Her şey
+Доступ к проекту	Projeye erişim
+Где открывать сеанс	Oturumun açılacağı yer
+Её другие подключения	Diğer bağlantıları
+Почта, мессенджеры, GitHub и всё, что к ней подключено. Документ с чужим текстом мог бы ими воспользоваться.	Posta, mesajlaşma uygulamaları, GitHub ve ona bağlı her şey. Başkasının metnini içeren bir belge bunları kullanabilir.
+Оставлять чаты в её истории	Sohbetleri kendi geçmişinde tut
+Иначе сеанс удаляется вместе с чатом	Aksi halde oturum sohbetle birlikte silinir
+Язык, запуск и сохранение	Dil, başlangıç ve kaydetme
+Как открываются файлы и с какого места	Dosyaların nasıl açıldığı ve okumanın nerede sürdüğü
+Что Docs помнит и что покидает компьютер	Docs'un neleri hatırladığı ve neyin bu bilgisayardan çıktığı
+Читаю документы папки: %d из %d	Klasör okunuyor: %d / %d
+Ищу в папке	Klasörde aranıyor
+Открываю «%s»	“%s” açılıyor
+Ищу в папке «%s»	Klasörde “%s” aranıyor
+Смотрю, что в папке	Klasöre göz atılıyor
+Читаю «%s»	“%s” okunuyor
+Этого документа больше нет на прежнем месте	Bu belge artık eski yerinde değil
+модели, с которой работает %s	%s'in kullandığı modelin
+Искать ответы в папке «%s»?	Yanıtlar “%s” klasöründe aransın mı?
+Файлы читает и просматривает сам Docs на этом компьютере. Но отрывки, из которых складывается ответ, уйдут на сервер %s. Если в папке есть секретные документы, выберите другую.	Docs bu bilgisayardaki dosyaları kendisi okur ve arar. Ancak yanıtın oluştuğu bölümler %s sunucusuna gider. Klasörde gizli belgeler varsa başka bir klasör seçin.
+Папка для поиска	Aranacak klasör
+Где искать ответы	Yanıtlar nerede aransın
+Только открытый документ	Yalnızca açık belge
+Без папки	Klasör yok
+Другая папка…	Başka klasör…
+Прочитано %d из %d	%d / %d okundu
+Привет, я Листик	Merhaba, ben Yaprakçık
+Спросите сразу обо всех документах папки «%s»	“%s” klasöründeki tüm belgeleri bir kerede sorun
+Найди ответ в папке документов	Belge klasöründe yanıt bul
+Какие документы здесь лежат и о чём они?	Burada hangi belgeler var ve ne hakkındalar?
+Где в этих документах говорится о сроках?	Bu belgelerde süreler nerede geçiyor?
+Собери все суммы из документов в одну таблицу	Belgelerdeki tüm tutarları tek tabloda topla
+Листик	Yaprakçık
+Листик складывается из пикселей. Открытие файла это не задерживает	Yaprakçık pikselden yapılmıştır. Bir dosyanın açılmasını asla geciktirmez
+Реакции Листика	Yaprakçık'ın tepkileri
+Выглядывает и радуется, когда документ сохранён	Dışarı bakar ve belge kaydedilince sevinir
+Тексты папок для поиска ИИ	YZ araması için klasör metinleri
+Чем помочь?	Nasıl yardımcı olabilirim?
+Помощник	Asistan
+Подключено. Помощник открывается звездой в верхней панели или Alt+A.	Bağlandı. Asistanı üst çubuktaki yıldızla veya Alt+A ile açın.
+ИИ в программе	Programda YZ
+Если выключить, из Docs исчезнут чат и все кнопки ИИ. Подключения сохранятся.	Kapalıyken sohbet ve tüm YZ düğmeleri Docs'tan kaybolur. Bağlantılarınız korunur.
+Косметика	Süsler
+Пиксельное оформление	Piksel sanatı
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий чёрный вид, а у ИИ будет звезда.	Ana ekrandaki ofis, Yaprakçık, açılış ekranı ve figürler. Kapatılırsa sade siyah görünüm kalır, YZ'ye yıldız verilir.
+Праздничное настроение	Bayram havası
+Docs не собирает статистику и никуда не отправляет документы.	Docs istatistik toplamaz ve belgelerinizi hiçbir yere göndermez.
+Перезапустить	Yeniden başlat
+Позже	Sonra
+Перезапустить Docs?	Docs yeniden başlatılsın mı?
+Изменение вступит в силу после перезапуска. Открытые документы откроются снова.	Değişiklik yeniden başlatmadan sonra geçerli olur. Açık belgeler yeniden açılır.
+Изменится при следующем запуске	Sonraki açılışta geçerli olur
+Тёмная	Koyu
+Полночь	Gece yarısı
+Кофе	Kahve
+Светлая	Açık
+Бумага	Kâğıt
+Лёд	Buz
+Контраст	Karşıtlık
+Всё меняется сразу. Документы при сохранении остаются прежними.	Her şey bir anda değişir. Kaydedilmiş belgeler olduğu gibi kalır.
+Тема	Tema
+Одна	Tek
+Как в системе	Sistem gibi
+День и ночь	Gündüz ve gece
+Когда менять	Ne zaman değişsin
+«Как в системе» и «День и ночь» берут одну светлую и одну тёмную тему: отметьте обе. Ночь наступает с заходом солнца.	“Sistem gibi” ve “Gündüz ve gece” bir açık ve bir koyu tema kullanır: ikisini de seçin. Gece gün batımında başlar.
+Акцент	Vurgu
+Кнопки, переключатели и выбранное	Düğmeler, anahtarlar ve seçili öğeler
+Размер и шрифт	Boyut ve yazı tipi
+Масштаб интерфейса	Arayüz ölçeği
+Кнопки, значки и текст вместе	Düğmeler, simgeler ve metin birlikte
+Размер текста	Metin boyutu
+Только надписи меню, панелей и настроек	Yalnızca menü, panel ve ayarlardaki sözcükler
+Шрифт интерфейса	Arayüz yazı tipi
+Показаны шрифты, где есть русские и английские буквы	Türkçe ve İngilizce harfleri olan yazı tiplerini listeler
+Плотно	Sıkı
+Просторно	Ferah
+Плотность	Yoğunluk
+Отступы вокруг кнопок и строк	Düğmelerin ve satırların çevresindeki boşluk
+Чтение	Okuma
+Белые	Beyaz
+Тёплые	Sıcak
+Сепия	Sepya
+Цвет страниц	Sayfa rengi
+Для PDF, DjVu и книг. Файл не меняется.	PDF, DjVu ve kitaplar için. Dosya değişmez.
+Светлый текст на тёмном для PDF, DjVu и книг. Файл не меняется.	PDF, DjVu ve kitaplar için koyu üzerine açık metin. Dosya değişmez.
+Шрифт заметок	Notların yazı tipi
+Markdown и простой текст	Markdown ve düz metin
+Шрифт кода	Kod yazı tipi
+Исходный текст и блоки кода	Kaynak metin ve kod blokları
+Размер текста заметок	Not metni boyutu
+Узкая	Dar
+Обычная	Normal
+Широкая	Geniş
+Во всё окно	Tüm pencere
+Расстояние между строками	Satır aralığı
+Ширина колонки	Sütun genişliği
+Окно	Pencere
+Вернуть	Geri yükle
+Исходный вид	İlk görünüm
+Найти шрифт	Yazı tipi bul
+Офис на главной, Листик, заставка и фигурки. Если выключить, останется строгий вид, а у ИИ будет звезда.	Ana ekrandaki ofis, Yaprakçık, açılış ekranı ve figürler. Kapatılırsa sade görünüm kalır, YZ'ye yıldız verilir.
+Погода и время за окном	Dışarıdaki hava ve saat
+Настоящая погода и свет вашего города. Раз в 15 минут Docs узнаёт погоду у Open-Meteo: передаётся только примерное место города.	Şehrinizin gerçek havası ve ışığı. Docs her 15 dakikada bir Open-Meteo'dan hava durumunu ister ve yalnızca şehrin yaklaşık konumunu gönderir.
+Город	Şehir
+По нему идут рассвет, закат и погода	Gün doğumu, gün batımı ve hava buna göre değişir
+Температура	Sıcaklık
+Маленькие цифры в углу окна	Pencerenin köşesinde küçük rakamlar
+По часовому поясу компьютера	Bu bilgisayarın saat diliminden
+Нет связи. Проверьте интернет и попробуйте ещё раз.	Bağlantı yok. İnterneti denetleyip yeniden deneyin.
+Такого города не нашлось. Проверьте, как он написан.	Böyle bir şehir bulunamadı. Yazımı denetleyin.
+Ищу…	Aranıyor…
+Название города	Şehir adı
+Какой город за окном?	Dışarıda hangi şehir var?
+Погода и города, по данным GeoNames	Hava durumu ve GeoNames'ten şehirler
+Для погоды за окном сервис Open-Meteo получает примерное место выбранного города, раз в 15 минут, пока открыта главная. Выключается в разделе «Внешний вид».	Dışarıdaki havayı göstermek için Open-Meteo hizmeti, ana ekran açıkken seçilen şehrin yaklaşık konumunu her 15 dakikada bir alır. Görünüm bölümünden kapatabilirsiniz.
+Нет	Kapalı
+Выбрать	Seç
+%.2f × %.2f дюйма	%.2f × %.2f inç
+24 часа	24 saatlik
+12 часов	12 saatlik
+По языку	Dile göre
+Миллиметры	Milimetre
+Дюймы	İnç
+Время	Saat
+20:41 или 8:41 PM	20:41 veya 8:41 PM
+В списке недавних, строке состояния и правках	Son kullanılanlar listesinde, durum çubuğunda ve değişiklik izlemede
+Размер страниц	Sayfa boyutu
+Для страниц не из ряда A3, A4, A5, Letter, Legal	A3, A4, A5, Letter ve Legal dışındaki sayfalar için
+Сколько показывать	Kaç tane gösterilsin
+Хеллоуин с 24 октября по 2 ноября и Новый год с 15 декабря по 14 января	24 Ekim - 2 Kasım arası Cadılar Bayramı, 15 Aralık - 14 Ocak arası Yılbaşı
+Жизнь за окном	Dışarıdaki yaşam
+Самолёты, воздушные шары, птицы на подоконнике, листопад и светлячки	Uçaklar, balonlar, pervazdaki kuşlar, düşen yapraklar ve ateş böcekleri
+Спокойный	Sakin
+Обычный	Normal
+Непоседа	Huzursuz
+Характер Листика	Yaprakçık'ın mizacı
+Как часто он находит себе занятие	Kendine ne sıklıkla iş bulduğu
+Сотни	Yüzler
+Тысячи	Binler
+Десятки тысяч	On binler
+Сотни тысяч	Yüz binler
+Миллионы	Milyonlar
+Десятки миллионов	On milyonlar
+Сотни миллионов	Yüz milyonlar
+Миллиарды	Milyarlar
+Триллионы	Trilyonlar
+В диаграмме нет области построения	Grafiğin çizim alanı yok
+Нет данных для диаграммы	Bu grafik için veri yok
+Увеличение	Artış
+Уменьшение	Azalış
+Итог	Toplam
+Повреждённая диаграмма	Hasarlı grafik
+Название оси	Eksen başlığı
+Ряд%d	Seri%d
+Линейная	Doğrusal
+Экспоненциальная	Üstel
+Логарифмическая	Logaritmik
+Степенная	Kuvvet
+Полиномиальная	Polinom
+Линейный фильтр	Hareketli ortalama
+Название диаграммы	Grafik başlığı
+январь	ocak
+февраль	şubat
+март	mart
+апрель	nisan
+май	mayıs
+июнь	haziran
+июль	temmuz
+август	ağustos
+сентябрь	eylül
+октябрь	ekim
+ноябрь	kasım
+декабрь	aralık
+января	Ocak
+февраля	Şubat
+марта	Mart
+апреля	Nisan
+мая	Mayıs
+июня	Haziran
+июля	Temmuz
+августа	Ağustos
+сентября	Eylül
+октября	Ekim
+ноября	Kasım
+декабря	Aralık
+янв	oca
+фев	şub
+мар	mar
+апр	nis
+июн	haz
+июл	tem
+авг	ağu
+сен	eyl
+окт	eki
+ноя	kas
+дек	ara
+воскресенье	pazar
+понедельник	pazartesi
+вторник	salı
+среда	çarşamba
+четверг	perşembe
+пятница	cuma
+суббота	cumartesi
+Вс	paz
+Пн	pzt
+Вт	sal
+Ср	çar
+Чт	per
+Пт	cum
+Сб	cmt
+Накопленный процент	Birikimli %
+Этот вид диаграммы не поддерживается	Bu grafik türü desteklenmiyor
+Названия регионов не найдены на карте	Bölge adları haritada bulunamadı
+Выделить	Seç
+Маркер	Fosforlu kalem
+Перо	Kalem
+Текст	Metin
+Ластик	Silgi
+Удалить	Sil
+Поворот	Döndürme
+Нельзя удалить единственную страницу	Tek sayfa silinemez
+Удалить страницу	Sayfayı sil
+Страница удалена	Sayfa silindi
+Здесь нет пометок	Burada ek açıklama yok
+Проведите по тексту	Metnin üzerinde sürükleyin
+Нельзя заменить файл	Dosya değiştirilemedi
+Ошибка записи PDF	PDF yazılamadı
+Тонкое	İnce
+Среднее	Orta
+Толстое	Kalın
+Повернуть	Döndür
+только что	az önce
+%d мин назад	%d dk önce
+сегодня, %s	bugün, %s
+вчера, %s	dün, %s
+Убрать из недавних	Son kullanılanlardan kaldır
+Документы, таблицы, презентации и книги	Belgeler, tablolar, sunumlar ve kitaplar
+Открыть файл	Dosya aç
+Создать	Oluştur
+Документ	Belge
+Таблица	Hesap tablosu
+Презентация	Sunum
+Заметка	Not
+Недавние	Son kullanılanlar
+Скопировано	Kopyalandı
+%.0f × %.0f мм	%.0f × %.0f mm
+Этот формат нельзя сохранить	Bu biçim kaydedilemez
+Страницы	Sayfalar
+Содержание	Ana hat
+Документ защищён паролем	Bu belge parolayla korunuyor
+%s  ·  ещё не сохранён	%s  ·  henüz kaydedilmedi
+Сохранить изменения в «%s»?	Değişiklikler “%s” dosyasına kaydedilsin mi?
+Сохранить	Kaydet
+Не сохранять	Kaydetme
+Отмена	İptal
+Если не сохранить, изменения будут потеряны.	Kaydetmezseniz değişiklikleriniz kaybolacak.
+Не удалось открыть «%s»	“%s” açılamadı
+Этот формат не поддерживается.	Bu biçim desteklenmiyor.
+Новый документ	Adsız belge
+Новая таблица	Adsız tablo
+Новая презентация	Adsız sunum
+Новая заметка	Adsız not
+Все документы	Tüm belgeler
+Все файлы	Tüm dosyalar
+Открыть документ	Belge aç
+Открыть	Aç
+Сохранить как	Farklı kaydet
+Сохранено	Kaydedildi
+Не удалось сохранить	Kaydedilemedi
+Не найдено	Sonuç yok
+Режим правки	Düzenleme modu
+Отменить	Geri al
+Повторить	Yinele
+Найти	Bul
+Следующее совпадение	Sonraki eşleşme
+Полный экран	Tam ekran
+Увеличить	Yakınlaştır
+Уменьшить	Uzaklaştır
+Реальный размер	Gerçek boyut
+По размеру окна	Pencereye sığdır
+Соседний файл	Önceki / sonraki dosya
+На главную	Ana ekran
+Закрыть окно	Pencereyi kapat
+Понятно	Anladım
+Горячие клавиши	Klavye kısayolları
+Версия %s	Sürüm %s
+Построено на GTK, MuPDF, DjVuLibre и Pango.\nЛицензия AGPL-3.0. Иконки — Tabler (MIT).	GTK, MuPDF, DjVuLibre ve Pango ile yapıldı.\nAGPL-3.0 lisansı. Simgeler: Tabler (MIT).
+Закрыть	Kapat
+О программе	Docs hakkında
+Настройки	Ayarlar
+Язык	Dil
+Готово	Bitti
+Открыть…	Aç…
+Сохранить как…	Farklı kaydet…
+Показать в папке	Klasörde göster
+Открыть в другой программе	Başka uygulamayla aç
+Найти в документе	Belgede bul
+Открыть другой файл	Başka dosya aç
+Отпустите, чтобы открыть	Açmak için bırakın
+Нет цвета	Renk yok
+Не удалось открыть архив: %s	Arşiv açılamadı: %s
+Файл повреждён или это не документ	Dosya hasarlı veya bir belge değil
+Ошибка записи: %s	Yazma hatası: %s
+Нельзя записать файл: %s	Dosya yazılamadı: %s
+Нельзя заменить файл %s	%s dosyası değiştirilemedi
+Для этого формата нужен LibreOffice	Bu biçim için LibreOffice gerekir
+Файл не найден	Dosya bulunamadı
+LibreOffice не смог преобразовать файл	LibreOffice dosyayı dönüştüremedi
+Б	B
+КБ	KB
+МБ	MB
+ГБ	GB
+ТБ	TB
+Файл DjVu повреждён	DjVu dosyası hasarlı
+Документ DjVu	DjVu belgesi
+В документе нет страниц	Belgede sayfa yok
+Ссылка	Bağlantı
+текст ссылки	bağlantı metni
+| Столбец 1 | Столбец 2 | Столбец 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n	| Sütun 1 | Sütun 2 | Sütun 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n
+Строка %d, столбец %d  ·  %s  ·  %s	Satır %d, sütun %d  ·  %s  ·  %s
+%d %s  ·  ≈ %d мин чтения	%d %s  ·  ≈ %d dk okuma
+Обычный текст	Normal metin
+Заголовок 1	Başlık 1
+Заголовок 2	Başlık 2
+Заголовок 3	Başlık 3
+Просмотр	Önizleme
+Перенос строк	Satır kaydır
+Моноширинный	Sabit aralıklı
+Файл слишком большой для текстового режима (%s)	Dosya metin modu için çok büyük (%s)
+Документ Markdown	Markdown belgesi
+Текстовый файл	Metin dosyası
+PDF документ	PDF belgesi
+Книга EPUB	EPUB kitabı
+Книга FB2	FB2 kitabı
+Книга MOBI	MOBI kitabı
+Документ XPS	XPS belgesi
+Комикс CBZ	CBZ çizgi romanı
+MuPDF не запустился	MuPDF başlatılamadı
+Файл повреждён или формат не распознан (%s)	Dosya hasarlı veya biçimi tanınmadı (%s)
+Часть оформления не сохранится	İçeriğin bir kısmı kaydedilmeyecek
+Пароль	Parola
+Пароль не подходит. Проверьте раскладку и Caps Lock.	Parola uymuyor. Klavye düzenini ve Caps Lock'u denetleyin.
+Проверяю пароль…	Parola denetleniyor…
+Без пароля документ не открыть.	Belge parolası olmadan açılamaz.
+Пароли не совпадают	Parolalar farklı
+Сменить	Değiştir
+Установить	Belirle
+Убрать пароль	Parolayı kaldır
+«%s» открывается только с паролем. Изменения начнут действовать после сохранения.	“%s” yalnızca parolayla açılır. Değişiklikler kaydettikten sonra geçerli olur.
+«%s» будет открываться только с паролем. Он начнёт действовать после сохранения.	“%s” yalnızca parolayla açılacak. Kaydettikten sonra geçerli olur.
+Защитить документ паролем	Belgeyi parolayla koru
+Новый пароль	Yeni parola
+Пароль ещё раз	Parolayı tekrarlayın
+Запишите пароль в надёжном месте. Если его забыть, документ не откроет никто: восстановить пароль нельзя.	Parolayı güvenli bir yere yazın. Unutulursa belgeyi kimse açamaz: parola kurtarılamaz.
+Пароль не подходит	Parola uymuyor
+Защищённый файл повреждён	Korumalı dosya hasarlı
+Такая защита не поддерживается: %s	Bu koruma desteklenmiyor: %s
+Файл слишком большой, чтобы защитить его паролем	Dosya parolayla korunamayacak kadar büyük
+Не удалось зашифровать файл	Dosya şifrelenemedi
+Не хватает памяти	Yeterli bellek yok
+«%s» защищён паролем	“%s” parolayla korunuyor
+У формата .%s нет защиты паролем: такой файл откроет любой.	.%s biçiminde parola koruması yoktur: böyle bir dosyayı herkes açabilir.
+Сохранить без пароля	Parolasız kaydet
+Сохранить без пароля?	Parolasız kaydedilsin mi?
+Пароль начнёт действовать после сохранения	Parola kaydettikten sonra geçerli olur
+Пароль исчезнет после сохранения	Parola kaydettikten sonra kalkar
+Пароль…	Parola…
+Ввести пароль	Parolayı girin
+Двоичная книга Excel	Excel ikili çalışma kitabı
+Не хватает памяти, чтобы открыть книгу	Çalışma kitabını açmak için yeterli bellek yok
+листы макросов (останутся значения)	makro sayfaları (değerleri kalır)
+сводные таблицы (останутся значения)	özet tablolar (değerleri kalır)
+спарклайны, срезы, элементы управления и подключения к данным	mini grafikler, dilimleyiciler, denetimler ve veri bağlantıları
+В файл .xlsx не попадут: %s. Исходная книга .xlsb останется как есть.	.xlsx dosyasında şunlar olmayacak: %s. Özgün .xlsb çalışma kitabı olduğu gibi kalır.
+Docs неожиданно закрылся	Docs beklenmedik biçimde kapandı
+«Дом» и «дом» станут разными словами	“Home” ve “home” farklı sözcükler olur
+«кот» не найдётся внутри «который»	“cat”, “category” içinde bulunmaz
+Белый экран	Beyaz ekran
+В новый файл	Yeni dosyaya
+В прошлый раз программа сломалась и закрылась. Можно работать дальше.	Program geçen sefer bozulup kapandı. Çalışmaya devam edebilirsiniz.
+В прошлый раз программа сломалась и закрылась. Он уже приходит в себя, можно работать дальше.	Program geçen sefer bozulup kapandı. O artık kendine geliyor, çalışmaya devam edebilirsiniz.
+Ведите по тексту	Metnin üzerinde sürükleyin
+Видео или звук	Video veya ses
+Включает панель с инструментами	Araç çubuğunu açar
+Вперёд	İleri
+Время с нуля	Zamanlayıcıyı yeniden başlat
+Все листы	Tüm sayfalar
+Выбор	Seçim
+Выделение цветом	Vurgu rengi
+Выйти из полного экрана	Tam ekrandan çık
+Выше	Yukarı
+Длинный текст займёт несколько строк ячейки	Uzun metin hücrenin birkaç satırını kaplar
+Закончить показ	Gösteriyi bitir
+Закрепить	Dondur
+Заливка	Dolgu
+Замена	Değiştirme
+Заметки крупнее	Daha büyük notlar
+Заметки мельче	Daha küçük notlar
+Заметки, время и следующий слайд	Notlar, süre ve sonraki slayt
+Зачёркнутый	Üstü çizili
+Изменения видны другим, их можно принять или отклонить	Diğerleri değişiklikleri görür, kabul edebilir veya reddedebilir
+Искать в папке	Klasörde ara
+Картинка	Resim
+Картинка, рисунок или имя	Bir resim, çizim veya adınız
+Код	Kod
+Копия слайда	Slaydı çoğalt
+Листик прочитает все документы рядом	Yaprakçık, bunun yanındaki tüm belgeleri okur
+Листик упал в обморок	Yaprakçık bayıldı
+Межстрочный интервал	Satır aralığı
+Меню	Menü
+Надпись	Metin
+Назад	Geri
+Название, клавиша и пара слов, когда курсор задержался на кнопке	Ad, tuş ve işaretçi düğmenin üzerindeyken birkaç sözcük
+Несохранённое цело: %d %s. Ждёт на главной.	Kaydedilmemiş çalışma güvende: %d %s. Ana ekranda bekliyor.
+Ниже	Aşağı
+Новый лист	Yeni sayfa
+Новый чат	Yeni sohbet
+Нумерованный список	Numaralı liste
+Обновить	Yenile
+Ответить ещё раз	Yeniden yanıtla
+Открыть в браузере	Tarayıcıda aç
+Отчёт никуда не отправлен. В нём нет документов, их имён и вашего текста.	Rapor hiçbir yere gönderilmedi. İçinde belge, dosya adı veya yazdığınız hiçbir şey yok.
+Отчёт скопирован	Rapor kopyalandı
+Перенос текста	Metni kaydır
+Переставить, повернуть, добавить, разделить	Sırala, döndür, ekle, böl
+Переходы и появление объектов	Geçişler ve nesnelerin belirmesi
+Печать, сохранение в PDF, пароль, настройки	Yazdırma, PDF olarak kaydetme, parola, ayarlar
+По левому краю	Sola hizala
+По правому краю	Sağa hizala
+По центру	Ortala
+Повернуть влево	Sola döndür
+Повернуть вправо	Sağa döndür
+Подсказки у кнопок	Düğme ipuçları
+Подчёркнутый	Altı çizili
+Показать введённое	Yazılanı göster
+Показывает только нужные строки	Yalnızca gereken satırları gösterir
+Поля формы	Form alanları
+Поменять экраны местами	Ekranları değiştir
+После этого скан можно искать и копировать	Bundan sonra taramada arama yapılabilir ve metin kopyalanabilir
+Посмотреть	Önizleme
+Предлагать правки	Değişiklik öner
+Предыдущий файл	Önceki dosya
+Прикрепить	Ekle
+Примечание внизу страницы	Sayfanın altında bir not
+Продолжить	Devam et
+Продолжить работу	Çalışmaya devam et
+Процессы, циклы, иерархии	Süreçler, döngüler, hiyerarşiler
+Прошлые чаты	Önceki sohbetler
+Разделитель	Ayırıcı
+Разделить	Böl
+Разрыв страницы	Sayfa sonu
+Раньше	Daha önce
+Распознать текст	Metni tanı
+Рисуйте прямо на странице	Doğrudan sayfaya çizin
+Скопировать отчёт	Raporu kopyala
+Скрыть	Gizle
+Следующий файл	Sonraki dosya
+Соседний документ в той же папке	Bu klasördeki komşu belge
+Список дел	Görev listesi
+Список с точками	Madde işaretli liste
+Страницы из другого PDF или картинки	Başka bir PDF'den sayfalar veya resimler
+Страницы, слайды и оглавление	Sayfalar, slaytlar ve içindekiler
+Строится по выделенным ячейкам	Seçili hücrelerden oluşturulur
+Текст останется, стиль станет обычным	Metin kalır, stil normal olur
+Только целые слова	Yalnızca tam sözcükler
+Убрать оформление	Biçimlendirmeyi temizle
+Увеличить отступ	Girintiyi artır
+Уменьшить отступ	Girintiyi azalt
+Учитывать регистр	Büyük/küçük harf eşleştir
+Фильтр	Filtre
+Фон слайда	Slayt arka planı
+Цитата	Alıntı
+Что внутри отчёта	Raporda neler var
+Шапка таблицы остаётся на месте при прокрутке	Kaydırırken tablonun başlığı yerinde kalır
+Щёлкните пометку, чтобы изменить её	Değiştirmek için işarete tıklayın
+Щёлкните там, где её оставить	Bırakmak istediğiniz yere tıklayın
+Щёлкните там, где нужен текст	Metnin olacağı yere tıklayın
+Язык программы	Programın dili
+Подпись	İmza
+Не открывать	Açma
+Всё равно открыть	Yine de aç
+Этот файл опасно открывать	Bu dosyayı açmak güvenli değil
+Docs проверил его отдельно от всего, и проверка сломалась. Так бывает у повреждённых файлов и у тех, что сделаны, чтобы навредить.	Docs onu her şeyden ayrı denetledi ve denetim başarısız oldu. Bu, hasarlı dosyalarda ve kötü amaçla hazırlanmış dosyalarda olur.
+Защита	Koruma
+Проверять незнакомые файлы	Tanımadığınız dosyaları denetle
+Новый файл сначала открывается отдельно: без сети и без доступа к вашим документам	Yeni dosya önce ayrı açılır: ağsız ve belgelerinize erişimsiz
+Файл слишком большой для формата ODS	Dosya ODS biçimi için çok büyük
+Не удалось разобрать исходный файл	Özgün dosya ayrıştırılamıyor
+Не удалось собрать файл ODS из исходного	ODS dosyası özgün dosyadan oluşturulamıyor
+цифровая подпись	dijital imza
+журнал изменений	değişiklik izleme
+диаграммы (станут картинками)	grafikler (resme dönüşür)
+оформление таблиц	tablo stilleri
+часть условий фильтра	bazı filtre koşulları
+Файл повреждён: в нём нет таблиц (content.xml)	Dosya hasarlı: içinde tablo yok (content.xml)
+Файл повреждён: не удалось прочитать таблицы	Dosya hasarlı: tabloları okunamıyor
+макросы	makrolar
+диаграммы	grafikler
+листы-диаграммы	grafik sayfaları
+сводные таблицы	özet tablolar
+элементы управления	form denetimleri
+вложенные объекты	gömülü nesneler
+часть фигур	bazı şekiller
+часть изображений	bazı resimler
+часть формул (останутся значения)	bazı formüller (değerleri kalır)
+ссылки на другие файлы	diğer dosyalara bağlantılar
+шкалы и значки условного форматирования	koşullu biçimlendirmenin renk ölçekleri ve simgeleri
+строки после 65536-й и столбцы после IV	65536'dan sonraki satırlar ve IV'ten sonraki sütunlar
+сценарии	senaryolar
+внешние запросы	dış sorgular
+представления листов	sayfa görünümleri
+часть проверок данных	bazı veri doğrulama kuralları
+Автоматический	Otomatik
+Число	Sayı
+Процент	Yüzde
+Валюта	Para birimi
+Дата	Tarih
+Другой	Diğer
+%s · Сумма: %s · Среднее: %s · Количество: %ld	%s · Toplam: %s · Ortalama: %s · Sayı: %ld
+%s · Количество: %ld	%s · Sayı: %ld
+Нельзя изменить часть массива	Dizinin bir kısmı değiştirilemez
+Значение не соответствует правилу проверки данных	Değer veri doğrulama kuralına uymuyor
+Вырезано	Kes
+Нельзя сортировать диапазон с объединёнными ячейками	Birleştirilmiş hücreler içeren aralık sıralanamaz
+Фильтр доступен в режиме редактирования	Filtreyi kullanmak için düzenlemeyi açın
+Место, на которое ведёт ссылка, не найдено	Bu bağlantının işaret ettiği yer bulunamadı
+Открыть файл по ссылке?	Bağlı dosya açılsın mı?
+Ссылка такого вида не открывается	Bu türdeki bağlantılar açılamaz
+Не удалось открыть ссылку	Bağlantı açılamadı
+Адрес ссылки	Bağlantı adresi
+Не удалось загрузить лист	Sayfa yüklenemedi
+Копировать	Kopyala
+Вырезать	Kes
+Вставить	Yapıştır
+Очистить	Temizle
+Открыть ссылку	Bağlantıyı aç
+Изменить ссылку	Bağlantıyı düzenle
+Вставить ссылку	Bağlantı ekle
+Создать фильтр	Filtre oluştur
+Убрать фильтр	Filtreyi kaldır
+Вставить строку выше	Yukarıya satır ekle
+Вставить столбец слева	Sola sütun ekle
+Удалить строку	Satırı sil
+Удалить столбец	Sütunu sil
+Сортировать А → Я	A'dan Z'ye sırala
+Сортировать Я → А	Z'den A'ya sırala
+Сортировать от А до Я	A'dan Z'ye sırala
+Сортировать от Я до А	Z'den A'ya sırala
+Сохранение в формат .%s не поддерживается — выберите .xlsx	.%s olarak kaydetme desteklenmiyor. .xlsx seçin
+Таблица Excel	Excel tablosu
+Таблица Excel 97–2003	Excel 97–2003 tablosu
+Таблица OpenDocument	OpenDocument hesap tablosu
+Таблица TSV	TSV tablosu
+Таблица CSV	CSV tablosu
+Диаграмма этого типа не поддерживается	Bu grafik türü desteklenmiyor
+Рисунок EMF/WMF	EMF/WMF resmi
+Рисунок	Resim
+Рисунок %d	Resim %d
+Без условия	Koşul yok
+Содержит	İçerir
+Не содержит	İçermez
+Начинается с	Şununla başlar
+Заканчивается на	Şununla biter
+Равно	Eşittir
+Не равно	Eşit değildir
+Больше	Büyüktür
+Больше или равно	Büyük veya eşittir
+Меньше	Küçüktür
+Меньше или равно	Küçük veya eşittir
+(Пустые)	(Boşlar)
+Показано %d из %d — уточните поиск	%d / %d gösteriliyor. Aramayı daraltın
+Значение	Değer
+Поиск значений	Değerlerde ara
+Выбрать все	Tümünü seç
+Сбросить	Temizle
+Применить	Uygula
+Столбец%u	Sütun%u
+Столбец%d	Sütun%d
+Лист1	Sayfa1
+Лист%u	Sayfa%u
+Не удалось открыть файл: %s	Dosya açılamadı: %s
+Это не файл Excel 97–2003 (повреждён или другой формат)	Bu bir Excel 97–2003 dosyası değil (hasarlı veya başka biçimde)
+Это не файл Excel 97–2003	Bu bir Excel 97–2003 dosyası değil
+В файле нет книги Excel	Dosyada Excel çalışma kitabı yok
+Не удалось прочитать книгу Excel	Excel çalışma kitabı okunamadı
+Файлы Excel 2.x–4.x не поддерживаются	Excel 2.x–4.x dosyaları desteklenmiyor
+Файл защищён паролем	Dosya parolayla korunuyor
+Ошибка записи файла	Dosya yazılamadı
+Лист «%s» не найден в файле	“%s” sayfası dosyada bulunamadı
+Это не таблица Excel или файл повреждён	Bu bir Excel tablosu değil veya dosya hasarlı
+Файл повреждён: не читается workbook.xml	Dosya hasarlı: workbook.xml okunamıyor
+В книге нет листов	Çalışma kitabında sayfa yok
+Этот формат не сохранил: %s	Bu biçimde korunmaz: %s
+рисунки внутри ячеек	hücrelerdeki resimler
+таблицы данных «что если» (останутся значения)	çözümleme veri tabloları (değerler korunur)
+связанные типы данных в ячейках	hücrelerdeki bağlı veri türleri
+жирный	kalın
+не жирный	kalın değil
+курсив	italik
+без курсива	italik değil
+подчёркнутый	altı çizili
+без подчёркивания	altı çizili değil
+зачёркнутый	üstü çizili
+без зачёркивания	üstü çizili değil
+перенос по словам	metni kaydır
+без переноса	kaydırma yok
+размер %g	boyut %g
+нет	yok
+цвет текста	metin rengi
+заливка	dolgu
+по левому краю	sola hizalı
+по центру	ortalı
+по правому краю	sağa hizalı
+по ширине	iki yana yaslı
+обычное выравнивание	varsayılan hizalama
+формат %s	biçim %s
+обычный	genel
+ширина по содержимому	genişlik içeriğe sığdırıldı
+ширина %g	genişlik %g
+новый лист	yeni sayfa
+сортировка: %s	sıralama: %s
+вставить строк: %d	satır ekle: %d
+вставить столбцов: %d	sütun ekle: %d
+удалить строк: %d	satır sil: %d
+удалить столбцов: %d	sütun sil: %d
+обычное оформление	varsayılan biçimlendirme
+… и ещё ячеек: %d	… ve %d hücre daha
+Линия	Çizgi
+Фигура	Şekil
+Фигура с текстом	Metin şekli
+Изображение	Görsel
+Изображения	Görseller
+Вставить изображение	Görsel ekle
+Вставить рисунок	Görsel ekle
+Не удалось открыть изображение	Görsel açılamadı
+Изменить текст	Metni düzenle
+Дублировать	Çoğalt
+На передний план	Öne getir
+На задний план	Arkaya gönder
+Вставить строку ниже	Aşağıya satır ekle
+Вставить столбец справа	Sağa sütun ekle
+Прямоугольник	Dikdörtgen
+Скруглённый прямоугольник	Yuvarlatılmış dikdörtgen
+Эллипс	Elips
+Треугольник	Üçgen
+Стрелка	Ok
+Новый слайд	Yeni slayt
+Переместить вверх	Yukarı taşı
+Переместить вниз	Aşağı taşı
+Удалить слайд	Slaydı sil
+ · %s %.0f × %.0f пт	 · %s %.0f × %.0f pt
+Слайд %d из %d · %s%s	Slayt %d / %d · %s%s
+Слайд %d из %d%s	Slayt %d / %d%s
+Заметки докладчика	Konuşmacı notları
+Нажмите, чтобы добавить заголовок	Başlık eklemek için tıklayın
+Нажмите, чтобы добавить подзаголовок	Alt başlık eklemek için tıklayın
+Нажмите, чтобы добавить текст	Metin eklemek için tıklayın
+Сохранять можно только в формате .pptx	Sunumlar yalnızca .pptx olarak kaydedilebilir
+Сохранение доступно только для .pptx	Kaydetme yalnızca .pptx dosyaları için kullanılabilir
+Презентация PowerPoint	PowerPoint sunumu
+Презентация OpenDocument	OpenDocument sunumu
+Презентация PowerPoint 97–2003	PowerPoint 97–2003 sunumu
+Это не презентация PowerPoint	Bu bir PowerPoint sunumu değil
+Презентация защищена паролем	Bu sunum parolayla korunuyor
+Старый формат .ppt: показаны текст, фигуры и рисунки без оформления. Установите LibreOffice для точного отображения.	Eski .ppt dosyası: metin, şekiller ve resimler tam biçimlendirme olmadan gösterilir. Doğru görünüm için LibreOffice kurun.
+Старый формат .ppt: показан только текст слайдов. Установите LibreOffice для точного отображения.	Eski .ppt dosyası: yalnızca slayt metni gösterilir. Doğru görünüm için LibreOffice kurun.
+Повреждённый слайд: %s	Hasarlı slayt: %s
+Повреждённый пакет презентации	Sunum dosyası hasarlı
+Файл повреждён или не является презентацией OpenDocument%s%s	Dosya hasarlı veya bir OpenDocument sunumu değil%s%s
+Файл не является презентацией OpenDocument	Bu bir OpenDocument sunumu değil
+В презентации нет слайдов	Bu sunumda slayt yok
+Таблица на слайде	Tablo
+Диаграмма	Grafik
+Группа	Grup
+%g пт	%g pt
+%+g пт	%+g pt
+цвет %s	renk %s
+шрифт %s	yazı tipi %s
+сверху	üst
+посередине	orta
+снизу	alt
+нумерованный список	numaralı liste
+маркированный список	madde işaretli liste
+без маркеров	madde işareti yok
+уровень %d	düzey %d
+контур	ana hat
+новый слайд	yeni slayt
+копия	kopya
+копия слайда	slayt kopyası
+слайд	slayt
+место %d: %s	konum %d: %s
+место %d	konum %d
+новая строка	yeni satır
+таблица %d × %d	tablo %d × %d
+Нажмите, чтобы добавить заметки	Not eklemek için tıklayın
+У этого слайда нет заметок	Bu slaytta not yok
+Не удалось вставить объект	Nesne yapıştırılamadı
+Списки	Listeler
+Процессы	Süreçler
+Циклы	Döngüler
+Иерархия	Hiyerarşi
+Связи и доли	İlişkiler ve parçalar
+Блоки	Bloklar
+Список с заголовками	Başlıklı liste
+Колонки	Sütunlar
+Строки	Satırlar
+Процесс	Süreç
+Шевроны	Şeritler
+Шаги сверху вниз	Aşağı adımlar
+Длинный процесс	Uzun süreç
+Путь к цели	Hedefe giden yol
+Лента времени	Zaman çizelgesi
+Цикл	Döngü
+Центр и лучи	Merkez ve kollar
+Оргструктура	Organizasyon şeması
+Дерево	Ağaç
+Уровни	Katmanlar
+Пересечение	Venn
+Круг в круге	İç içe daireler
+Матрица	Matris
+Пирамида	Piramit
+Воронка	Huni
+Акцент 1	Vurgu 1
+Акцент 2	Vurgu 2
+Акцент 3	Vurgu 3
+Акцент 4	Vurgu 4
+Акцент 5	Vurgu 5
+Акцент 6	Vurgu 6
+Разноцветная	Renkli
+Переход цветов	Karışım
+Оттенки	Tonlar
+Контур	Ana hat
+В этом виде столько элементов не помещается	Bu düzen bu kadar öğeyi alamaz
+Идея	Fikir
+План	Plan
+Проект	Proje
+Запуск	Lansman
+Клиенты	Müşteriler
+Команда	Ekip
+Рынок	Pazar
+Бюджет	Bütçe
+Не удалось вставить схему	Diyagram eklenemedi
+Добавить после	Sonrasına ekle
+Добавить перед	Öncesine ekle
+Добавить уровнем выше	Üstüne ekle
+Добавить уровнем ниже	Altına ekle
+Добавить помощника	Yardımcı ekle
+Удалить элемент	Öğeyi sil
+Сбросить оформление	Biçimlendirmeyi sıfırla
+Преобразовать в фигуры	Şekillere dönüştür
+Цвета	Renkler
+Текст схемы	Diyagram metni
+Схема	Diyagram
+Макет	Düzen
+Появление	Belirme
+Проявление	Soldurma
+Вылет снизу	Alttan uçarak gelme
+Открытие слева	Soldan silme
+Увеличение из точки	Yakınlaştırma
+Пульсация	Nabız
+Рост	Büyüme
+Вращение	Dönme
+Исчезновение	Kaybolma
+Угасание	Solarak kaybolma
+Вылет вниз	Aşağı uçarak çıkma
+Сжатие в точку	Uzaklaştırma
+Воспроизвести	Oynat
+Вылет	Uçarak gelme
+Жалюзи	Jaluzi
+Шахматы	Dama tahtası
+Круг	Daire
+Ромб	Elmas
+Растворение	Çözülme
+Плюс	Artı
+Случайные полосы	Rastgele çubuklar
+Раскол	Bölünme
+Ступени	Şeritler
+Клин	Kama
+Колесо	Çark
+Закрытие	Kapanma
+Масштаб	Yakınlaştırma
+Отскок	Zıplama
+Рост с поворотом	Büyüyerek dönme
+Подъём	Yükselme
+Спуск	Alçalma
+Цвет заливки	Dolgu rengi
+Цвет текста	Metin rengi
+Цвет линии	Çizgi rengi
+Прозрачность	Saydamlık
+Качание	Sallanma
+Мигание	Göz kırpma
+Пауза	Duraklat
+Остановить	Durdur
+Вход	Giriş
+Выход	Çıkış
+Движение по пути	Hareket yolu
+Выделение	Vurgu
+Без перехода	Geçiş yok
+Через чёрный	Siyah üzerinden
+Морф	Dönüşüm
+Сдвиг	İtme
+Наезд	Örtme
+Отъезд	Açma
+Куб	Küp
+Двери	Kapılar
+Галерея	Galeri
+Файл «%s» нельзя прочитать	“%s” dosyası okunamıyor
+Проигрыватель остановился: файл повреждён.	Oynatıcı durdu: dosya hasarlı.
+Для этого видео или звука нет декодера.	Bu video veya ses için kod çözücü yok.
+Этот файл нельзя воспроизвести.	Bu dosya oynatılamaz.
+Связанный файл не найден рядом с документом.	Bağlı dosya belgenin yanında değil.
+Проигрыватель не установлен.	Oynatıcı kurulu değil.
+Проигрыватель не запустился.	Oynatıcı başlamadı.
+Не удалось прочитать вставленное видео или звук	Eklenen video veya ses okunamadı
+Конец показа	Gösterinin sonu
+Щёлкните, чтобы выйти	Çıkmak için tıklayın
+Скрыть при показе	Gösteride gizle
+Вернуть в показ	Gösteride yeniden göster
+К этому объекту эффект добавить нельзя	Bu nesneye efekt eklenemez
+%s с	%s sn
+Переход применён ко всем слайдам	Geçiş tüm slaytlara uygulandı
+Объект	Nesne
+По клику: %s	Tıklandığında: %s
+По щелчку	Tıklandığında
+Вместе с предыдущим	Öncekiyle birlikte
+После предыдущего	Önceden sonra
+Длительность	Süre
+Задержка	Gecikme
+Выберите объект на слайде и добавьте эффект	Slayttaki bir nesneyi seçin ve efekt ekleyin
+Другой переход	Başka geçiş
+Анимация	Animasyon
+Переход к слайду	Bu slayda geçiş
+Дальше сам через	Kendiliğinden sonrakine geç
+Ко всем слайдам	Tüm slaytlara uygula
+Эффекты	Efektler
+По абзацам	Paragrafa göre
+Вставить видео или звук	Video veya ses ekle
+Видео и звук	Video ve ses
+Показ с первого слайда	İlk slayttan slayt gösterisi
+Показ с текущего слайда	Geçerli slayttan slayt gösterisi
+Заменить файл?	Dosya değiştirilsin mi?
+Не удалось поставить подпись	İmza yerleştirilemedi
+Переместить	Taşı
+Щёлкните там, где нужна подпись	İmzanın olacağı yere tıklayın
+Нет места для временного файла	Geçici dosya için yer yok
+Поле формы	Form alanı
+Часть полей считает сценарий, который Docs не запускает: проверьте итоги	Bazı alanlar Docs'un çalıştırmadığı bir betikle hesaplanıyor: toplamları kontrol edin
+Это поле не получилось изменить	Bu alan değiştirilemedi
+Дата нужна в виде %s	Tarih şöyle görünmeli: %s
+Здесь нужно число	Burada bir sayı gerekli
+Docs не отправляет формы в сеть: сохраните файл и передайте его сами	Docs formları ağ üzerinden göndermez: dosyayı kaydedin ve kendiniz gönderin
+Автор файла запретил заполнять форму	Dosyanın yazarı formun doldurulmasına izin vermiyor
+Здесь уже есть цифровая подпись	Burada zaten bir dijital imza var
+Очистить форму?	Form temizlensin mi?
+Все поля станут такими, как в пустом бланке. Это можно отменить: Ctrl+Z.	Tüm alanlar boş formdaki hâline döner. Ctrl+Z ile geri alabilirsiniz.
+Очистить форму	Formu temizle
+%s (заполнено)	%s (doldurulmuş)
+Сохранить копию без полей	Alanlar olmadan kopya kaydet
+Копия сохранена: поля стали обычным текстом	Kopya kaydedildi: alanlar artık düz metin
+В документе есть поля для заполнения	Bu belgede doldurulacak alanlar var
+В документе есть форма, но автор файла запретил её заполнять	Bu belgede bir form var ama yazarı doldurulmasına izin vermiyor
+Заполнить	Doldur
+Копия без полей	Alansız kopya
+Это форма XFA: она работает только в Adobe Acrobat. Здесь видна лишь страница-заглушка. Попросите у автора обычный PDF.	Bu bir XFA formu: yalnızca Adobe Acrobat'ta çalışır. Burada yalnızca yer tutucu sayfa görürsünüz. Yazardan sıradan bir PDF isteyin.
+Распишитесь здесь мышью или пером	Buraya fareyle veya kalemle imzalayın
+Картинка с подписью	İmza resmi
+Картинки	Resimler
+Белый фон стал прозрачным	Beyaz arka plan artık saydam
+На картинке не видно подписи	Bu resimde imza görünmüyor
+Удалить подпись?	İmza silinsin mi?
+Файл с ней исчезнет с этого компьютера. В документах, где она уже стоит, ничего не изменится.	Dosyası bu bilgisayardan kaybolacak. Onu zaten içeren belgelerde hiçbir şey değişmez.
+Чёрная	Siyah
+Синяя	Mavi
+Поставить	Yerleştir
+Это картинка вашей подписи, а не заверенная цифровая подпись: она не доказывает, кто подписал файл.	Bu, imzanızın bir resmidir; onaylı bir dijital imza değildir: dosyayı kimin imzaladığını kanıtlamaz.
+Стереть	Sil
+Выбрать картинку	Resim seçin
+Фото или скан подписи на белой бумаге	Beyaz kâğıttaki bir imzanın fotoğrafı veya taraması
+Сохранённые	Kaydedildi
+Нарисовать	Çiz
+Из картинки	Resimden
+Напечатать	Yaz
+Сохранить для следующих документов. Только на этом компьютере, в файле, который можете прочитать лишь вы.	Diğer belgeler için sakla. Yalnızca bu bilgisayarda, yalnızca sizin okuyabileceğiniz bir dosyada.
+Подпись не удалось сохранить	İmza kaydedilemedi
+%s, выбрано %d	%s, %d seçili
+Готовлю… %d из %d	Çalışılıyor… %d / %d
+Готовлю…	Çalışılıyor…
+%s (страницы)	%s (sayfalar)
+Сохранить выбранные страницы	Seçili sayfaları kaydet
+Этот файл сейчас открыт	Bu dosya şu anda açık
+Выберите другое имя: страницы берутся из него.	Başka bir ad seçin: sayfalar ondan alınıyor.
+Сохранено: %s	Kaydedildi: %s
+Добавить страницы из файлов	Dosyalardan sayfa ekle
+PDF и картинки	PDF ve resimler
+Получится файлов: %d	Oluşturulacak dosya sayısı: %d
+Выбрать папку…	Klasör seç…
+Поровну	Eşit parçalar
+По номерам	Numaralara göre
+По закладкам	Yer imlerine göre
+Разделить на файлы	Dosyalara böl
+Открытый документ останется как есть.	Açık belge olduğu gibi kalır.
+Страниц в каждом файле	Her dosyadaki sayfa sayısı
+Каждая глава верхнего уровня станет файлом со своим названием.	Her üst düzey bölüm kendi adıyla bir dosya olur.
+Куда сложить файлы	Dosyaların konulacağı yer
+Готово, файлов: %d	Bitti, dosya sayısı: %d
+Не применять	Vazgeç
+Вернуться	Geri dön
+Закрыть без изменений?	Değişiklik yapmadan kapatılsın mı?
+То, что вы сделали со страницами, не попадёт в документ.	Sayfalarla yaptıklarınız belgeye geçmeyecek.
+Программа Tesseract не справилась со страницей	Tesseract programı sayfayı okuyamadı
+Читаю страницу %d из %d	Sayfa okunuyor: %d / %d
+Читаю страницу	Sayfa okunuyor
+Текста на страницах не нашлось	Sayfalarda metin bulunamadı
+Готово: текст можно искать, выделять и копировать	Bitti: metinde arama yapabilir, onu seçip kopyalayabilirsiniz
+Готово, страниц с текстом: %d. Его можно искать, выделять и копировать	Bitti, metinli sayfa sayısı: %d. Metinde arama yapabilir, onu seçip kopyalayabilirsiniz
+Сохранить как PDF с текстом	Metinli PDF olarak kaydet
+Сохраняю…	Kaydediliyor…
+Пакет обычно называется tesseract или tesseract-ocr, языки ставятся отдельно.	Paket genellikle tesseract veya tesseract-ocr adını taşır; diller ayrıca kurulur.
+Например, так, в терминале:	Örneğin şöyle, terminalde:
+Распознавание уже идёт	Metin zaten tanınıyor
+Docs прочитает скан прямо на этом компьютере, в интернет ничего не уходит.	Docs taramayı doğrudan bu bilgisayarda okur, internete hiçbir şey gitmez.
+Программа Tesseract есть, но к ней не поставлено ни одного языка.	Tesseract programı var ama onun için hiçbir dil kurulu değil.
+Читать сканы умеет бесплатная программа Tesseract. На этом компьютере её пока нет.	Taramaları ücretsiz Tesseract programı okur. Henüz bu bilgisayarda yok.
+Распознать	Tanı
+Языки в документе	Belgedeki diller
+Язык «%s» к программе Tesseract ещё не поставлен.	“%s” dili Tesseract için henüz kurulu değil.
+Только эта	Yalnızca bu
+Страницы, где текст уже есть, останутся как были.	Zaten metni olan sayfalar olduğu gibi kalır.
+Похоже, это скан: текст в нём пока не выделить и не найти	Bu bir taramaya benziyor: metni henüz seçilemez ve aranamaz
+На этой странице нет текста, только картинка: искать в ней пока негде	Bu sayfada metin yok, yalnızca resim var: henüz aranacak bir şey yok
+Столбцы	Sütun
+Полосы	Çubuk
+Линии	Çizgi
+Области	Alan
+Круговая	Pasta
+Кольцо	Halka
+Точки	Dağılım
+В этой диаграмме есть особые настройки: её можно двигать и удалять, но не менять	Bu grafiğin özel ayarları var: taşıyabilir ve silebilirsiniz ama değiştiremezsiniz
+Данные	Veri
+Ячейки из разных мест	Farklı yerlerden hücreler
+Строки ↔ столбцы	Satırlar ↔ sütunlar
+Первая строка — названия	İlk satır adları içerir
+Первый столбец — названия	İlk sütun adları içerir
+Рядом	Yan yana
+Друг на друге	Yığılmış
+Доли, %	Paylar, %
+Снизу	Alt
+Справа	Sağ
+Сверху	Üst
+Легенда	Gösterge
+Подписать значения	Değerleri göster
+Выделите ячейки с числами, по ним построится диаграмма	Grafik oluşturmak için sayı içeren hücreleri seçin
+сложные диаграммы (станут картинками)	karmaşık grafikler (resme dönüşür)
+Этот лист	Bu sayfa
+Вся книга	Tüm çalışma kitabı
+Выделенные ячейки	Seçili hücreler
+В книге ничего нет	Çalışma kitabı boş
+На этом листе ничего нет	Bu sayfa boş
+Закрепить первую строку	İlk satırı dondur
+Закрепить первый столбец	İlk sütunu dondur
+Закрепить всё выше %s	%s üstündeki her şeyi dondur
+Закрепить всё левее %s	%s solundaki her şeyi dondur
+Закрепить всё выше и левее %s	%s üstündeki ve solundaki her şeyi dondur
+Открепить	Dondurmayı kaldır
+Изменить диаграмму	Grafiği düzenle
+Построить диаграмму	Grafik oluştur
+Диаграмма %d	Grafik %d
+Слайды с заметками	Notlu slaytlar
+Раздатка: по 2 слайда	Dağıtım kâğıdı: 2 slayt
+Раздатка: по 3 с линейками	Dağıtım kâğıdı: çizgili 3 slayt
+Раздатка: по 6 слайдов	Dağıtım kâğıdı: 6 slayt
+Все слайды скрыты, печатать нечего	Tüm slaytlar gizli, yazdırılacak bir şey yok
+Выделить всё	Tümünü seç
+Второй экран отключён, показ продолжается здесь	İkinci ekran gitti, gösteri burada sürüyor
+Подключён экран %s	%s ekranı bağlandı
+Подключён второй экран	İkinci bir ekran bağlandı
+Показать на нём	Onda göster
+У зрителей чёрный экран	İzleyiciler siyah ekran görüyor
+У зрителей белый экран	İzleyiciler beyaz ekran görüyor
+Шаг %d из %d	Adım %d / %d
+Сейчас	Şimdi
+Далее	Sonraki
+Далее: шаг %d	Sonraki: adım %d
+Далее: слайд %d	Sonraki: slayt %d
+Экран докладчика	Sunucu görünümü
+Завершить показ	Gösteriyi bitir
+Заметки	Notlar
+Идёт показ слайдов	Slayt gösterisi sürüyor
+Слайды	Slaytlar
+Текст пуст, печатать нечего	Metin boş, yazdırılacak bir şey yok
+Нет вариантов	Öneri yok
+Добавить в словарь	Sözlüğe ekle
+Пропускать	Yoksay
+Удалить черновик?	Taslak silinsin mi?
+Несохранённые изменения пропадут, сам документ останется как был.	Kaydedilmemiş değişiklikler kaybolur, belgenin kendisi olduğu gibi kalır.
+Не сохранено в прошлый раз	Geçen sefer kaydedilmedi
+Восстановить	Geri yükle
+новый документ	yeni belge
+Печатать нечего	Yazdırılacak bir şey yok
+Напишите номера так: 1-3, 5, 8-	Numaraları şöyle yazın: 1-3, 5, 8-
+%d из %d	%d / %d
+Печатать	Yazdır
+Сохранить PDF	PDF kaydet
+Файл PDF	PDF dosyası
+Куда	Nereye
+Принтеры не найдены. Подключите принтер в настройках системы, и он появится здесь.	Yazıcı bulunamadı. Sistem ayarlarından bir yazıcı ekleyin, burada görünecektir.
+Этот принтер сейчас не принимает задания.	Bu yazıcı şu anda iş kabul etmiyor.
+Принтер на паузе: задание подождёт в очереди.	Yazıcı duraklatıldı: iş kuyrukta bekleyecek.
+Что	Ne
+Все	Tümü
+Текущая	Geçerli
+Копии	Kopya
+Как в документе	Belgedeki gibi
+Книжная	Dikey
+Альбомная	Yatay
+Ориентация	Yönlendirme
+Страниц на листе	Kâğıt başına sayfa
+Вписать в лист	Kâğıda sığdır
+По длинному краю	Uzun kenar
+По короткому	Kısa kenar
+Двусторонняя	Çift taraflı
+Цветная	Renk
+Чёрно-белая	Siyah beyaz
+Печать	Yazdır
+Не удалось напечатать	Yazdırılamadı
+Отправлено на печать	Yazıcıya gönderildi
+Сохранить как PDF	PDF olarak kaydet
+%s (копия).pdf	%s (kopya).pdf
+Этот файл сейчас открыт. Выберите другое имя.	Bu dosya şu anda açık. Başka bir ad seçin.
+PDF сохранён	PDF kaydedildi
+Не удалось сохранить PDF	PDF kaydedilemedi
+Изменения восстановлены. Исходный файл с тех пор менялся, Docs спросит имя при сохранении	Değişiklikler geri yüklendi. Özgün dosya o zamandan beri değişti, kaydederken Docs ad soracak
+Изменения восстановлены, осталось сохранить	Değişiklikler geri yüklendi, şimdi kaydedin
+Удалить черновик	Taslağı sil
+В прошлый раз Docs закрылся раньше, чем вы сохранили этот документ. Изменения остались в черновике: %s.	Docs geçen sefer bu belgeyi kaydetmeden kapandı. Değişiklikler bir taslakta: %s.
+Вернуть несохранённые изменения?	Kaydedilmemiş değişiklikler geri getirilsin mi?
+Печать…	Yazdır…
+Сохранить как PDF…	PDF olarak kaydet…
+Заменить на	Şununla değiştir
+Заменить	Değiştir
+Заменить всё	Tümünü değiştir
+Восстановление после сбоя	Çökme sonrası kurtarma
+Несохранённое каждые несколько секунд откладывается в черновик и ждёт вас на главной	Kaydedilmemiş çalışma birkaç saniyede bir taslağa gider ve ana ekranda sizi bekler
+Ни один язык не выбран	Dil seçilmedi
+Словари не найдены. Docs берёт словари Hunspell, установленные в системе	Sözlük bulunamadı. Docs, sisteminizde kurulu Hunspell sözlüklerini kullanır
+Языки проверки	Denetlenecek diller
+Правописание	Yazım denetimi
+Проверять при правке	Düzenlerken denetle
+Волнистая линия под ошибкой, варианты по правому клику. Всё на этом компьютере	Hatanın altında dalgalı çizgi, sağ tıklamayla öneriler. Her şey bu bilgisayarda kalır
+Найти и заменить	Bul ve değiştir
+Выбрать…	Seç…
+Цвет	Renk
+Черновики после сбоя	Çökme sonrası taslaklar
+Казахский словарь	Kazakça sözlük
+Если подключён второй экран: показ идёт на нём, а у вас заметки, время и следующий слайд	İkinci ekranla gösteri orada sürer, siz de notları, saati ve sonraki slaydı görürsünüz
+Показ слайдов	Slayt gösterisi
+Все слайды	Tüm slaytlar
+Стереть рисунки	Çizimleri sil
+Указка	İşaretçi
+Чёрный экран	Siyah ekran
+Файл не похож на документ Word 97–2003	Bu bir Word 97–2003 belgesine benzemiyor
+В файле нет текста документа	Dosyada belge metni yok
+Неизвестный формат документа Word	Bilinmeyen Word belge biçimi
+Документы Word 6/95 не поддерживаются без LibreOffice	Word 6/95 belgeleri yalnızca LibreOffice kuruluyken açılabilir
+Документ повреждён	Belge hasarlı
+Сноску можно поставить только в основном тексте	Dipnotlar yalnızca ana metne eklenebilir
+Заголовок	Başlık
+Файл не похож на документ RTF	Bu bir RTF belgesine benzemiyor
+Верхний колонтитул	Üst bilgi
+Нижний колонтитул	Alt bilgi
+Удалить объект	Nesneyi sil
+Сноска	Dipnot
+Концевая сноска	Sonnot
+Объединить ячейки	Hücreleri birleştir
+Разделить ячейку	Hücreyi böl
+Удалить строки	Satırları sil
+Удалить столбцы	Sütunları sil
+Удалить таблицу	Tabloyu sil
+Документ Word	Word belgesi
+Документ Word 97–2003	Word 97–2003 belgesi
+Документ OpenDocument	OpenDocument metni
+Документ RTF	RTF belgesi
+Не удалось прочитать документ	Belge okunamadı
+комментарии	yorumlar
+фигуры и размещение надписей	şekiller ve metin kutularının konumu
+часть рисунков	resimlerin bir kısmı
+встроенные объекты	gömülü nesneler
+колонки внутри страницы	sayfanın bir bölümündeki sütunlar
+история правок	değişiklik izleme
+Документ будет сохранён как новый файл DOCX. В него не попадут: %s.	Belge yeni bir DOCX dosyası olarak kaydedilecek. Şunlar olmayacak: %s.
+таблица	tablo
+разрыв страницы	sayfa sonu
+после	sonra
+перед	önce
+полужирный	kalın
+без полужирного	kalın değil
+стиль	stil
+цвет	renk
+выделение цветом	vurgu rengi
+новый столбец	yeni sütun
+Вставлено	Eklendi
+Перемещено	Taşındı
+Изменён формат	Biçimlendirme değişti
+Принять изменение	Değişikliği kabul et
+Отклонить изменение	Değişikliği reddet
+Принять все изменения	Tüm değişiklikleri kabul et
+Отклонить все изменения	Tüm değişiklikleri reddet
+Следующее изменение	Sonraki değişiklik
+Предыдущее изменение	Önceki değişiklik
+Комментарий	Yorum
+Новый комментарий	Yeni yorum
+Ответ	Yanıtla
+Ответить	Yanıt
+Открыть снова	Yeniden aç
+Отметить решённым	Çözüldü olarak işaretle
+Удалить комментарий	Yorumu sil
+Ваше имя	Adınız
+Подпись у предложенных правок и комментариев	Önerilen düzenlemelerde ve yorumlarda gösterilir
+Правки и комментарии	Düzenlemeler ve yorumlar
+Предложения	Öneriler
+Исходный	Özgün
+Автор	Yazar
+Строка вставлена	Satır eklendi
+Строка удалена	Satır silindi
+Столбец вставлен	Sütun eklendi
+Столбец удалён	Sütun silindi
+Изменён абзац	Paragraf değişti
+Принять	Kabul et
+С правками	Tüm değişiklikler
+Чтобы править текст, выберите вид «С правками»	Metni düzenlemek için “Tüm değişiklikler” görünümünü seçin
+Итоговый	Son hâl
+Записывать правки в Word	Düzenlemeleri Word'de kaydet
++место	yer
++документ	belge
++модель	model
++%d страница	%d sayfa
++Заменено: %d место	Değiştirilen yer: %d
++файл	dosya
++слово	sözcük
++строка	satır
++изменение	değişiklik
++страница	sayfa
+Внутри файла слишком много данных. Похоже, он сделан, чтобы занять всю память.	Dosyanın içinde çok fazla veri var. Tüm belleği doldurmak için hazırlanmış gibi görünüyor.
+Привет, я Листик, я буду помогать вам с документами	Merhaba, ben Yaprakçık, belgelerinizde size yardım edeceğim
+Привет, %s!	Merhaba, %s!
+Пиксельные буквы	Piksel harfler
+Лицензия	Lisans
+Сведения о системе	Sistem bilgileri
+Домик Листика	Yaprakçık'ın evi
+Эта кнопка сейчас не на экране	Bu düğme şu an ekranda değil
+Показать снова	Yeniden göster
+Сделай презентацию на пять слайдов о моём проекте	Projem hakkında beş slaytlık bir sunum hazırla
+Напиши заявление на отпуск	Bir izin dilekçesi yaz
+Как поставить пароль на документ?	Bir belgeye nasıl parola koyarım?
+Как сохранить документ в PDF?	Bir belgeyi PDF olarak nasıl kaydederim?
+Сделай план дел на неделю в таблице	Haftalık yapılacaklar planını tabloda hazırla
+Как сменить тему оформления?	Temayı nasıl değiştiririm?
+Составь резюме: я расскажу о себе	Özgeçmişimi hazırla: sana kendimi anlatacağım
+Какие горячие клавиши самые полезные?	En faydalı kısayollar hangileri?
+Сделай текст проще и понятнее	Metni daha sade ve anlaşılır yap
+Переведи документ на английский	Belgeyi İngilizceye çevir
+Составь план по заголовкам	Başlıklardan bir ana hat çıkar
+Сделай страницы альбомными	Sayfaları yatay yap
+Какие главные мысли в документе?	Belgedeki ana fikirler neler?
+Найди все даты и суммы	Tüm tarihleri ve tutarları bul
+Составь список главных терминов	Önemli terimlerin listesini çıkar
+Задай мне пять вопросов по тексту	Metinle ilgili bana beş soru sor
+Построй диаграмму по этим данным	Bu verilerden bir grafik oluştur
+Отсортируй по самому большому значению	En büyük değere göre sırala
+Посчитай среднее по каждому столбцу	Her sütunun ortalamasını hesapla
+Закрепи первую строку	İlk satırı dondur
+Добавь слайд с выводами	Sonuçların yer aldığı bir slayt ekle
+Проверь ошибки на всех слайдах	Tüm slaytlardaki hataları kontrol et
+Как показать презентацию на весь экран?	Sunumu tam ekranda nasıl gösteririm?
+Найди противоречия между документами	Belgeler arasındaki çelişkileri bul
+Какие сроки истекают скоро?	Hangi süreler yakında doluyor?
+Без названия	Adsız
+Здесь появятся ваши разговоры с ИИ	Yapay zekâ ile sohbetleriniz burada görünecek
+Чаты не сохраняются: так выбрано в настройках	Sohbetler saklanmıyor: ayarlarda böyle seçildi
+Тёмная сепия	Koyu sepya
+Голубая	Mavi
+Тёмно-синяя	Lacivert
+Высокий контраст	Yüksek karşıtlık
+Светлая или тёмная тема, как в системе, обычный размер и шрифты. Косметика останется как есть.	Sistemdeki gibi açık ya da koyu tema, olağan boyut ve yazı tipleri. Kozmetik olduğu gibi kalır.
+Новогоднее и хеллоуинское; на Наурыз внизу главной появится кнопка	Yılbaşı ve Cadılar Bayramı; Nevruz’da ana ekranın altında bir düğme belirir
+Сегодня	Bugün
+Вчера	Dün
+Последние 7 дней	Son 7 gün
+Последние 30 дней	Son 30 gün
+сейчас открыт	şu an açık
+Переименовать	Yeniden adlandır
+Удалить чат	Sohbeti sil
+Спросит ещё раз прямо в строке	Satırın içinde bir kez daha sorar
+Ничего не нашлось	Hiçbir şey bulunamadı
+Удалить все	Tümünü sil
+Удалить все чаты?	Tüm sohbetler silinsin mi?
+Все разговоры с ИИ будут удалены с этого компьютера. Вернуть их будет нельзя.	Yapay zekâ ile tüm sohbetler bu bilgisayardan silinecek. Geri getirilemezler.
+Назад к чату	Sohbete dön
+История чатов	Sohbet geçmişi
+Поиск по чатам	Sohbetlerde ara
+Чаты хранятся только на этом компьютере	Sohbetler yalnızca bu bilgisayarda saklanır
+Все разговоры: поиск, переименование и удаление	Tüm sohbetler: arama, yeniden adlandırma ve silme
+Все страницы вправо	Tüm sayfalar sağa
+Все страницы влево	Tüm sayfalar sola
+Все страницы книжные	Tüm sayfalar dikey
+Все страницы альбомные	Tüm sayfalar yatay
+Все страницы уже альбомные	Tüm sayfalar zaten yatay
+Все страницы уже книжные	Tüm sayfalar zaten dikey
+Перевернуть на 180°	180° döndür
+Повёрнуто страниц: %d	Döndürülen sayfa: %d
+Подчёркивание	Altı çizili
+Зачёркивание	Üstü çizili
+Заметка удалена	Not silindi
+Пустая страница	Boş sayfa
+альбомная	yatay
+книжная	dikey
+UTF-8 с BOM	BOM'lu UTF-8
+LF — Linux и macOS	LF — Linux ve macOS
+CRLF — Windows	CRLF — Windows
+Кодировка при сохранении	Kaydederken kodlama
+Концы строк	Satır sonları
+В кодировке %s нет некоторых букв этого текста	%s kodlamasında bu metnin bazı karakterleri yok
+Слова — в строке, несколько строк — блоком	Kelimeler satır içinde, birkaç satır blok olarak
+Размер слайда	Slayt boyutu
+Широкоэкранный 16:9	Geniş ekran 16:9
+Стандартный 4:3	Standart 4:3
+Экран 16:10	Ekran 16:10
+Лист A4	A4 kâğıt
+Свой размер	Özel boyut
+Свой размер, см	Özel boyut, cm
+Содержимое слайдов масштабируется под новый размер.	Slaytların içeriği yeni boyuta sığacak şekilde ölçeklenir.
+%.1f × %.1f см	%.1f × %.1f cm
+Изображение…	Resim…
+Изображение для фона	Arka plan resmi
+Сбросить фон	Arka planı sıfırla
+Применить ко всем слайдам	Tüm slaytlara uygula
+Фон применён ко всем слайдам	Arka plan tüm slaytlara uygulandı
+Интервал перед абзацем и после, пт	Paragraftan önce ve sonra boşluk, nk
+Маркеры	Madde işaretleri
+Нумерация	Numaralandırma
+Текст по вертикали	Dikey hizalama
+Цвет контура	Ana hat rengi
+Толщина, пт	Kalınlık, nk
+Штрих	Kesik çizgi
+Сплошной	Düz
+Пунктир	Kesikli
+Порядок	Sıra
+Переместить вперёд	Öne taşı
+Переместить назад	Geriye taşı
+Выровнять на слайде	Slayta hizala
+Повернуть и отразить	Döndür ve çevir
+Новый слайд с макетом	Düzenli yeni slayt
+межстрочный интервал %g	satır aralığı %g
+перед абзацем %g пт	paragraftan önce %g nk
+после абзаца %g пт	paragraftan sonra %g nk
+пт	nk
+сплошной	düz
+пунктир	kesikli
+точки	noktalı
+штрихпунктир	çizgi-nokta
+длинный пунктир	uzun kesikli
+изображение	resim
+градиент	degrade
+фон макета	düzen arka planı
+поворот	döndürme
+отражено по горизонтали	yatay çevrildi
+отражено по вертикали	dikey çevrildi
+на передний план	öne
+на задний план	arkaya
+вперёд	ileri
+назад	geri
+Заголовок, два столбца, пустой и другие макеты темы	Başlık, iki sütun, boş ve temanın diğer düzenleri
+Абзац	Paragraf
+Межстрочный интервал, отступы, список, текст по вертикали	Satır aralığı, boşluklar, liste, dikey hizalama
+Цвет, толщина и штрих	Renk, kalınlık ve kesik çizgi
+Расположение	Yerleştir
+Порядок, выравнивание на слайде, поворот и отражение	Sıra, slayta hizalama, döndürme ve çevirme
+Цвет, изображение, для всех слайдов	Renk, resim, tüm slaytlar için
+16:9, 4:3, A4, книжная или альбомная	16:9, 4:3, A4, dikey veya yatay
+К левому краю слайда	Slaytın sol kenarına
+По центру слайда	Slaytta ortala
+К правому краю слайда	Slaytın sağ kenarına
+К верхнему краю слайда	Slaytın üst kenarına
+По середине слайда	Slaytın ortasına
+К нижнему краю слайда	Slaytın alt kenarına
+Повернуть влево на 90°	90° sola döndür
+Повернуть вправо на 90°	90° sağa döndür
+Отразить по горизонтали	Yatay çevir
+Отразить по вертикали	Dikey çevir
+Обычные	Normal
+Узкие	Dar
+Широкие	Geniş
+ГОСТ	GOST
+Поля слишком большие для этой страницы	Kenar boşlukları bu sayfa için çok büyük
+Размер бумаги	Kâğıt boyutu
+Верхнее	Üst
+Нижнее	Alt
+Левое	Sol
+Правое	Sağ
+см	cm
+Поля	Kenar boşlukları
+Применить к	Uygula
+Этот раздел	Bu bölüm
+Весь документ	Tüm belge
+Вверху	Üstte
+Внизу	Altta
+Слева	Solda
+Номера страниц	Sayfa numaraları
+Одинарный	Tek
+Двойной	Çift
+Добавить интервал перед абзацем	Paragraftan önce boşluk ekle
+Убрать интервал перед абзацем	Paragraftan önceki boşluğu kaldır
+Добавить интервал после абзаца	Paragraftan sonra boşluk ekle
+Убрать интервал после абзаца	Paragraftan sonraki boşluğu kaldır
+Отступ первой строки	İlk satır girintisi
+Надстрочный	Üst simge
+Подстрочный	Alt simge
+ВСЕ ПРОПИСНЫЕ	BÜYÜK HARF
+все строчные	küçük harf
+Каждое Слово С Прописной	Her Kelime Büyük
+обычный текст	normal metin
+надстрочный	üst simge
+подстрочный	alt simge
+интервал	satır aralığı
+перед абзацем	paragraftan önce
+после абзаца	paragraftan sonra
+отступ первой строки	ilk satır girintisi
+Раздел	Bölüm
+Параметры страницы	Sayfa yapısı
+Ориентация, бумага, поля, колонки, номера страниц	Yönlendirme, kâğıt, kenar boşlukları, sütunlar, sayfa numaraları
+Интервалы	Aralık
+Между строками и абзацами, отступ первой строки	Satırlar ve paragraflar arası, ilk satır girintisi
+Оформление текста	Metin biçimi
+Зачёркнутый, надстрочный, подстрочный, регистр букв	Üstü çizili, üst simge, alt simge, büyük/küçük harf
+Без поворота	Döndürme yok
+Вертикально	Dikey
+Выделите несколько ячеек, чтобы объединить их	Birleştirmek için birkaç hücre seçin
+Двойная	Çift
+Закрепите строки заголовка кнопкой с булавкой, и они будут печататься на каждой странице.	Başlık satırlarını raptiye düğmesiyle sabitleyin, her sayfada yazdırılsınlar.
+Линии сетки	Kılavuz çizgileri
+Лист с таким названием уже есть	Bu adda bir sayfa zaten var
+Название листа	Sayfa adı
+Название: до 31 знака, без [ ] : * ? / \\	Ad: en fazla 31 karakter, [ ] : * ? / \\ olmadan
+Наклон вверх	Yukarı eğik
+Наклон вниз	Aşağı eğik
+Объединить	Birleştir
+Объединить ячейки?	Hücreler birleştirilsin mi?
+Обычный (100 %)	Normal (%100)
+Останется только значение из левой верхней ячейки, остальные будут удалены.	Yalnızca sol üst hücrenin değeri kalır, diğerleri silinir.
+По верхнему краю	Üste hizala
+По высоте страницы	Sayfa yüksekliğine sığdır
+По нижнему краю	Alta hizala
+По середине	Ortaya hizala
+По центру страницы	Sayfada ortala
+По ширине страницы	Sayfa genişliğine sığdır
+Повернуть вверх	Yukarı döndür
+Повернуть вниз	Aşağı döndür
+Повторять закреплённые строки и столбцы	Sabitlenmiş satır ve sütunları yinele
+Показать скрытые столбцы	Gizli sütunları göster
+Показать скрытые строки	Gizli satırları göster
+Скрыть столбец	Sütunu gizle
+Скрыть столбцы	Sütunları gizle
+Скрыть строки	Satırları gizle
+Скрыть строку	Satırı gizle
+Средняя	Orta
+Страниц: %d × %d	Sayfa: %d × %d
+Толстая	Kalın
+Тонкая	İnce
+Уместить на странице	Tek sayfaya sığdır
+Цвет ярлыка	Sekme rengi
+Штрихи	Kesik çizgi
+Эти ячейки нельзя объединить: в них таблица или формула массива	Bu hücreler birleştirilemez: tablo veya dizi formülü içeriyorlar
+без границ	kenarlık yok
+вертикальные границы	dikey kenarlıklar
+внешние границы	dış kenarlıklar
+внутренние границы	iç kenarlıklar
+все границы	tüm kenarlıklar
+высота строк %g	satır yüksekliği %g
+высота строк по содержимому	satır yüksekliği içeriğe göre
+горизонтальные границы	yatay kenarlıklar
+граница сверху	üst kenarlık
+граница слева	sol kenarlık
+граница снизу	alt kenarlık
+граница справа	sağ kenarlık
+закрепить: строк %d, столбцов %d	sabitle: %d satır, %d sütun
+ничего не закреплено	hiçbir şey sabitlenmedi
+объединить ячейки	hücreleri birleştir
+по верхнему краю	üste hizalı
+по нижнему краю	alta hizalı
+по середине	ortaya hizalı
+поворот %d°	döndürme %d°
+показать столбцы	sütunları göster
+показать строки	satırları göster
+разъединить ячейки	hücreleri ayır
+скрыть столбцы	sütunları gizle
+скрыть строки	satırları gizle
+страница: %s	sayfa: %s
+текст вертикально	dikey metin
+цвет ярлыка #%06X	sekme rengi #%06X
+ярлык без цвета	renksiz sekme
+Выравнивание и поворот	Hizalama ve döndürme
+По вертикали в ячейке, наклон и поворот текста	Hücrede dikey konum, eğik ve döndürülmüş metin
+Границы	Kenarlıklar
+Линии вокруг и внутри выделенных ячеек	Seçili hücrelerin çevresinde ve içinde çizgiler
+Нажмите ещё раз, чтобы разъединить	Ayırmak için yeniden basın
+Настройка страницы	Sayfa yapısı
+Ориентация, бумага, поля и масштаб для печати и PDF	Yazdırma ve PDF için yön, kâğıt, kenar boşlukları ve ölçek
+Внутренние	İç
+Горизонтальные	Yatay
+Вертикальные	Dikey
+Внешние	Dış
+Убрать границы	Kenarlıkları kaldır
+Нет сети. Город можно найти, когда компьютер подключится к интернету.	Ağ yok. Bilgisayar internete bağlanınca şehir aranabilir.
+Нет сети. За окном погода из прошлого раза, свежая придёт с интернетом.	Ağ yok. Pencerede geçen seferki hava var; güncel hava internetle gelecek.
+Нет сети. Погода появится, когда компьютер подключится к интернету.	Ağ yok. Bilgisayar internete bağlanınca hava durumu görünecek.
+Нет сети. %s обычно работает через интернет и сейчас может не ответить.	Ağ yok. %s genellikle internet üzerinden çalışır, şu an yanıt vermeyebilir.
+Нет сети. %s в домашней сети сейчас недоступен.	Ağ yok. Ev ağındaki %s şu an erişilemez.
+Нет сети. %s работает через интернет: отправить вопрос можно, когда сеть вернётся.	Ağ yok. %s internet üzerinden çalışır: ağ geri gelince soru gönderebilirsiniz.
+Нет сети: вопрос не отправлен, он остался в поле	Ağ yok: soru gönderilmedi, alanda duruyor
+Сеть пропала, ответ получен не полностью. Когда она вернётся, нажмите «Ещё раз».	Ağ gitti, yanıt eksik geldi. Ağ geri gelince “Tekrar dene”ye basın.
+Сеть пропала. Когда она вернётся, нажмите «Ещё раз».	Ağ gitti. Geri gelince “Tekrar dene”ye basın.
+Сеть просит сначала войти: откройте браузер и пройдите страницу входа Wi-Fi.	Ağ önce giriş istiyor: tarayıcıyı açıp Wi-Fi giriş sayfasını geçin.
+Наурыз	Nevruz
+Встретить весну по-казахски	Baharı Kazak usulüyle karşıla
+Вернуть обычный день	Sıradan güne dön
+С праздником Наурыз!	Nevruz kutlu olsun!
+Новогоднее, хеллоуинское и Наурыз: в его дни внизу главной появится шанырак	Yılbaşı, Cadılar Bayramı ve Nevruz: o günlerde ana ekranın altında bir şanırak belirir
+Новые встают первыми, самые старые уходят	Yeniler başa gelir, en eskiler düşer
+Лимит на 5 часов	5 saatlik sınır
+Лимит на неделю	Haftalık sınır
+Лимит на %d ч	%d saatlik sınır
+Лимит подписки	Abonelik sınırı
+через %d ч %d мин	%d sa %d dk sonra
+через %d ч	%d saat sonra
+через %d мин	%d dk sonra
+Обновится в %s, %s	%s'de yenilenir, %s
+Обновится %s в %s, %s	%s günü %s'de yenilenir, %s
+%s: %d%%	%s: %%%d
+Как слайды	Slayt olarak
+Редактировать как презентацию	Sunu olarak düzenle
+Превращаю страницы в слайды…	Sayfalar slayta dönüştürülüyor…
+Превращаю страницы в слайды: %d из %d	Sayfalar slayta dönüştürülüyor: %d / %d
+Не получилось сделать слайды: %s	Slaytlar oluşturulamadı: %s
+Похоже на презентацию: её можно править как слайды — менять текст, двигать блоки и картинки	Bir sunuya benziyor: slayt olarak düzenleyebilirsiniz — metni değiştirin, blokları ve resimleri taşıyın
+Слайды готовы (%d): текст и картинки можно править.	Slaytlar hazır (%d): metin ve resimler düzenlenebilir.
+В презентацию вошли первые %d страниц.	Sunuya ilk %d sayfa alındı.
+Сканы без текста стали картинками: %d.	Metinsiz taramalar resim oldu: %d.
+Нет шрифтов %s, взяты похожие.	%s yazı tipleri yok, benzerleri kullanıldı.
+Файл повреждён или это не PDF	Dosya bozuk ya da PDF değil
+PDF становится слайдами: текст, картинки и блоки можно править и двигать. Кнопка «Как слайды» в режиме правки PDF или меню ⋮	PDF slayta dönüşür: metin, resim ve bloklar düzenlenip taşınabilir. PDF düzenleme modunda «Slayt olarak» düğmesi veya ⋮ menüsü
+Формула	Formül
+$x^2$ внутри строки, $$ … $$ отдельной строкой	$x^2$ satır içinde, $$ … $$ ayrı bir satırda
+Примечание	Not
+Совет	İpucu
+Важно	Önemli
+Внимание	Uyarı
+Осторожно	Dikkat
+Схема Mermaid этого вида не показывается, виден её текст	Bu tür Mermaid diyagramı çizilmiyor, metni gösteriliyor
+Схема Mermaid слишком большая, виден её текст	Mermaid diyagramı çok büyük, metni gösteriliyor
+Схема Mermaid пустая	Mermaid diyagramı boş
+В схеме Mermaid ошибка в строке %d, виден её текст	Mermaid diyagramının %d. satırında hata var, metni gösteriliyor
+В схеме Mermaid ошибка, виден её текст	Mermaid diyagramında hata var, metni gösteriliyor
+Править	Düzenle
+Размер	Boyut
+Заменить картинку	Resmi değiştir
+Не удалось открыть картинку	Resim açılamadı
+Презентация PowerPoint (.pptx)	PowerPoint sunusu (.pptx)
+Сохранено как презентация: %s	Sunu olarak kaydedildi: %s
+Щёлкните текст на странице и печатайте прямо в нём. Блоки и картинки можно перетаскивать, углы картинки меняют размер, Delete удаляет	Sayfadaki metne tıklayın ve doğrudan içine yazın. Blokları ve resimleri sürükleyebilirsiniz, resmin köşeleri boyutunu değiştirir, Delete siler
+Другая картинка встанет на место этой, в тех же границах	Başka bir resim bunun yerine, aynı sınırlar içinde geçer
+Убрать выбранный текст или картинку со страницы	Seçili metni veya resmi sayfadan kaldır
+Локальный ИИ не запущен	Yerel yapay zekâ çalışmıyor
+Все найденные локальные ИИ уже подключены	Bulunan tüm yerel yapay zekâlar zaten bağlı
+Запустите на этом компьютере Ollama, LM Studio, Jan или другую программу для локальных моделей — Docs найдёт её сам. В LM Studio и Jan включите локальный сервер.	Bu bilgisayarda Ollama, LM Studio, Jan veya yerel modeller için başka bir uygulama başlatın; Docs onu kendisi bulur. LM Studio ve Jan’da yerel sunucuyu açın.
+Ищу локальный ИИ…	Yerel yapay zekâ aranıyor…
+Новый PDF	Yeni PDF
+Выберите размер страницы. Текст, картинки и фигуры добавите в самом документе.	Bir sayfa boyutu seçin. Metin, resim ve şekilleri belgenin içinde eklersiniz.
+Размер страницы	Sayfa boyutu
+Плакат A3	A3 afiş
+Пост 1:1	Gönderi 1:1
+История 9:16	Hikâye 9:16
+Слайд 16:9	Slayt 16:9
+в миллиметрах	milimetre cinsinden
+Ширина, мм	Genişlik, mm
+Высота, мм	Yükseklik, mm
+Вставить картинку	Resim ekle
+Картинка…	Resim…
+Фигуры	Şekiller
+Подзаголовок	Alt başlık
+Размер шрифта	Yazı tipi boyutu
+Толщина линии	Çizgi kalınlığı
+Заголовок, текст, картинка или фигура на эту страницу	Bu sayfaya başlık, metin, resim veya şekil
+Цвет внутри фигуры	Şeklin içindeki renk
+Цвет контура или линии	Kenar çizgisinin veya çizginin rengi
+Цвет букв всего блока	Bloktaki tüm harflerin rengi
+Shift — сразу поверх всех	Shift: doğrudan en üste
+Shift — сразу под все	Shift: doğrudan en alta
+Копия рядом с этим объектом	Bu nesnenin yanında bir kopya
+Щёлкните объект, чтобы выбрать его: тяните, меняйте размер за углы, поворачивайте круглой ручкой. Второй щелчок по тексту — печатать в нём. Delete удаляет	Seçmek için bir nesneye tıklayın: sürükleyin, köşelerinden boyutlandırın, yuvarlak tutamaçla döndürün. Metne yeniden tıklayınca içine yazarsınız. Delete siler
+Другой цвет	Başka renk
+Другой цвет…	Başka renk…
+Скругление	Köşe yarıçapı
+Тень	Gölge
+Рамка	Çerçeve
+Шрифт	Yazı tipi
+Выравнивание	Hizalama
+Выровнять	Hizala
+Сгруппировать	Grupla
+Разгруппировать	Grubu çöz
+Отразить	Çevir
+Без рамки	Çerçevesiz
+Скруглённая	Yuvarlatılmış
+Распределить и отразить	Dağıt ve çevir
+Значок	Simge
+Значок…	Simge…
+Значки	Simgeler
+Фон страницы	Sayfa arka planı
+Фон страницы…	Sayfa arka planı…
+Картинка для фона	Arka plan resmi
+Для всех страниц	Tüm sayfalar için
+Без фона	Arka plansız
+Фото в рамке…	Çerçeveli fotoğraf…
+Фото в круге…	Daire içinde fotoğraf…
+Таблица…	Tablo…
+Выберите размер страницы и шаблон. Всё на странице можно менять в самом документе.	Sayfa boyutunu ve şablonu seçin. Sayfadaki her şeyi belgede değiştirebilirsiniz.
+Шаблон	Şablon
+Контакты	İletişim
+name@example.com\n+7 700 000 00 00\nАлматы	name@example.com\n+7 700 000 00 00\nAlmatı
+Навыки	Beceriler
+Дизайн интерфейсов\nИсследования\nПрототипы\nРабота в команде	Arayüz tasarımı\nAraştırma\nPrototipler\nEkip çalışması
+Языки	Diller
+Казахский\nРусский\nАнглийский	Kazakça\nRusça\nİngilizce
+Анна Иванова	Anna Ivanova
+Дизайнер интерфейсов	Arayüz tasarımcısı
+Опыт	Deneyim
+Образование	Eğitim
+2021 — сейчас · Студия «Север»\nВела дизайн мобильного банка: от исследований до готовых экранов.\n\n2018 — 2021 · Агентство «Точка»\nСайты и приложения для магазинов и школ.	2021 – bugün · Kuzey Stüdyo\nMobil bankanın tasarımını araştırmadan bitmiş ekranlara kadar yönetti.\n\n2018 – 2021 · Nokta Ajansı\nMağazalar ve okullar için siteler ve uygulamalar.
+2014 — 2018 · Университет\nБакалавр, графический дизайн	2014 – 2018 · Üniversite\nLisans, grafik tasarım
+Летняя\nярмарка	Yaz\nfuarı
+Еда, музыка и мастер-классы для всей семьи	Tüm aile için yemek, müzik ve atölyeler
+Когда	Ne zaman
+20 июля, 12:00	20 Temmuz, 12.00
+Где	Nerede
+Центральный парк	Merkez Park
+Вход свободный	Giriş ücretsiz
+СЕРТИФИКАТ	SERTİFİKA
+настоящим подтверждается, что	bu belge ile onaylanır:
+Имя Фамилия	Ad Soyad
+успешно прошёл(а) курс «Основы дизайна» и освоил(а) все его темы	“Tasarımın Temelleri” kursunu başarıyla tamamlamış ve tüm konularını öğrenmiştir
+СЧЁТ № 001	FATURA No. 001
+от 1 июля 2026	1 Temmuz 2026
+ТОО «Ваша компания»\nг. Астана, ул. Примерная, 1\nБИН 000000000000	Şirketiniz Ltd.\nÖrnek Sokak 1, Astana\nBIN 000000000000
+Покупатель: ТОО «Клиент»	Alıcı: Müşteri Ltd.
+Наименование	Açıklama
+Кол-во	Adet
+Цена	Fiyat
+Сумма	Tutar
+Дизайн логотипа	Logo tasarımı
+Фирменный стиль	Kurumsal kimlik
+Печать визиток	Kartvizit baskısı
+Итого: 430 000 ₸	Toplam: 430.000 ₸
+Оплата в течение 5 рабочих дней. Спасибо за работу с нами!	Ödeme 5 iş günü içinde. Bizimle çalıştığınız için teşekkürler!
+кофейня у дома	mahallenin kahvecisi
+Капучино	Cappuccino
+Латте	Latte
+Раф	Raf kahve
+Чай с травами	Bitki çayı
+Чизкейк	Cheesecake
+Круассан	Kruvasan
+Приглашение	Davetiye
+Айгерим и Тимур	Aygerim ve Timur
+приглашают вас разделить с ними радость этого дня	bu günün sevincini paylaşmaya sizi davet ediyor
+12 сентября 2026, 17:00\nРесторан «Сад», ул. Цветочная, 5	12 Eylül 2026, 17.00\nBahçe Restoran, Çiçek Sokak 5
+Пустой	Boş
+Резюме	Özgeçmiş
+Флаер	El ilanı
+Сертификат	Sertifika
+Счёт	Fatura
+Заголовок, текст, картинка, таблица, значок, фигура или фон страницы	Başlık, metin, resim, tablo, simge, şekil veya sayfa arka planı
+Мягкая тень под объектом	Nesnenin altında yumuşak gölge
+Порядок и выравнивание	Sıra ve hizalama
+Выше или ниже других объектов, по краю или по центру, зеркально	Diğer nesnelerin üstünde veya altında, kenara veya ortaya göre, aynalı
+Выбранное двигается вместе. Ctrl+Shift+G — разгруппировать	Seçilenler birlikte hareket eder. Ctrl+Shift+G grubu çözer
+Объект не сдвинется и не изменится случайно	Nesne yanlışlıkla taşınmaz veya değişmez
+%.1f см	%.1f cm
+Линия со стрелкой	Oklu çizgi
+Начало и конец линии	Çizginin başı ve sonu
+Положение и размер, см	Konum ve boyut, cm
+Выровнять между собой	Birbirine göre hizala
+Одинаковые промежутки	Eşit aralıklar
+Одинаковые промежутки по горизонтали	Eşit yatay aralıklar
+Одинаковые промежутки по вертикали	Eşit dikey aralıklar
+Цвета документа	Belge renkleri
+Рамка картинки	Resim çerçevesi
+Другая фигура	Şekli değiştir
+Мягкая	Yumuşak
+Глубокая	Derin
+Резкая	Keskin
+Скругление углов, пт	Köşe yarıçapı, pt
+Показать всю картинку	Resmin tamamını göster
+Обрезать	Kırp
+Двойной щелчок по картинке. Тяните края, а саму картинку двигайте внутри рамки	Resme çift tıklayın. Kenarları sürükleyin, resmi de çerçevenin içinde kaydırın
+Форма	Biçim
+Другая фигура или рамка картинки	Başka bir şekil veya resim çerçevesi
+Цвет, толщина, штрих и концы линии	Çizginin rengi, kalınlığı, kesik deseni ve uçları
+Прозрачность, тень и скругление углов	Saydamlık, gölge ve yuvarlak köşeler
+Порядок, выравнивание, размер	Sıra, hizalama, boyut
+Выше или ниже других объектов, по краю или по центру, точные числа	Diğer nesnelerin üstünde veya altında, kenara ya da ortaya, kesin değerler
+Ещё раз Ctrl+D повторит и сдвиг	Ctrl+D’ye yeniden basmak kaydırmayı da yineler
+Дублировать слайд	Slaydı çoğalt
+Копировать стиль	Stili kopyala
+Вставить стиль	Stili yapıştır
+Таблицы и схемы нельзя сгруппировать	Tablolar ve şemalar gruplanamaz
+Объект заблокирован	Nesne kilitli
+Заблокировать	Kilitle
+Разблокировать	Kilidi aç
+Стиль скопирован	Stil kopyalandı
+Удалить слайды	Slaytları sil
+ · выделено: %d, %.0f × %.0f пт	 · seçili: %d, %.0f × %.0f pt
+Щёлкните по нужному цвету на странице	Sayfada istediğiniz renge tıklayın
+Взять со страницы	Sayfadan al
+Переход цвета	Renk geçişi
+Строки и столбцы	Satırlar ve sütunlar
+Границы ячеек можно тянуть мышью, Tab переходит к следующей ячейке	Hücre kenarlıklarını fareyle sürükleyin; Tab sonraki hücreye geçer
+Одинаковые столбцы	Eşit sütunlar
+X %.0f  Y %.0f мм	X %.0f  Y %.0f mm
+%.0f мм	%.0f mm
+Ширина	Genişlik
+Высота	Yükseklik
+Угол	Açı
+мм	mm
+Вставить сюда	Buraya yapıştır
+Добавить текст	Metin ekle
+Добавить картинку…	Resim ekle…
+Написать текст	Metin yaz
+Размер и положение…	Boyut ve konum…
+Новая страница	Yeni sayfa
+Дублировать страницу	Sayfayı çoğalt
+Переместить страницу	Sayfayı taşı
+Страница добавлена	Sayfa eklendi
+Страница скопирована	Sayfa çoğaltıldı
+Страница перемещена	Sayfa taşındı
+Переместить выше	Yukarı taşı
+Переместить ниже	Aşağı taşı
+Ничего не найдено	Hiçbir şey bulunamadı
+Найти значок	Simge bul
+Все страницы…	Tüm sayfalar…
+Не удалось вставить слайды	Slaytlar yapıştırılamadı
+Выберите формат слайдов и оформление. Текст, фигуры и картинки потом можно менять как угодно.	Slayt boyutunu ve tasarımı seçin. Metin, şekiller ve resimler sonradan istediğiniz gibi değiştirilebilir.
+Формат слайда	Slayt boyutu
+Слайды внутри	İçindeki slaytlar
+Направление	Yön
+Куда падает тень. Alt — поворот без шага	Gölgenin düştüğü yön. Alt: adımsız döndürme
+Размытие, пт	Bulanıklık, pt
+Расстояние, пт	Uzaklık, pt
+Свободно	Serbest
+Как у картинки	Resimdeki gibi
+Обрезать картинку	Resmi kırp
+Нажмите, чтобы добавить картинку	Resim eklemek için tıklayın
+Отчёт о работе	Çalışma raporu
+Отдел или компания	Bölüm veya şirket
+Имя докладчика	Konuşmacının adı
+Главное за период	Dönemin özeti
+новых клиентов	yeni müşteri
+рост выручки	gelir artışı
+средняя оценка	ortalama puan
+Самый важный результат одним предложением	En önemli sonuç, tek cümleyle
+Что на него повлияло	Onu ne etkiledi
+Что это значит для следующего периода	Gelecek dönem için anlamı
+Выручка растёт третий квартал подряд	Gelir üst üste üçüncü çeyrekte artıyor
+%d кв.	%d. çey.
+Вывод	Sonuç
+Одна мысль, которую должен запомнить слушатель. Напишите её простыми словами.	Dinleyicinin aklında kalacak tek düşünce. Yalın sözlerle yazın.
+План и факт	Plan ve gerçekleşen
+Показатель	Gösterge
+Факт	Gerçekleşen
+Выручка	Gelir
+Расходы	Giderler
+Прибыль	Kâr
+Новые клиенты	Yeni müşteriler
+Подпись к таблице: период, единицы и источник данных	Tablo açıklaması: dönem, birimler ve veri kaynağı
+Что помогло и что мешало	Ne yardımcı oldu, ne engelledi
+Помогло	Yardımcı oldu
+Решение, которое сработало	İşe yarayan karar
+Сильная сторона команды	Ekibin güçlü yanı
+Внешние условия	Dış koşullar
+Мешало	Engelledi
+Чего не хватило	Eksik olan
+Где потеряли время	Zaman kaybedilen yer
+Что изменим	Neyi değiştireceğiz
+Следующие шаги	Sonraki adımlar
+Подготовка	Hazırlık
+Проверка	Kontrol
+Итоги	Sonuçlar
+Что делаем, кто отвечает и к какому сроку	Ne yapılacak, kim sorumlu, ne zamana kadar
+Название продукта	Ürün adı
+Одной фразой: что это и для кого	Tek cümleyle: nedir ve kimin için
+Люди тратят часы на то, что можно сделать за минуту	İnsanlar bir dakikada yapılabilecek işe saatler harcıyor
+Проблема, которую мы решаем	Çözdüğümüz sorun
+Наше решение	Çözümümüz
+Быстро	Hızlı
+Просто	Kolay
+Выгодно	Kazançlı
+Одно-два предложения о том, что получает клиент	Müşterinin ne kazandığına dair bir iki cümle
+Весь рынок	Tüm pazar
+Доступный нам	Erişebileceğimiz
+Цель на три года	Üç yıllık hedef
+%s млн	%s M
+Мы растём	Büyüyoruz
+за полгода выросло число пользователей	altı ayda kullanıcı artışı
+Основатель	Kurucu
+Продукт	Ürün
+Разработка	Geliştirme
+Продажи	Satış
+Давайте сделаем это вместе	Bunu birlikte yapalım
+Что нам нужно и на что пойдут средства	Neye ihtiyacımız var ve para nereye harcanacak
+Тема урока	Ders konusu
+Предмет, класс, имя учителя	Ders, sınıf, öğretmenin adı
+План урока	Ders planı
+Вспомним прошлую тему	Geçen konuyu hatırlayalım
+Узнаем новое	Yeni şeyler öğrenelim
+Решим задачи вместе	Soruları birlikte çözelim
+Проверим себя	Kendimizi sınayalım
+%d мин	%d dk
+Новое понятие	Yeni kavram
+Определение	Tanım
+Объясните новое слово одной короткой фразой	Yeni sözcüğü kısa bir cümleyle açıklayın
+Пример из жизни	Hayattan bir örnek
+Где это пригодится	Nerede işe yarar
+Сравним	Karşılaştıralım
+Сходства	Benzerlikler
+Первый признак	Birinci özellik
+Второй признак	İkinci özellik
+Третий признак	Üçüncü özellik
+Различия	Farklar
+Проверьте себя	Kendinizi sınayın
+Напишите здесь вопрос. Правильный ответ только один.	Soruyu buraya yazın. Yalnızca bir yanıt doğru.
+Вариант %d	Seçenek %d
+Домашнее задание	Ev ödevi
+Прочитать параграф и ответить на вопросы	Bölümü okuyup soruları yanıtlamak
+Решить две задачи на выбор	Seçtiğiniz iki soruyu çözmek
+Придумать свой пример	Kendi örneğinizi bulmak
+Срок сдачи и куда прислать работу	Teslim tarihi ve ödevin gönderileceği yer
+Чем вы занимаетесь	Ne yaptığınız
+Обо мне	Hakkımda
+Опыт и образование	Deneyim ve eğitim
+Что вы умеете лучше всего	En iyi yaptığınız şey
+С кем уже работали	Birlikte çalıştıklarınız
+Избранные работы	Seçilmiş işler
+Проект %d	Proje %d
+Что сделано и для кого	Ne yapıldı ve kimin için
+Название проекта	Proje adı
+Задача, ваше решение и результат. Двух-трёх предложений достаточно: остальное расскажет картинка.	Görev, çözümünüz ve sonuç. İki üç cümle yeter: gerisini resim anlatır.
+«Отзыв клиента, которым вы гордитесь»	“Gurur duyduğunuz bir müşteri yorumu”
+Имя клиента, компания	Müşterinin adı, şirket
+Почта	E-posta
+Телефон	Telefon
+Сайт	Web sitesi
+Название события	Etkinlik adı
+Коротко о том, зачем прийти	Kısaca: neden gelmeli
+Дата, время и место	Tarih, saat ve yer
+Встреча гостей	Konukların karşılanması
+Открытие и первое выступление	Açılış ve ilk konuşma
+Мастер-классы	Atölyeler
+Музыка и общение	Müzik ve sohbet
+Кто выступает	Konuşmacılar
+Чем известен и о чём расскажет	Neyle tanınıyor ve ne anlatacak
+Событие в цифрах	Sayılarla etkinlik
+гостей	konuk
+выступлений	konuşma
+площадки	sahne
+вечер, который запомнится	unutulmaz akşam
+Как добраться	Ulaşım
+Улица, дом, вход	Sokak, numara, giriş
+Ближайшая остановка	En yakın durak
+Где оставить машину	Araç park yeri
+Ждём вас!	Sizi bekliyoruz!
+Как зарегистрироваться и до какого числа	Nasıl ve ne zamana kadar kayıt olunur
+Название презентации	Sunum başlığı
+Одна мысль на слайд. Так её услышат.	Her slaytta tek düşünce. Böylece duyulur.
+Пояснение, если оно нужно	Gerekirse açıklama
+Три причины	Üç neden
+Первая причина	Birinci neden
+Вторая причина	İkinci neden
+Третья причина	Üçüncü neden
+Короткое объяснение в две-три строки	İki üç satırlık kısa açıklama
+Главная цифра	En önemli sayı
+Что показывает эта цифра	Bu sayı neyi gösteriyor
+Объясните, почему она важна, и сравните с чем-то знакомым слушателю.	Neden önemli olduğunu açıklayın ve dinleyicinin bildiği bir şeyle karşılaştırın.
+Было и стало	Önce ve sonra
+Было	Önce
+Как всё устроено сейчас	Şu an nasıl işliyor
+Что в этом неудобно	Neresi kullanışsız
+Стало	Sonra
+Что изменится	Ne değişecek
+Какой будет результат	Sonuç ne olacak
+Спасибо!	Teşekkürler!
+Вопросы?	Sorular?
+С чего всё началось	Her şey nasıl başladı
+Что мы узнали	Neler öğrendik
+Что предлагаем	Ne öneriyoruz
+Что дальше	Sırada ne var
+Какой вопрос стоял перед нами	Önümüzdeki soru neydi
+Почему он важен именно сейчас	Neden tam şimdi önemli
+Кого он касается	Kimi ilgilendiriyor
+Что уже пробовали сделать	Daha önce ne denendi
+Источник данных и число ответов	Veri kaynağı ve yanıt sayısı
+Суть предложения в одном абзаце.	Önerinin özü tek paragrafta.
+Картинка справа показывает, как это будет выглядеть.	Sağdaki resim nasıl görüneceğini gösterir.
+«Цитата, которая объясняет всё лучше нас»	“Her şeyi bizden iyi anlatan bir alıntı”
+Автор цитаты	Alıntının sahibi
+Решение, которое нужно принять сегодня	Bugün verilmesi gereken karar
+Пустая	Boş
+Отчёт	Rapor
+Питч	Tanıtım
+Урок	Ders
+Портфолио	Portfolyo
+Событие	Etkinlik
+Минимализм, тёмная	Yalın, koyu
+Минимализм, светлая	Yalın, açık
+Номер слайда	Slayt numarası
+Титульный слайд	Başlık slaydı
+Заголовок и текст	Başlık ve metin
+Две колонки	İki sütun
+Начало раздела	Bölüm başlığı
+Картинка и текст	Resim ve metin
+Большая картинка	Büyük resim
+Три картинки	Üç resim
+Главная мысль	Ana düşünce
+Только заголовок	Yalnızca başlık
+Пустой слайд	Boş slayt
+Скругление %g пт	Yuvarlama %g pt
+Все углы	Tüm köşeler
+Каждый угол	Her köşe
+С заливкой	Dolgulu
+Только контур	Yalnızca çerçeve
+Точка у угла скругляет только его. То же даёт Alt	Köşedeki nokta yalnızca o köşeyi yuvarlar. Alt da aynısını yapar
+Вынуть картинку из фигуры	Resmi şekilden çıkar
+Поместить картинку в фигуру	Resmi şeklin içine yerleştir
+Убрать фон	Arka planı kaldır
+Восстановить фон	Arka planı geri yükle
+Допуск цвета	Renk toleransı
+Оставить	Koru
+Щёлкните по месту на картинке, чтобы оставить или стереть его	Korumak veya silmek için resimde bir yere tıklayın
+Фон этой картинки убрать нельзя	Bu resmin arka planı kaldırılamaz
+Любая фигура. Перетащите картинку на фигуру или вставьте её, когда фигура выбрана	Herhangi bir şekil. Resmi bir şeklin üzerine sürükleyin veya şekil seçiliyken yapıştırın
+На этом компьютере, без сети. Щелчками по картинке можно поправить	Bu bilgisayarda, ağ olmadan. Düzeltmek için resme tıklayın
+Файлы с паролем	Parolalı dosyalar
+Карта мира в диаграммах	Grafiklerde dünya haritası
+Принтер…	Yazıcı…
+Программы по умолчанию выбираются в настройках системы: Docs уже есть в списке для документов, таблиц, презентаций и PDF.	Varsayılan uygulamalar sistem ayarlarında seçilir: Docs belgeler, tablolar, sunular ve PDF listesinde zaten var.
+Открыть настройки системы	Sistem ayarlarını aç
+Шрифты, совместимые с Office	Office ile uyumlu yazı tipleri

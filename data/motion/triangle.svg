@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-triangle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-triangle-1{0%{opacity:0.38}74%{opacity:0.38}100%{opacity:0}}
+.doc-triangle-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-triangle-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-triangle-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-triangle-3{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-triangle-3{transition:stroke-dashoffset 150ms ease-out,fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-triangle:hover .doc-triangle-1,.i-triangle.hover .doc-triangle-1{animation:doc-triangle-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-triangle:hover .doc-triangle-2,.i-triangle.hover .doc-triangle-2{animation:doc-triangle-2 220ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-triangle:hover .doc-triangle-3,.i-triangle.hover .doc-triangle-3{fill-opacity:0.1;transition:fill-opacity 130ms cubic-bezier(.28,.52,.28,1) 90ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" stroke-width="2" data-part="guide2" class="doc-triangle-1" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" data-part="p0" pathLength="1" class="doc-triangle-2 doc-triangle-3" fill="currentColor" />
+  </g>
+</svg>

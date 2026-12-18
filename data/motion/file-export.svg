@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-file-export" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-file-export-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-file-export-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-file-export-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-file-export:hover .doc-file-export-1,.i-file-export.hover .doc-file-export-1{transform:translate(1.7px,-0.25px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-file-export:hover .doc-file-export-2,.i-file-export.hover .doc-file-export-2{transform:translate(-1.7px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-file-export:hover .doc-file-export-3,.i-file-export.hover .doc-file-export-3{transform:translate(-1.7px,0px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" data-part="ear" class="doc-file-export-2" />
+    <path d="M11.5 21h-4.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v5" data-part="page" class="doc-file-export-3" />
+    <path d="M14 19h7m-3 -3l3 3l-3 3" stroke-width="2" data-part="detail3" class="doc-file-export-1" />
+  </g>
+</svg>

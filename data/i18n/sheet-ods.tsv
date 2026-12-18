@@ -1,0 +1,26 @@
+Файл слишком большой для формата ODS	The file is too large for the ODS format
+Не удалось разобрать исходный файл	The original file can't be parsed
+Не удалось собрать файл ODS из исходного	The ODS file can't be put together from the original
+цифровая подпись	digital signature
+журнал изменений	tracked changes
+диаграммы (станут картинками)	charts (will become pictures)
+оформление таблиц	table styles
+часть условий фильтра	some filter conditions
+Файл повреждён: в нём нет таблиц (content.xml)	The file is damaged: there are no tables in it (content.xml)
+Файл повреждён: не удалось прочитать таблицы	The file is damaged: its tables can't be read
+макросы	macros
+диаграммы	charts
+листы-диаграммы	chart sheets
+сводные таблицы	pivot tables
+элементы управления	form controls
+вложенные объекты	embedded objects
+часть фигур	some shapes
+часть изображений	some pictures
+часть формул (останутся значения)	some formulas (their values stay)
+ссылки на другие файлы	links to other files
+шкалы и значки условного форматирования	color scales and icons of conditional formatting
+строки после 65536-й и столбцы после IV	rows after 65536 and columns after IV
+сценарии	scenarios
+внешние запросы	external queries
+представления листов	sheet views
+часть проверок данных	some data validation rules

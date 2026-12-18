@@ -1,0 +1,36 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-arrows-maximize" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-arrows-maximize-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-maximize-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-maximize-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-maximize-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-arrows-maximize-5{transform-origin:12px 12px;transform:scale(0);opacity:0;transition:all 125ms}
+@media (prefers-reduced-motion:no-preference){
+.i-arrows-maximize:hover .doc-arrows-maximize-1,.i-arrows-maximize.hover .doc-arrows-maximize-1{transform:translate(-1.9px,-1.9px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-maximize:hover .doc-arrows-maximize-2,.i-arrows-maximize.hover .doc-arrows-maximize-2{transform:translate(1.9px,-1.9px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-maximize:hover .doc-arrows-maximize-3,.i-arrows-maximize.hover .doc-arrows-maximize-3{transform:translate(-1.9px,1.9px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-maximize:hover .doc-arrows-maximize-4,.i-arrows-maximize.hover .doc-arrows-maximize-4{transform:translate(1.9px,1.9px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-arrows-maximize:hover .doc-arrows-maximize-5,.i-arrows-maximize.hover .doc-arrows-maximize-5{transform:scale(1);opacity:1;transition:transform 136ms cubic-bezier(.2,.8,.25,1.25) 64ms,opacity 80ms 64ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <g data-part="tr" class="doc-arrows-maximize-2">
+      <path d="M16 4l4 0l0 4" />
+      <path d="M14 10l6 -6" />
+    </g>
+    <g data-part="bl" class="doc-arrows-maximize-3">
+      <path d="M8 20l-4 0l0 -4" />
+      <path d="M4 20l6 -6" />
+    </g>
+    <g data-part="br" class="doc-arrows-maximize-4">
+      <path d="M16 20l4 0l0 -4" />
+      <path d="M14 14l6 6" />
+    </g>
+    <g data-part="tl" class="doc-arrows-maximize-1">
+      <path d="M8 4l-4 0l0 4" />
+      <path d="M4 4l6 6" />
+    </g>
+    <path d="M10 10h4v4h-4Z" stroke-width="1.45" data-part="detail5" class="doc-arrows-maximize-5" />
+  </g>
+</svg>

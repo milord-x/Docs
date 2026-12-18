@@ -1,0 +1,30 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-presentation" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-presentation-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-presentation-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-presentation-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-presentation-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-presentation-3{transform-origin:12px 4px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-presentation-4{transform-origin:12px 4px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-presentation-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-presentation-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-presentation-4{transition:stroke-dashoffset 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-presentation:hover .doc-presentation-1,.i-presentation.hover .doc-presentation-1{animation:doc-presentation-1 175ms cubic-bezier(.32,.06,.34,1) 25ms both;opacity:0;transition:none}
+.i-presentation:hover .doc-presentation-2,.i-presentation.hover .doc-presentation-2{animation:doc-presentation-2 175ms cubic-bezier(.25,.05,.36,1) 25ms both;stroke-dashoffset:0;transition:none}
+.i-presentation:hover .doc-presentation-3,.i-presentation.hover .doc-presentation-3{transform:translate(0px,0px) rotate(0deg) scale(1,1.16);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-presentation:hover .doc-presentation-4,.i-presentation.hover .doc-presentation-4{transform:translate(0px,0px) rotate(0deg) scale(1,1.16);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-presentation:hover .doc-presentation-5,.i-presentation.hover .doc-presentation-5{transform:translate(0px,1.92px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-presentation:hover .doc-presentation-6,.i-presentation.hover .doc-presentation-6{transform:translate(0px,1.92px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 4l18 0" data-part="top" />
+    <path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10" data-part="board" class="doc-presentation-3" />
+    <path d="M12 16l0 4" data-part="leg" class="doc-presentation-5" />
+    <path d="M9 20l6 0" data-part="foot" class="doc-presentation-6" />
+    <path d="M8 12l3 -3l2 2l3 -3" stroke-width="2" data-part="guide6" class="doc-presentation-1" />
+    <path d="M8 12l3 -3l2 2l3 -3" data-part="chart" pathLength="1" class="doc-presentation-2 doc-presentation-4" />
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-text-color" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-text-color-1{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-text-color-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-text-color-3{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-text-color-2{transition:stroke-width 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-text-color:hover .doc-text-color-1,.i-text-color.hover .doc-text-color-1{stroke-width:4;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-text-color:hover .doc-text-color-2,.i-text-color.hover .doc-text-color-2{transform:translate(0px,0px) rotate(0deg) scale(1.25,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-text-color:hover .doc-text-color-3,.i-text-color.hover .doc-text-color-3{stroke-width:2.45;transition:stroke-width 140ms cubic-bezier(.28,.52,.28,1) 60ms}
+.i-text-color:hover .doc-text-color-2,.i-text-color.hover .doc-text-color-2{transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms,transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <g data-part="letter" class="doc-text-color-3">
+      <path d="M9 15v-7a3 3 0 0 1 6 0v7" />
+      <path d="M9 11h6" />
+    </g>
+    <path d="M5 19h14" data-part="bar" class="doc-text-color-1 doc-text-color-2" />
+  </g>
+</svg>

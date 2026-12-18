@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-letter-case-lower" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-letter-case-lower-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.6)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-letter-case-lower-1{transform-origin:12px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-letter-case-lower-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.6)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-letter-case-lower-2{transform-origin:12px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-letter-case-lower-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.6)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-letter-case-lower-3{transform-origin:12px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-letter-case-lower-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1.6)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-letter-case-lower-4{transform-origin:12px 19px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-letter-case-lower:hover .doc-letter-case-lower-1,.i-letter-case-lower.hover .doc-letter-case-lower-1{animation:doc-letter-case-lower-1 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-letter-case-lower:hover .doc-letter-case-lower-2,.i-letter-case-lower.hover .doc-letter-case-lower-2{animation:doc-letter-case-lower-2 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-letter-case-lower:hover .doc-letter-case-lower-3,.i-letter-case-lower.hover .doc-letter-case-lower-3{animation:doc-letter-case-lower-3 203ms cubic-bezier(.34,.06,.27,1) 37ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-letter-case-lower:hover .doc-letter-case-lower-4,.i-letter-case-lower.hover .doc-letter-case-lower-4{animation:doc-letter-case-lower-4 203ms cubic-bezier(.34,.06,.27,1) 37ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M6.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0" data-part="a1" class="doc-letter-case-lower-1" />
+    <path d="M10 12v7" data-part="s1" class="doc-letter-case-lower-2" />
+    <path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0" data-part="a2" class="doc-letter-case-lower-3" />
+    <path d="M21 12v7" data-part="s2" class="doc-letter-case-lower-4" />
+  </g>
+</svg>

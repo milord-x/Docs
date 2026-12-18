@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-letter-case" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-letter-case-1{transform-origin:6px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-letter-case-2{transform-origin:17px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-letter-case-3{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-letter-case:hover .doc-letter-case-1,.i-letter-case.hover .doc-letter-case-1{transform:translate(0px,0px) rotate(0deg) scale(1,0.78);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-letter-case:hover .doc-letter-case-2,.i-letter-case.hover .doc-letter-case-2{transform:translate(0px,0px) rotate(0deg) scale(1,1.48);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-letter-case:hover .doc-letter-case-3,.i-letter-case.hover .doc-letter-case-3{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 45ms,stroke-dashoffset 155ms cubic-bezier(.36,.02,.4,1) 45ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <g data-part="lo" class="doc-letter-case-2">
+      <path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0" />
+      <path d="M21 12v7" />
+    </g>
+    <g data-part="up" class="doc-letter-case-1">
+      <path d="M3 19v-10.5a3.5 3.5 0 0 1 7 0v10.5" />
+      <path d="M3 13h7" />
+    </g>
+    <path d="M3 22h18" stroke-width="1.3" data-part="detail3" pathLength="1" class="doc-letter-case-3" />
+  </g>
+</svg>

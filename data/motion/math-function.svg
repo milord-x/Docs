@@ -1,0 +1,27 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-math-function" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-math-function-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-math-function-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-math-function-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-math-function-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-math-function-3{transform-origin:18px 15px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-math-function-4{transform-origin:18px 15px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-math-function-5{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-math-function-5{stroke-width:2;transition:stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-math-function:hover .doc-math-function-1,.i-math-function.hover .doc-math-function-1{animation:doc-math-function-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-math-function:hover .doc-math-function-2,.i-math-function.hover .doc-math-function-2{animation:doc-math-function-2 200ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-math-function:hover .doc-math-function-3,.i-math-function.hover .doc-math-function-3{transform:translate(0px,0px) rotate(90deg) scale(1,1);transition:transform 162ms cubic-bezier(.28,.52,.28,1.16) 38ms}
+.i-math-function:hover .doc-math-function-4,.i-math-function.hover .doc-math-function-4{transform:translate(0px,0px) rotate(90deg) scale(1,1);transition:transform 162ms cubic-bezier(.28,.52,.28,1.16) 38ms}
+.i-math-function:hover .doc-math-function-5,.i-math-function.hover .doc-math-function-5{animation:doc-math-function-5 150ms cubic-bezier(.34,.06,.27,1) 50ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 19a2 2 0 0 0 2 2c2 0 2 -4 3 -9s1 -9 3 -9a2 2 0 0 1 2 2" stroke-width="2" data-part="guide5" class="doc-math-function-1" />
+    <path d="M3 19a2 2 0 0 0 2 2c2 0 2 -4 3 -9s1 -9 3 -9a2 2 0 0 1 2 2" data-part="f" pathLength="1" class="doc-math-function-2" />
+    <path d="M5 12h6" data-part="bar" class="doc-math-function-5" />
+    <path d="M15 12l6 6" data-part="x1" class="doc-math-function-3" />
+    <path d="M15 18l6 -6" data-part="x2" class="doc-math-function-4" />
+  </g>
+</svg>

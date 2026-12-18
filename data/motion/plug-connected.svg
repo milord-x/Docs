@@ -1,0 +1,43 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-plug-connected" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-plug-connected-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-5{opacity:1;transition:opacity 150ms ease-out}
+.doc-plug-connected-6{opacity:1;transition:opacity 150ms ease-out}
+.doc-plug-connected-7{transform-origin:3px 21px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-8{transform-origin:21px 3px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-connected-9{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-plug-connected-10{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-plug-connected-9{transition:transform 150ms cubic-bezier(.3,0,.25,1),fill-opacity 150ms ease-out}
+.doc-plug-connected-10{transition:transform 150ms cubic-bezier(.3,0,.25,1),fill-opacity 150ms ease-out}
+.doc-plug-connected-5{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+.doc-plug-connected-6{transition:transform 150ms cubic-bezier(.3,0,.25,1),opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-plug-connected:hover .doc-plug-connected-1,.i-plug-connected.hover .doc-plug-connected-1{transform:translate(1.28px,-1.28px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-2,.i-plug-connected.hover .doc-plug-connected-2{transform:translate(1.28px,-1.28px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-3,.i-plug-connected.hover .doc-plug-connected-3{transform:translate(1.28px,-1.28px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-4,.i-plug-connected.hover .doc-plug-connected-4{transform:translate(-1.28px,1.28px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-5,.i-plug-connected.hover .doc-plug-connected-5{opacity:0;transition:opacity 142ms cubic-bezier(.28,.52,.28,1) 58ms}
+.i-plug-connected:hover .doc-plug-connected-6,.i-plug-connected.hover .doc-plug-connected-6{opacity:0;transition:opacity 142ms cubic-bezier(.28,.52,.28,1) 58ms}
+.i-plug-connected:hover .doc-plug-connected-7,.i-plug-connected.hover .doc-plug-connected-7{transform:translate(0px,0px) rotate(0deg) scale(1.512,1.512);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-8,.i-plug-connected.hover .doc-plug-connected-8{transform:translate(0px,0px) rotate(0deg) scale(1.512,1.512);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-plug-connected:hover .doc-plug-connected-9,.i-plug-connected.hover .doc-plug-connected-9{fill-opacity:0.2;transition:fill-opacity 100ms cubic-bezier(.28,.52,.28,1) 100ms}
+.i-plug-connected:hover .doc-plug-connected-10,.i-plug-connected.hover .doc-plug-connected-10{fill-opacity:0.2;transition:fill-opacity 100ms cubic-bezier(.28,.52,.28,1) 100ms}
+.i-plug-connected:hover .doc-plug-connected-9,.i-plug-connected.hover .doc-plug-connected-9{transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms,fill-opacity 100ms cubic-bezier(.28,.52,.28,1) 100ms}
+.i-plug-connected:hover .doc-plug-connected-10,.i-plug-connected.hover .doc-plug-connected-10{transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms,fill-opacity 100ms cubic-bezier(.28,.52,.28,1) 100ms}
+.i-plug-connected:hover .doc-plug-connected-5,.i-plug-connected.hover .doc-plug-connected-5{transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms,opacity 142ms cubic-bezier(.28,.52,.28,1) 58ms}
+.i-plug-connected:hover .doc-plug-connected-6,.i-plug-connected.hover .doc-plug-connected-6{transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms,opacity 142ms cubic-bezier(.28,.52,.28,1) 58ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1 -5 -5l1.5 -1.5" data-part="a" class="doc-plug-connected-1 doc-plug-connected-9" fill="currentColor" />
+    <path d="M17 12l-5 -5l1.5 -1.5a3.536 3.536 0 1 1 5 5l-1.5 1.5" data-part="b" class="doc-plug-connected-4 doc-plug-connected-10" fill="currentColor" />
+    <path d="M3 21l2.5 -2.5" data-part="ca" class="doc-plug-connected-7" />
+    <path d="M18.5 5.5l2.5 -2.5" data-part="cb" class="doc-plug-connected-8" />
+    <path d="M10 11l-2 2" data-part="pa" class="doc-plug-connected-2 doc-plug-connected-5" />
+    <path d="M13 14l-2 2" data-part="pb" class="doc-plug-connected-3 doc-plug-connected-6" />
+  </g>
+</svg>

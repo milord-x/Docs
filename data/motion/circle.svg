@@ -1,0 +1,26 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-circle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-circle-1{0%{opacity:0.24}74%{opacity:0.24}100%{opacity:0}}
+.doc-circle-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-circle-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-circle-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-circle-3{0%{opacity:0}15%{opacity:0.65}82%{opacity:0.65}100%{opacity:0}}
+.doc-circle-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-circle-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(-350deg) scale(1,1)}}
+.doc-circle-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-circle-4{transition:opacity 150ms ease-out,transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-circle:hover .doc-circle-1,.i-circle.hover .doc-circle-1{animation:doc-circle-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-circle:hover .doc-circle-2,.i-circle.hover .doc-circle-2{animation:doc-circle-2 200ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-circle:hover .doc-circle-3,.i-circle.hover .doc-circle-3{animation:doc-circle-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-circle:hover .doc-circle-4,.i-circle.hover .doc-circle-4{animation:doc-circle-4 200ms cubic-bezier(.25,.05,.36,1) 0ms both;transform:translate(0px,0px) rotate(-350deg) scale(1,1);transition:none}
+.i-circle:hover .doc-circle-4,.i-circle.hover .doc-circle-4{animation:doc-circle-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-circle-4 200ms cubic-bezier(.25,.05,.36,1) 0ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" stroke-width="2" data-part="guide2" class="doc-circle-1" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" data-part="p0" pathLength="1" class="doc-circle-2" />
+    <path d="M12 12H3" stroke-width="1.25" data-part="detail3" class="doc-circle-3 doc-circle-4" />
+  </g>
+</svg>

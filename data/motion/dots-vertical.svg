@@ -1,0 +1,27 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-dots-vertical" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-dots-vertical-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-dots-vertical-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-dots-vertical-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-dots-vertical-4{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-dots-vertical-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-dots-vertical-6{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-dots-vertical:hover .doc-dots-vertical-1,.i-dots-vertical.hover .doc-dots-vertical-1{transform:translate(-6px,0px) rotate(0deg) scale(1,1);transition:transform 240ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-dots-vertical:hover .doc-dots-vertical-2,.i-dots-vertical.hover .doc-dots-vertical-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 45ms,stroke-dashoffset 195ms cubic-bezier(.36,.02,.4,1) 45ms}
+.i-dots-vertical:hover .doc-dots-vertical-3,.i-dots-vertical.hover .doc-dots-vertical-3{transform:translate(-6px,0px) rotate(0deg) scale(1,1);transition:transform 218ms cubic-bezier(.28,.52,.28,1.16) 22ms}
+.i-dots-vertical:hover .doc-dots-vertical-4,.i-dots-vertical.hover .doc-dots-vertical-4{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 67ms,stroke-dashoffset 173ms cubic-bezier(.36,.02,.4,1) 67ms}
+.i-dots-vertical:hover .doc-dots-vertical-5,.i-dots-vertical.hover .doc-dots-vertical-5{transform:translate(-6px,0px) rotate(0deg) scale(1,1);transition:transform 196ms cubic-bezier(.28,.52,.28,1.16) 44ms}
+.i-dots-vertical:hover .doc-dots-vertical-6,.i-dots-vertical.hover .doc-dots-vertical-6{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 89ms,stroke-dashoffset 151ms cubic-bezier(.36,.02,.4,1) 89ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d2" class="doc-dots-vertical-3" />
+    <path d="M11 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d3" class="doc-dots-vertical-5" />
+    <path d="M11 5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="d1" class="doc-dots-vertical-1" />
+    <path d="M11 5h8" stroke-width="1.8" data-part="detail4" pathLength="1" class="doc-dots-vertical-2" />
+    <path d="M11 12h8" stroke-width="1.8" data-part="detail5" pathLength="1" class="doc-dots-vertical-4" />
+    <path d="M11 19h8" stroke-width="1.8" data-part="detail6" pathLength="1" class="doc-dots-vertical-6" />
+  </g>
+</svg>

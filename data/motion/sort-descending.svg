@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-sort-descending" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-sort-descending-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-descending-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-descending-3{transform-origin:4px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-descending-4{transform-origin:4px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-descending-5{transform-origin:4px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-sort-descending:hover .doc-sort-descending-1,.i-sort-descending.hover .doc-sort-descending-1{transform:translate(0px,2px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-sort-descending:hover .doc-sort-descending-2,.i-sort-descending.hover .doc-sort-descending-2{transform:translate(0px,2px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-sort-descending:hover .doc-sort-descending-3,.i-sort-descending.hover .doc-sort-descending-3{transform:translate(0px,0px) rotate(0deg) scale(1.18,1);transition:transform 160ms cubic-bezier(.28,.52,.28,1.16) 60ms}
+.i-sort-descending:hover .doc-sort-descending-4,.i-sort-descending.hover .doc-sort-descending-4{transform:translate(0px,0px) rotate(0deg) scale(0.88,1);transition:transform 190ms cubic-bezier(.28,.52,.28,1.16) 30ms}
+.i-sort-descending:hover .doc-sort-descending-5,.i-sort-descending.hover .doc-sort-descending-5{transform:translate(0px,0px) rotate(0deg) scale(0.52,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 6l9 0" data-part="l1" class="doc-sort-descending-3" />
+    <path d="M4 12l7 0" data-part="l2" class="doc-sort-descending-4" />
+    <path d="M4 18l7 0" data-part="l3" class="doc-sort-descending-5" />
+    <path d="M15 15l3 3l3 -3" data-part="head" class="doc-sort-descending-1" />
+    <path d="M18 6l0 12" data-part="shaft" class="doc-sort-descending-2" />
+  </g>
+</svg>

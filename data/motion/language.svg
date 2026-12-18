@@ -1,0 +1,31 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-language" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-language-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1px) rotate(0deg) scale(1.12,1.12)}100%{transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82)}}
+.doc-language-1{transform-origin:7px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-language-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1px) rotate(0deg) scale(1.12,1.12)}100%{transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82)}}
+.doc-language-2{transform-origin:7px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-language-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1px) rotate(0deg) scale(1.12,1.12)}100%{transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82)}}
+.doc-language-3{transform-origin:7px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-language-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,-1px) rotate(0deg) scale(1.12,1.12)}100%{transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82)}}
+.doc-language-4{transform-origin:7px 8px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-language-5{transform-origin:16px 16px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-language-6{transform-origin:16px 16px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-language:hover .doc-language-1,.i-language.hover .doc-language-1{animation:doc-language-1 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82);transition:none}
+.i-language:hover .doc-language-2,.i-language.hover .doc-language-2{animation:doc-language-2 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82);transition:none}
+.i-language:hover .doc-language-3,.i-language.hover .doc-language-3{animation:doc-language-3 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82);transition:none}
+.i-language:hover .doc-language-4,.i-language.hover .doc-language-4{animation:doc-language-4 240ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,1px) rotate(0deg) scale(0.82,0.82);transition:none}
+.i-language:hover .doc-language-5,.i-language.hover .doc-language-5{transform:translate(-1px,-1px) rotate(0deg) scale(1.24,1.24);transition:transform 185ms cubic-bezier(.28,.52,.28,1.16) 55ms}
+.i-language:hover .doc-language-6,.i-language.hover .doc-language-6{transform:translate(-1px,-1px) rotate(0deg) scale(1.24,1.24);transition:transform 185ms cubic-bezier(.28,.52,.28,1.16) 55ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629" data-part="g1" class="doc-language-1" />
+    <path d="M4 6.371h7" data-part="g2" class="doc-language-2" />
+    <path d="M5 9c0 2.144 2.252 3.908 6 4" data-part="g3" class="doc-language-3" />
+    <path d="M12 20l4 -9l4 9" data-part="a1" class="doc-language-5" />
+    <path d="M19.1 18h-6.2" data-part="a2" class="doc-language-6" />
+    <path d="M6.694 3l.793 .582" data-part="g4" class="doc-language-4" />
+  </g>
+</svg>

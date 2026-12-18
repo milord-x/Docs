@@ -1,0 +1,247 @@
+Слайды с заметками	Slides with notes
+Раздатка: по 2 слайда	Handout: 2 slides
+Раздатка: по 3 с линейками	Handout: 3 slides with lines
+Раздатка: по 6 слайдов	Handout: 6 slides
+Все слайды скрыты, печатать нечего	All slides are hidden, there is nothing to print
+Выделить всё	Select all
+Второй экран отключён, показ продолжается здесь	The second screen is gone, the show goes on here
+Подключён экран %s	Screen %s connected
+Подключён второй экран	A second screen is connected
+Показать на нём	Show on it
+У зрителей чёрный экран	The audience sees a black screen
+У зрителей белый экран	The audience sees a white screen
+Шаг %d из %d	Step %d of %d
+Сейчас	Now
+Далее	Next
+Далее: шаг %d	Next: step %d
+Далее: слайд %d	Next: slide %d
+Экран докладчика	Presenter view
+Завершить показ	End the show
+Заметки	Notes
+Идёт показ слайдов	A slide show is running
+Слайды	Slides
+%.1f см	%.1f cm
+Линия со стрелкой	Line with an arrow
+Начало и конец линии	Line ends
+Положение и размер, см	Position and size, cm
+Выровнять между собой	Align to each other
+Одинаковые промежутки	Equal spacing
+Одинаковые промежутки по горизонтали	Equal horizontal spacing
+Одинаковые промежутки по вертикали	Equal vertical spacing
+Цвета документа	Document colours
+Рамка картинки	Picture frame
+Другая фигура	Change shape
+Мягкая	Soft
+Глубокая	Deep
+Резкая	Sharp
+Скругление углов, пт	Corner radius, pt
+Показать всю картинку	Show the whole picture
+Обрезать	Crop
+Двойной щелчок по картинке. Тяните края, а саму картинку двигайте внутри рамки	Double-click a picture. Drag the edges, and move the picture itself inside the frame
+Форма	Shape
+Другая фигура или рамка картинки	Another shape or picture frame
+Цвет, толщина, штрих и концы линии	Colour, width, dash and line ends
+Прозрачность, тень и скругление углов	Transparency, shadow and rounded corners
+Порядок, выравнивание, размер	Order, alignment, size
+Выше или ниже других объектов, по краю или по центру, точные числа	Above or below other objects, by the edge or the centre, exact numbers
+Ещё раз Ctrl+D повторит и сдвиг	Ctrl+D again repeats the offset, too
+Дублировать слайд	Duplicate slide
+Копировать стиль	Copy style
+Вставить стиль	Paste style
+Таблицы и схемы нельзя сгруппировать	Tables and diagrams cannot be grouped
+Объект заблокирован	The object is locked
+Заблокировать	Lock
+Разблокировать	Unlock
+Стиль скопирован	Style copied
+Удалить слайды	Delete slides
+ · выделено: %d, %.0f × %.0f пт	 · selected: %d, %.0f × %.0f pt
+Не удалось вставить слайды	Could not paste the slides
+Выберите формат слайдов и оформление. Текст, фигуры и картинки потом можно менять как угодно.	Choose the slide size and a design. Text, shapes and pictures can all be changed later.
+Формат слайда	Slide size
+Слайды внутри	Slides inside
+Направление	Direction
+Куда падает тень. Alt — поворот без шага	Where the shadow falls. Alt turns without steps
+Размытие, пт	Blur, pt
+Расстояние, пт	Distance, pt
+Свободно	Free
+Как у картинки	As the picture
+Обрезать картинку	Crop the picture
+Нажмите, чтобы добавить картинку	Click to add a picture
+Отчёт о работе	Progress report
+Отдел или компания	Department or company
+Имя докладчика	Speaker’s name
+Главное за период	Key results
+новых клиентов	new customers
+рост выручки	revenue growth
+средняя оценка	average rating
+Самый важный результат одним предложением	The most important result in one sentence
+Что на него повлияло	What influenced it
+Что это значит для следующего периода	What it means for the next period
+Выручка растёт третий квартал подряд	Revenue is up for the third quarter in a row
+%d кв.	Q%d
+Вывод	Conclusion
+Одна мысль, которую должен запомнить слушатель. Напишите её простыми словами.	The one thought the audience should remember. Put it in plain words.
+План и факт	Plan and actual
+Показатель	Measure
+Факт	Actual
+Выручка	Revenue
+Расходы	Costs
+Прибыль	Profit
+Новые клиенты	New customers
+Подпись к таблице: период, единицы и источник данных	Table caption: period, units and data source
+Что помогло и что мешало	What helped and what got in the way
+Помогло	Helped
+Решение, которое сработало	A decision that worked
+Сильная сторона команды	A strength of the team
+Внешние условия	Outside conditions
+Мешало	Got in the way
+Чего не хватило	What was missing
+Где потеряли время	Where time was lost
+Что изменим	What we will change
+Следующие шаги	Next steps
+Подготовка	Preparation
+Проверка	Check
+Итоги	Results
+Что делаем, кто отвечает и к какому сроку	What, who is responsible and by when
+Название продукта	Product name
+Одной фразой: что это и для кого	One line: what it is and who it is for
+Люди тратят часы на то, что можно сделать за минуту	People spend hours on what could take a minute
+Проблема, которую мы решаем	The problem we solve
+Наше решение	Our solution
+Быстро	Fast
+Просто	Simple
+Выгодно	Good value
+Одно-два предложения о том, что получает клиент	One or two sentences on what the customer gets
+Весь рынок	Whole market
+Доступный нам	Within our reach
+Цель на три года	Three-year goal
+%s млн	%s M
+Мы растём	We are growing
+за полгода выросло число пользователей	more users in half a year
+Основатель	Founder
+Продукт	Product
+Разработка	Development
+Продажи	Sales
+Давайте сделаем это вместе	Let’s do it together
+Что нам нужно и на что пойдут средства	What we need and how the money will be spent
+Тема урока	Lesson topic
+Предмет, класс, имя учителя	Subject, class, teacher’s name
+План урока	Lesson plan
+Вспомним прошлую тему	Recall the last topic
+Узнаем новое	Learn something new
+Решим задачи вместе	Solve problems together
+Проверим себя	Check ourselves
+%d мин	%d min
+Новое понятие	A new idea
+Определение	Definition
+Объясните новое слово одной короткой фразой	Explain the new word in one short phrase
+Пример из жизни	An example from life
+Где это пригодится	Where it is useful
+Сравним	Let’s compare
+Сходства	Alike
+Первый признак	First feature
+Второй признак	Second feature
+Третий признак	Third feature
+Различия	Different
+Проверьте себя	Test yourself
+Напишите здесь вопрос. Правильный ответ только один.	Write the question here. Only one answer is right.
+Вариант %d	Option %d
+Домашнее задание	Homework
+Прочитать параграф и ответить на вопросы	Read the chapter and answer the questions
+Решить две задачи на выбор	Solve any two problems
+Придумать свой пример	Think of your own example
+Срок сдачи и куда прислать работу	Due date and where to send the work
+Чем вы занимаетесь	What you do
+Обо мне	About me
+Опыт и образование	Experience and education
+Что вы умеете лучше всего	What you do best
+С кем уже работали	Who you have worked with
+Избранные работы	Selected work
+Проект %d	Project %d
+Что сделано и для кого	What was done and for whom
+Название проекта	Project name
+Задача, ваше решение и результат. Двух-трёх предложений достаточно: остальное расскажет картинка.	The task, your solution and the result. Two or three sentences are enough: the picture tells the rest.
+«Отзыв клиента, которым вы гордитесь»	“A customer’s words you are proud of”
+Имя клиента, компания	Customer’s name, company
+Почта	Email
+Телефон	Phone
+Сайт	Website
+Название события	Event name
+Коротко о том, зачем прийти	In short: why come
+Дата, время и место	Date, time and place
+Встреча гостей	Guests arrive
+Открытие и первое выступление	Opening and first talk
+Мастер-классы	Workshops
+Музыка и общение	Music and mingling
+Кто выступает	Speakers
+Чем известен и о чём расскажет	Known for, and the subject of the talk
+Событие в цифрах	The event in numbers
+гостей	guests
+выступлений	talks
+площадки	stages
+вечер, который запомнится	evening to remember
+Как добраться	How to get there
+Улица, дом, вход	Street, number, entrance
+Ближайшая остановка	Nearest stop
+Где оставить машину	Where to park
+Ждём вас!	See you there!
+Как зарегистрироваться и до какого числа	How to register and by what date
+Название презентации	Presentation title
+Одна мысль на слайд. Так её услышат.	One thought per slide. That way it is heard.
+Пояснение, если оно нужно	An explanation, if needed
+Три причины	Three reasons
+Первая причина	First reason
+Вторая причина	Second reason
+Третья причина	Third reason
+Короткое объяснение в две-три строки	A short explanation in two or three lines
+Главная цифра	The key number
+Что показывает эта цифра	What this number shows
+Объясните, почему она важна, и сравните с чем-то знакомым слушателю.	Explain why it matters and compare it with something the audience knows.
+Было и стало	Before and after
+Было	Before
+Как всё устроено сейчас	How things work now
+Что в этом неудобно	What is inconvenient
+Стало	After
+Что изменится	What will change
+Какой будет результат	What the result will be
+Спасибо!	Thank you!
+Вопросы?	Questions?
+С чего всё началось	How it all began
+Что мы узнали	What we learned
+Что предлагаем	What we propose
+Что дальше	What comes next
+Какой вопрос стоял перед нами	The question we faced
+Почему он важен именно сейчас	Why it matters now
+Кого он касается	Whom it concerns
+Что уже пробовали сделать	What has been tried already
+Источник данных и число ответов	Data source and number of replies
+Суть предложения в одном абзаце.	The proposal in one paragraph.
+Картинка справа показывает, как это будет выглядеть.	The picture on the right shows how it will look.
+«Цитата, которая объясняет всё лучше нас»	“A quote that says it better than we can”
+Автор цитаты	Author of the quote
+Решение, которое нужно принять сегодня	The decision to make today
+Пустая	Blank
+Отчёт	Report
+Питч	Pitch
+Урок	Lesson
+Портфолио	Portfolio
+Событие	Event
+Минимализм, тёмная	Minimal, dark
+Минимализм, светлая	Minimal, light
+Номер слайда	Slide number
+Титульный слайд	Title slide
+Заголовок и текст	Title and text
+Две колонки	Two columns
+Начало раздела	Section start
+Картинка и текст	Picture and text
+Большая картинка	Large picture
+Три картинки	Three pictures
+Главная мысль	Key message
+Только заголовок	Title only
+Пустой слайд	Blank slide
+Скругление %g пт	Rounding %g pt
+Все углы	All corners
+Каждый угол	Each corner
+С заливкой	Filled
+Только контур	Outline only
+Точка у угла скругляет только его. То же даёт Alt	The dot at a corner rounds only that corner. Alt does the same

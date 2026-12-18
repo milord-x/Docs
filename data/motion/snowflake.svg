@@ -1,0 +1,41 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" class="i-snowflake">
+  <style>
+.doc-snowflake-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-snowflake-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-snowflake-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-snowflake-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-snowflake-5{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-5{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-snowflake-6{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-6{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-snowflake-7{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.74,0.74)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-snowflake-7{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-snowflake:hover .doc-snowflake-1,.i-snowflake.hover .doc-snowflake-1{transform:translate(0px,0px) rotate(60deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-snowflake:hover .doc-snowflake-2,.i-snowflake.hover .doc-snowflake-2{animation:doc-snowflake-2 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-snowflake:hover .doc-snowflake-3,.i-snowflake.hover .doc-snowflake-3{animation:doc-snowflake-3 206ms cubic-bezier(.34,.06,.27,1) 14ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-snowflake:hover .doc-snowflake-4,.i-snowflake.hover .doc-snowflake-4{animation:doc-snowflake-4 192ms cubic-bezier(.34,.06,.27,1) 28ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-snowflake:hover .doc-snowflake-5,.i-snowflake.hover .doc-snowflake-5{animation:doc-snowflake-5 178ms cubic-bezier(.34,.06,.27,1) 42ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-snowflake:hover .doc-snowflake-6,.i-snowflake.hover .doc-snowflake-6{animation:doc-snowflake-6 164ms cubic-bezier(.34,.06,.27,1) 56ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-snowflake:hover .doc-snowflake-7,.i-snowflake.hover .doc-snowflake-7{animation:doc-snowflake-7 150ms cubic-bezier(.34,.06,.27,1) 70ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path d="M0 0h24v24H0z" stroke="none" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-snowflake-1">
+    <path d="M10 4l2 1l2 -1" data-part="p0" class="doc-snowflake-2" />
+    <path d="M12 2v6.500l3 1.720" data-part="p1" />
+    <path d="M17.928 6.268l.134 2.232l1.866 1.232" data-part="p2" class="doc-snowflake-3" />
+    <path d="M20.660 7l-5.629 3.250l.010 3.458" data-part="p3" />
+    <path d="M19.928 14.268l-1.866 1.232l-.134 2.232" data-part="p4" class="doc-snowflake-4" />
+    <path d="M20.660 17l-5.629 -3.250l-2.990 1.738" data-part="p5" />
+    <path d="M14 20l-2 -1l-2 1" data-part="p6" class="doc-snowflake-5" />
+    <path d="M12 22v-6.500l-3 -1.720" data-part="p7" />
+    <path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232" data-part="p8" class="doc-snowflake-6" />
+    <path d="M3.340 17l5.629 -3.250l-.010 -3.458" data-part="p9" />
+    <path d="M4.072 9.732l1.866 -1.232l.134 -2.232" data-part="p10" class="doc-snowflake-7" />
+    <path d="M3.340 7l5.629 3.250l2.990 -1.738" data-part="p11" />
+  </g>
+</svg>

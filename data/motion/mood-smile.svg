@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" class="i-mood-smile">
+  <style>
+@keyframes doc-mood-smile-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.85,0.35)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-mood-smile-1{transform-origin:15px 10px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-mood-smile-2{transform-origin:12px 15px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-mood-smile-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-mood-smile-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-mood-smile:hover .doc-mood-smile-1,.i-mood-smile.hover .doc-mood-smile-1{animation:doc-mood-smile-1 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-mood-smile:hover .doc-mood-smile-2,.i-mood-smile.hover .doc-mood-smile-2{transform:translate(0px,0px) rotate(0deg) scale(1.48,2.1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-mood-smile:hover .doc-mood-smile-3,.i-mood-smile.hover .doc-mood-smile-3{transform:translate(0px,-0.9px) rotate(0deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-mood-smile:hover .doc-mood-smile-4,.i-mood-smile.hover .doc-mood-smile-4{transform:translate(0px,0px) rotate(-9deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path d="M0 0h24v24H0z" stroke="none" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-mood-smile-4">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" data-part="face" />
+    <path d="M9 10l.01 0" data-part="e1" class="doc-mood-smile-3" />
+    <path d="M15 10l.01 0" data-part="e2" class="doc-mood-smile-1" />
+    <path d="M9.5 15a3.5 3.5 0 0 0 5 0" data-part="mouth" class="doc-mood-smile-2" />
+  </g>
+</svg>

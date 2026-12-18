@@ -1,0 +1,40 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-freeze-row" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-freeze-row-1{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-freeze-row-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-freeze-row-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-freeze-row-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-freeze-row-3{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-freeze-row-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-freeze-row-4{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-freeze-row-4{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-freeze-row-5{0%{opacity:0.19}74%{opacity:0.19}100%{opacity:0}}
+.doc-freeze-row-5{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-freeze-row-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-freeze-row-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-freeze-row-7{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-freeze-row-7{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-freeze-row-8{opacity:1;transition:opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-freeze-row:hover .doc-freeze-row-1,.i-freeze-row.hover .doc-freeze-row-1{animation:doc-freeze-row-1 260ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-2,.i-freeze-row.hover .doc-freeze-row-2{animation:doc-freeze-row-2 260ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-3,.i-freeze-row.hover .doc-freeze-row-3{animation:doc-freeze-row-3 224ms cubic-bezier(.32,.06,.34,1) 36ms both;opacity:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-4,.i-freeze-row.hover .doc-freeze-row-4{animation:doc-freeze-row-4 224ms cubic-bezier(.25,.05,.36,1) 36ms both;stroke-dashoffset:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-5,.i-freeze-row.hover .doc-freeze-row-5{animation:doc-freeze-row-5 188ms cubic-bezier(.32,.06,.34,1) 72ms both;opacity:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-6,.i-freeze-row.hover .doc-freeze-row-6{animation:doc-freeze-row-6 188ms cubic-bezier(.25,.05,.36,1) 72ms both;stroke-dashoffset:0;transition:none}
+.i-freeze-row:hover .doc-freeze-row-7,.i-freeze-row.hover .doc-freeze-row-7{animation:doc-freeze-row-7 170ms cubic-bezier(.34,.06,.27,1) 90ms both;stroke-width:2;transition:none}
+.i-freeze-row:hover .doc-freeze-row-8,.i-freeze-row.hover .doc-freeze-row-8{opacity:0.68;transition:opacity 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14z" data-part="frame" class="doc-freeze-row-8" />
+    <path d="M21 9h-18" data-part="edge" class="doc-freeze-row-7" />
+    <path d="M15 3l-6 6" stroke-width="2" data-part="guide7" class="doc-freeze-row-3" />
+    <path d="M15 3l-6 6" data-part="h2" pathLength="1" class="doc-freeze-row-4" />
+    <path d="M9.5 3l-6 6" stroke-width="2" data-part="guide6" class="doc-freeze-row-1" />
+    <path d="M9.5 3l-6 6" data-part="h1" pathLength="1" class="doc-freeze-row-2" />
+    <path d="M20 3.5l-5.5 5.5" stroke-width="2" data-part="guide8" class="doc-freeze-row-5" />
+    <path d="M20 3.5l-5.5 5.5" data-part="h3" pathLength="1" class="doc-freeze-row-6" />
+  </g>
+</svg>

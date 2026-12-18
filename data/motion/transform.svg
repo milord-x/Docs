@@ -1,0 +1,31 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-transform" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-transform-1{0%{fill-opacity:0}25%{fill-opacity:0}100%{fill-opacity:0.78}}
+.doc-transform-1{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-transform-2{0%{fill-opacity:0}25%{fill-opacity:0.78}100%{fill-opacity:0}}
+.doc-transform-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-transform-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}23%{transform:translate(0.85px,-0.45px) rotate(0deg) scale(1,1)}77%{transform:translate(-1.9px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(-1.3px,0px) rotate(0deg) scale(1,1)}}
+.doc-transform-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-transform-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}23%{transform:translate(-0.85px,0.45px) rotate(0deg) scale(1,1)}77%{transform:translate(1.9px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(1.3px,0px) rotate(0deg) scale(1,1)}}
+.doc-transform-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-transform-5{transform-origin:6px 6px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-transform-6{transform-origin:18px 18px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-transform-5{transition:fill-opacity 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-transform-6{transition:fill-opacity 150ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-transform:hover .doc-transform-1,.i-transform.hover .doc-transform-1{animation:doc-transform-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:0.78;transition:none}
+.i-transform:hover .doc-transform-2,.i-transform.hover .doc-transform-2{animation:doc-transform-2 220ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:0;transition:none}
+.i-transform:hover .doc-transform-3,.i-transform.hover .doc-transform-3{animation:doc-transform-3 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(-1.3px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-transform:hover .doc-transform-4,.i-transform.hover .doc-transform-4{animation:doc-transform-4 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(1.3px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-transform:hover .doc-transform-5,.i-transform.hover .doc-transform-5{transform:translate(0px,0px) rotate(0deg) scale(1.16,0.73);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-transform:hover .doc-transform-6,.i-transform.hover .doc-transform-6{transform:translate(0px,0px) rotate(0deg) scale(0.73,1.16);transition:transform 220ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 6a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" data-part="c1" fill="currentColor" class="doc-transform-1 doc-transform-5" />
+    <path d="M21 11v-3a2 2 0 0 0 -2 -2h-6l3 3m0 -6l-3 3" data-part="ar" class="doc-transform-3" />
+    <path d="M3 13v3a2 2 0 0 0 2 2h6l-3 -3m0 6l3 -3" data-part="al" class="doc-transform-4" />
+    <path d="M15 18a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" data-part="c2" fill="currentColor" class="doc-transform-2 doc-transform-6" />
+  </g>
+</svg>

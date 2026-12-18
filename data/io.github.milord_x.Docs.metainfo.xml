@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.milord_x.Docs</id>
+  <name>Docs</name>
+  <summary>View and edit documents, spreadsheets, presentations and books</summary>
+  <summary xml:lang="ru">Просмотр и правка документов, таблиц, презентаций и книг</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <developer id="io.github.milord_x">
+    <name>milord-x</name>
+  </developer>
+  <description>
+    <p>
+      A fast, quiet viewer and editor for Word, Excel, PowerPoint and OpenDocument files, PDF, DjVu, e-books, comics,
+      Markdown and plain text. It opens in a moment and needs no office suite.
+    </p>
+    <ul>
+      <li>Edit Word, Excel and PowerPoint files in place, with their formatting kept</li>
+      <li>Highlight, draw, add notes and fill in forms in PDF files, join and split them</li>
+      <li>Open and save files with a password</li>
+      <li>Print and save anything as PDF with a preview</li>
+      <li>Check spelling, find and replace</li>
+      <li>Eight themes and fifteen languages</li>
+      <li>An assistant that works with the AI you choose, on your computer or a service of your own</li>
+    </ul>
+    <p>
+      A file that was never opened before is first read in a separate locked process, and macros never run.
+    </p>
+  </description>
+  <url type="homepage">https://docs-office.vercel.app</url>
+  <url type="bugtracker">https://github.com/milord-x/Docs/issues</url>
+  <url type="vcs-browser">https://github.com/milord-x/Docs</url>
+  <url type="translate">https://github.com/milord-x/Docs/tree/main/data/i18n</url>
+  <url type="contribute">https://github.com/milord-x/Docs/blob/main/CONTRIBUTING.md</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/milord-x/Docs/main/data/screenshots/document.png</image>
+      <caption>A Word document open for reading and editing</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/milord-x/Docs/main/data/screenshots/spreadsheet.png</image>
+      <caption>An Excel spreadsheet with a chart</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/milord-x/Docs/main/data/screenshots/slides.png</image>
+      <caption>A PowerPoint presentation with slide thumbnails</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/milord-x/Docs/main/data/screenshots/assistant.png</image>
+      <caption>The assistant summarizing a document with an AI of your choice</caption>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.milord_x.Docs.desktop</launchable>
+  <icon type="stock">io.github.milord_x.Docs</icon>
+  <categories>
+    <category>Office</category>
+    <category>Viewer</category>
+  </categories>
+  <keywords>
+    <keyword>pdf</keyword><keyword>docx</keyword><keyword>xlsx</keyword><keyword>pptx</keyword>
+    <keyword>epub</keyword><keyword>djvu</keyword><keyword>markdown</keyword>
+  </keywords>
+  <provides>
+    <binary>docs</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">640</display_length>
+  </requires>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.7.2" date="2026-12-18">
+      <description>
+        <p>Runs on Windows, on macOS and on Linux systems besides Arch.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Docs</title>
+  <meta name="description" content="What Docs and its website keep, what leaves your computer, and when. No accounts, no statistics, no ads.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#e8e2d6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17181d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/fonts/docs-pixel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <script vite-ignore src="/theme.js"></script>
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="/src/legal.css">
+</head>
+<body class="legal-body">
+  <a class="skip" href="#doc" data-t>Skip to content</a>
+  <header class="legal-bar">
+    <a class="brand" href="/" translate="no"><img src="/logo.svg" alt="" width="28" height="28"><span>Docs</span></a>
+    <nav class="legal-switch" aria-label="Documents">
+      <a href="/faq" data-t>Questions</a>
+      <a href="/privacy" aria-current="page" data-t>Privacy</a>
+      <a href="/license" data-t>License</a>
+    </nav>
+    <button class="font-pick" type="button" data-font-pick aria-pressed="false" aria-label="Pixel or regular font" title="Pixel or regular font"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 10 3 L 14 3 L 15.17 6 L 15.17 6 L 21 21 L 17.1 21 L 15.15 16 L 8.85 16 L 6.9 21 L 3 21 L 8.833 6 L 8.833 6 Z M 12 6.9 L 12 6.9 L 14.25 12.8 L 9.75 12.8 Z"/></svg></button>
+    <label class="lang-pick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629"/><path d="M4 6.371h7"/><path d="M5 9c0 2.144 2.252 3.908 6 4"/><path d="M12 20l4 -9l4 9"/><path d="M19.1 18h-6.2"/><path d="M6.694 3l.793 .582"/></svg><span class="vh">Language of this site</span><select id="lang"></select></label>
+    <a class="legal-back" href="/" data-t>Back to the site</a>
+  </header>
+
+  <div class="legal-wrap">
+    <aside class="toc" aria-labelledby="toc-title">
+      <p class="toc-title px" id="toc-title" data-t>contents</p>
+      <ol id="toc"></ol>
+    </aside>
+
+    <article class="sheet-doc" id="doc">
+      <header class="doc-head">
+        <p class="doc-kicker px" data-t>document</p>
+        <h1 class="doc-title px" data-t>Privacy</h1>
+        <p class="doc-meta"><span data-t>Applies to the program Docs on every system, and to this website.</span>
+          <span class="doc-date"><span data-t>Last updated:</span> <time datetime="2026-12-18" data-t>18 December 2026</time></span></p>
+      </header>
+
+      <section class="doc-short" aria-labelledby="short">
+        <h2 id="short" class="doc-short-title" data-t>In short</h2>
+        <ul>
+          <li data-t>There is no account to make, and Docs collects no statistics, shows no ads and does not track you.</li>
+          <li data-t>Your documents are opened and changed on your computer. Docs does not upload them anywhere.</li>
+          <li data-t>A document leaves your computer only when you ask an AI service that you have connected yourself.</li>
+          <li data-t>Right after installation Docs does not connect to the internet at all. Every feature that needs the network stays off until you set it up.</li>
+          <li data-t>There are no update checks and no automatic crash reports. A crash report stays on your computer until you copy it yourself.</li>
+          <li data-t>The website sets no cookies and loads nothing from other companies.</li>
+        </ul>
+      </section>
+
+      <section id="who">
+        <h2 data-t>Who is responsible</h2>
+        <p data-t>Docs is free software, made by <span translate="no">milord-x</span> and its contributors. They are responsible for the program and this website. Questions about this document can be asked on <a data-repo-path="/issues" href="https://github.com/milord-x/Docs/issues" rel="noopener">GitHub</a>.</p>
+        <p data-t>There is no company, no server and no user database behind Docs. The people who make it never receive your documents, your settings or anything about how you use the program.</p>
+        <p data-t>This document covers the builds of Docs published in its repository on GitHub, and this website. A build made by someone else, such as a package of a Linux distribution or a changed copy of the program, is the responsibility of whoever made it.</p>
+      </section>
+
+      <section id="documents">
+        <h2 data-t>Your documents</h2>
+        <p data-t>Docs reads and writes files on your own computer. It has no server of its own, and it never sends your documents, their names or their contents to the people who make it.</p>
+        <p data-t>Some old formats are converted with LibreOffice, and text in scans is recognised with Tesseract, if these programs are installed. Both run on your computer, and what they produce stays in the cache folder of Docs.</p>
+        <p data-t>Docs does not save the passwords of protected files. The copies it keeps of a protected file are protected with the same password, or not kept at all.</p>
+      </section>
+
+      <section id="device">
+        <h2 data-t>What Docs keeps on your device</h2>
+        <p data-t>To be useful between sessions, Docs keeps a few things in your user folders. They stay on this device and are not sent anywhere.</p>
+        <table class="doc-table">
+          <thead><tr><th data-t>What</th><th data-t>Why</th><th data-t>How long</th></tr></thead>
+          <tbody>
+            <tr><td data-t>Recent documents</td><td data-t>The list on the home screen</td><td data-t>Until you clear them; the list can be turned off</td></tr>
+            <tr><td data-t>Previews of documents</td><td data-t>Pictures of the first pages in that list</td><td data-t>Until you clear them</td></tr>
+            <tr><td data-t>Places in books and PDF</td><td data-t>To open a book where you stopped</td><td data-t>Until you clear them</td></tr>
+            <tr><td data-t>Settings</td><td data-t>Your choices, the AI services you connected (without their keys) and the city for the weather</td><td data-t>Until you delete them</td></tr>
+            <tr><td data-t>Copies of originals</td><td data-t>To undo a save that changed a file</td><td data-t>30 days; can be turned off in <b>Settings → General</b></td></tr>
+            <tr><td data-t>Drafts after a crash</td><td data-t>To bring back unsaved work</td><td data-t>Until you save or close the document; after a crash, up to 30 days. Can be turned off in <b>Settings → General</b></td></tr>
+            <tr><td data-t>Crash report</td><td data-t>To show you what went wrong</td><td data-t>Until the next start, when it is shown once and deleted</td></tr>
+            <tr><td data-t>Chats with the AI</td><td data-t>To continue a conversation</td><td data-t>30 days; can be turned off</td></tr>
+            <tr><td data-t>Texts of folders for the AI search</td><td data-t>To find the right place in many files</td><td data-t>30 days</td></tr>
+            <tr><td data-t>Signatures you chose to keep</td><td data-t>To sign PDF forms again</td><td data-t>Until you delete them in the signature window</td></tr>
+            <tr><td data-t>Words you added to the dictionary</td><td data-t>So that spelling stops marking them</td><td data-t>Kept by the Enchant spelling library until you remove them</td></tr>
+            <tr><td data-t>Fingerprints of checked files</td><td data-t>So that a file is checked only once</td><td data-t>Only checksums, no names; the oldest are dropped</td></tr>
+            <tr><td data-t>Cache</td><td data-t>Converted copies of files, fonts and other working files</td><td data-t>Docs makes them again when needed</td></tr>
+          </tbody>
+        </table>
+        <p data-t>Most of it can be seen and deleted in <b>Settings → Privacy</b>. Deleting it never touches the documents themselves.</p>
+
+        <h3 data-t>Where it is kept</h3>
+        <table class="doc-table" style="overflow-wrap: anywhere">
+          <thead><tr><th data-t>Operating system</th><th data-t>Settings and data</th><th data-t>Cache</th></tr></thead>
+          <tbody>
+            <tr><td translate="no">Linux</td><td translate="no">~/.config/docs<br>~/.local/share/docs<br>~/.local/state/docs</td><td translate="no">~/.cache/docs</td></tr>
+            <tr><td translate="no">Linux, Flatpak</td><td translate="no">~/.var/app/io.github.milord_x.Docs/config/docs<br>~/.var/app/io.github.milord_x.Docs/data/docs<br>~/.var/app/io.github.milord_x.Docs/.local/state/docs</td><td translate="no">~/.var/app/io.github.milord_x.Docs/cache/docs</td></tr>
+            <tr><td translate="no">Windows</td><td translate="no">%LOCALAPPDATA%\docs</td><td translate="no">%LOCALAPPDATA%\Microsoft\Windows\INetCache\docs</td></tr>
+            <tr><td translate="no">macOS</td><td translate="no">~/.config/docs<br>~/.local/share/docs<br>~/.local/state/docs</td><td translate="no">~/.cache/docs<br>~/.cache/io.github.milord_x.Docs</td></tr>
+          </tbody>
+        </table>
+        <p data-t>On Linux, if the variables <span translate="no">XDG_CONFIG_HOME</span>, <span translate="no">XDG_DATA_HOME</span>, <span translate="no">XDG_STATE_HOME</span> or <span translate="no">XDG_CACHE_HOME</span> are set, Docs uses the folders they name instead.</p>
+        <p data-t>Recent documents are kept in the shared list <span translate="no">recently-used.xbel</span>, in <span translate="no">~/.local/share</span> on Linux and macOS and in <span translate="no">%LOCALAPPDATA%</span> on Windows. Other programs may use it too, and Docs removes only its own entries from it.</p>
+        <p data-t>The cache folder also holds new documents that have not been saved yet. Delete it only while Docs is closed.</p>
+      </section>
+
+      <section id="network">
+        <h2 data-t>When Docs uses the network</h2>
+        <p data-t>This is every connection Docs can make. None of them happens until you set it up or ask for it.</p>
+        <table class="doc-table">
+          <thead><tr><th data-t>What</th><th data-t>When</th><th data-t>What is sent</th><th data-t>How to turn it off</th></tr></thead>
+          <tbody>
+            <tr><td data-t>An AI service on the internet or in your home network</td><td data-t>When you send a message in the chat, and when you add or check the service</td><td data-t>Your message and the chat so far, the name and a short outline of the open document, the parts of it the model asks to read, the date, the language of the interface, and your key for that service</td><td data-t>Remove the service, or turn off the assistant in <b>Settings → AI assistant</b></td></tr>
+            <tr><td data-t>A model on this computer</td><td data-t>When you send a message in the chat</td><td data-t>The same, but to an address on this computer, such as <span translate="no">127.0.0.1</span>. Nothing leaves the computer.</td><td data-t>Remove the service</td></tr>
+            <tr><td data-t>Search for models on this computer</td><td data-t>When you open <b>Settings → AI assistant</b></td><td data-t>Short requests to the usual ports of model programs on <span translate="no">127.0.0.1</span>. Nothing leaves the computer.</td><td data-t>Turn off the assistant</td></tr>
+            <tr><td data-t>An agent program</td><td data-t>When you send a message in the chat</td><td data-t>Docs starts the program on your computer and passes it your message. The program reads the document through Docs and sends text wherever its own settings say.</td><td data-t>Remove the service</td></tr>
+            <tr><td data-t>City search for the weather</td><td data-t>When you type a city in <b>Settings → Appearance</b></td><td data-t>The text you type and the language of the interface, to Open-Meteo</td><td data-t>Do not turn on the weather</td></tr>
+            <tr><td data-t>The weather outside the window</td><td data-t>Once every 15 minutes while the home screen is open, if you turned it on</td><td data-t>The coordinates of the city you chose, rounded to a tenth of a degree (about 11 km), to Open-Meteo</td><td data-t><b>Settings → Appearance</b></td></tr>
+            <tr><td data-t>Links in documents</td><td data-t>When you click a link</td><td data-t>Docs passes the address to your browser, which opens it. Docs itself sends nothing.</td><td data-t>Docs shows the address and asks first; this is set in <b>Settings → Privacy</b></td></tr>
+          </tbody>
+        </table>
+        <p data-t>Requests go straight from your computer to the address in the table, and name themselves only as <span translate="no">Docs</span>, without a version or details of your system. As with any connection, the server sees your IP address.</p>
+        <p data-t>Requests to the internet follow the proxy settings of your system. Requests to this computer and to your home network go directly.</p>
+        <p data-t>Docs does not check for updates, does not report crashes, does not send statistics, and does not download dictionaries or fonts. Without a network it works as usual; only the features in the table wait for it.</p>
+        <p data-t>Open-Meteo is a free weather service. Docs never determines where you are by itself: the city is the one you typed. What Open-Meteo does with the requests is governed by its own terms.</p>
+      </section>
+
+      <section id="assistant">
+        <h2 data-t>The AI assistant</h2>
+        <p data-t>The assistant is off until you connect one. When you ask it something, Docs sends your question and the parts of the document that the answer needs to that service, and nowhere else. What the service does with them is governed by its own terms and privacy policy.</p>
+        <ul>
+          <li data-t><b>A model on this computer</b> (Ollama, LM Studio, Jan, llama.cpp): the text stays on your computer.</li>
+          <li data-t><b>An agent program</b> (opencode, Codex, Claude Code, Gemini CLI): Docs starts the program on your computer and talks to it. Where the program sends the text is decided by that program and its settings.</li>
+          <li data-t><b>A service on the internet</b>: the text goes to the address you entered or chose.</li>
+        </ul>
+        <p data-t>Before the first message to a service that is not on this computer, Docs names its address and asks whether documents may be sent there. Searching a folder asks once more for each folder: Docs reads the files itself, and only the passages that make up the answer go to the service.</p>
+        <p data-t>For an agent program you choose what it may do in the project folder: only read, ask you in the chat (the default), or do everything by itself, including changing files. Its other connections, such as mail or GitHub, stay closed unless you open them, and its sessions are deleted together with the chat unless you choose to keep them in its history.</p>
+        <p data-t>Docs changes a document only after you accept the change.</p>
+        <p data-t>Chats are kept only on this device, for up to 30 days. Turn off <b>AI chat history</b> in <b>Settings → Privacy</b>, and they are not kept at all.</p>
+      </section>
+
+      <section id="keys">
+        <h2 data-t>Keys of AI services</h2>
+        <p data-t>A key you enter is kept in the password store of your system: Secret Service on Linux, Credential Manager on Windows, Keychain on macOS. It is never written to a file by Docs. Where there is no such store, the key lives only until the program is closed.</p>
+        <p data-t>The list of services in the settings folder holds addresses, models and options, never keys. When you remove a service, its key is removed from the password store too. In the store, keys are named <span translate="no">Docs:</span> followed by the name of the service.</p>
+      </section>
+
+      <section id="crashes">
+        <h2 data-t>Crash reports</h2>
+        <p data-t>If Docs crashes, it writes a short report to <span translate="no">crash.txt</span> in its data folder. At the next start it shows the report to you once and deletes the file.</p>
+        <p data-t>The report holds the version of Docs, the name and version of your system, the desktop, the version of GTK, the language of the interface, the type of file that was open (for example, PDF), the time and the list of program functions at the moment of the crash. Your home folder is shown as <span translate="no">~</span>. There are no documents, no names of your files and none of your text in it.</p>
+        <p data-t>The report is sent nowhere. If you want to help fix the problem, copy it with <b>Copy the report</b> and attach it to an issue on GitHub yourself. Issues there are public.</p>
+      </section>
+
+      <section id="sandbox">
+        <h2 data-t>Macros and the sandbox</h2>
+        <p data-t>Macros and scripts inside files never run. On Linux, a file Docs has not seen before is first opened in a separate sandbox, with no network and no access to your other documents.</p>
+        <p data-t>The sandbox uses Landlock and seccomp, where the kernel supports them. The separate process cannot connect to the network, start other programs, write files or read your personal files, apart from the file being checked. If the check breaks, Docs warns you before opening the file.</p>
+        <p data-t>When the assistant searches a folder, the files are read by a separate process too. It has no network and can write only to the folder of texts for the AI search.</p>
+        <p data-t>Plain text files are not checked this way. The check can be turned off with <b>Check unfamiliar files</b> in <b>Settings → Privacy</b>. On Windows and macOS there is no such sandbox yet.</p>
+      </section>
+
+      <section id="website">
+        <h2 data-t>This website</h2>
+        <ul>
+          <li data-t>It sets no cookies, has no analytics or advertising, and loads no scripts or fonts from other companies.</li>
+          <li data-t>The site is hosted by Vercel. Like every web host, it records technical data about requests (IP address, time, the page asked for, the browser) to deliver the site and protect it from abuse. See the <a href="https://vercel.com/legal/privacy-policy" rel="noopener">privacy policy of Vercel</a>.</li>
+          <li data-t>The site does not use the analytics or performance tools of Vercel, and there is no form on it to send anything through.</li>
+          <li data-t>Its security settings forbid asking for your location, camera or microphone. The weather in the picture at the top is made up in your browser from the time of day and the season; nothing is requested for it.</li>
+        </ul>
+        <p data-t>Your browser keeps four small values in its local storage, so that the site looks the same on your next visit. They are never sent to us.</p>
+        <table class="doc-table">
+          <thead><tr><th data-t>Key</th><th data-t>What it holds</th></tr></thead>
+          <tbody>
+            <tr><td translate="no">docs-theme</td><td data-t>The theme you picked, light or dark; removed when you go back to the system theme</td></tr>
+            <tr><td translate="no">docs-lang</td><td data-t>The language of the site you picked</td></tr>
+            <tr><td translate="no">docs-font</td><td data-t>Set only if you chose the pixel font</td></tr>
+            <tr><td translate="no">docs-lv</td><td data-t>Set only if you changed the low vision settings on the Questions, Privacy and License pages</td></tr>
+            <tr><td translate="no">docs-weather</td><td data-t>The weather last shown in the picture, so that the next visit shows a different one</td></tr>
+          </tbody>
+        </table>
+        <p data-t>To remove them, clear the data of this site in your browser.</p>
+      </section>
+
+      <section id="github">
+        <h2 translate="no">GitHub</h2>
+        <p data-t>Downloads and the source code are on GitHub, where the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">privacy statement of GitHub</a> applies.</p>
+        <p data-t>Issues and pull requests on GitHub are public. Do not attach private documents to them; if a file is needed, make a small one that shows the problem.</p>
+        <p data-t>Security problems are reported privately on GitHub through <a data-repo-path="/security/advisories/new" href="https://github.com/milord-x/Docs/security/advisories/new" rel="noopener">Security → Report a vulnerability</a>, not in a public issue.</p>
+      </section>
+
+      <section id="children">
+        <h2 data-t>Children</h2>
+        <p data-t>Docs and this website can be used by anyone. Since nothing personal is collected, nothing is collected from children either.</p>
+      </section>
+
+      <section id="rights">
+        <h2 data-t>Your rights and choices</h2>
+        <p data-t>We hold no personal data about you: there are no accounts and nothing is sent to us. Everything Docs keeps is on your device and under your control. If you think something here is wrong or unclear, tell us and we will answer.</p>
+        <p data-t>Since we hold nothing, there is nothing for us to show, correct, export or delete. Data kept by GitHub, Vercel or an AI service you use is handled by them, under their own policies.</p>
+        <ul>
+          <li data-t>To see and delete what Docs remembers, open <b>Settings → Privacy</b>. Each kind of data has its own <b>Clear</b> button.</li>
+          <li data-t>To remove everything, close Docs and delete the folders listed above. Removing the program does not delete them by itself.</li>
+          <li data-t>To keep Docs off the network completely, do not connect AI services and leave the weather off.</li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2 data-t>Changes to this document</h2>
+        <p data-t>If the way Docs handles data changes, this page changes with it, and the date at the top moves. Every earlier version stays in the history of the repository.</p>
+        <p data-t>The <a data-repo-path="/commits/main/site/privacy.html" href="https://github.com/milord-x/Docs/commits/main/site/privacy.html" rel="noopener">history of this page</a> shows every change with its date.</p>
+      </section>
+
+      <section id="contact">
+        <h2 data-t>Contact</h2>
+        <p data-t>There is no e-mail address. Questions and corrections about this document go to the issues on <a data-repo-path="/issues" href="https://github.com/milord-x/Docs/issues" rel="noopener">GitHub</a>; security problems go to a private report, as described above.</p>
+      </section>
+
+      <footer class="doc-foot">
+        <p data-t>Questions? Open an issue on <a data-repo-path="/issues" href="https://github.com/milord-x/Docs/issues" rel="noopener">GitHub</a>.</p>
+        <button class="doc-print" type="button" data-t>Print or save as PDF</button>
+      </footer>
+    </article>
+  </div>
+
+  <script type="module" src="/src/legal.js"></script>
+</body>
+</html>

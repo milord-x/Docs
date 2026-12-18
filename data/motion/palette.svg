@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-palette" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-palette-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.65,1.65)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-palette-1{transform-origin:8.5px 10.5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-palette-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.65,1.65)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-palette-2{transform-origin:12.5px 7.5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-palette-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(1.65,1.65)}100%{transform:translate(0px,0px) rotate(0deg) scale(1.23,1.23)}}
+.doc-palette-3{transform-origin:16.5px 10.5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-palette-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-palette:hover .doc-palette-1,.i-palette.hover .doc-palette-1{animation:doc-palette-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-palette:hover .doc-palette-2,.i-palette.hover .doc-palette-2{animation:doc-palette-2 210ms cubic-bezier(.34,.06,.27,1) 50ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-palette:hover .doc-palette-3,.i-palette.hover .doc-palette-3{animation:doc-palette-3 160ms cubic-bezier(.34,.06,.27,1) 100ms both;transform:translate(0px,0px) rotate(0deg) scale(1.23,1.23);transition:none}
+.i-palette:hover .doc-palette-4,.i-palette.hover .doc-palette-4{transform:translate(0px,0px) rotate(-10deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon" class="doc-palette-4">
+    <path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" data-part="board" />
+    <path d="M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="c1" class="doc-palette-1" />
+    <path d="M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="c2" class="doc-palette-2" />
+    <path d="M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" data-part="c3" class="doc-palette-3" />
+  </g>
+</svg>

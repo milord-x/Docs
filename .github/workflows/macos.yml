@@ -1,0 +1,22 @@
+name: macOS
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dmg:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies built from source, kept between runs
+        uses: actions/cache@v4
+        with:
+          path: ~/docs-deps
+          key: deps-macos-15-${{ hashFiles('packaging/macos/deps.sh', 'packaging/ffmpeg.sh') }}
+      - name: Build Docs.app and the DMG
+        run: packaging/macos/build.sh "$HOME/docs-dist"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Docs-macos
+          path: ~/docs-dist/*.dmg
+          if-no-files-found: error

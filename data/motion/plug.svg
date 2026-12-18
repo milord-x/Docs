@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-plug" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-plug-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-4{transform-origin:4px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-plug-5{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-plug:hover .doc-plug-1,.i-plug.hover .doc-plug-1{transform:translate(2px,-2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-plug:hover .doc-plug-2,.i-plug.hover .doc-plug-2{transform:translate(2px,-2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-plug:hover .doc-plug-3,.i-plug.hover .doc-plug-3{transform:translate(2px,-2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-plug:hover .doc-plug-4,.i-plug.hover .doc-plug-4{transform:translate(0px,0px) rotate(0deg) scale(1.57,1.57);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-plug:hover .doc-plug-5,.i-plug.hover .doc-plug-5{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 55ms,stroke-dashoffset 145ms cubic-bezier(.36,.02,.4,1) 55ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M9.785 6l8.215 8.215l-2.054 2.054a5.81 5.81 0 1 1 -8.215 -8.215l2.054 -2.054" data-part="body" class="doc-plug-1" />
+    <path d="M4 20l3.5 -3.5" data-part="cord" class="doc-plug-4" />
+    <path d="M15 4l-3.5 3.5" data-part="p1" class="doc-plug-2" />
+    <path d="M20 9l-3.5 3.5" data-part="p2" class="doc-plug-3" />
+    <path d="M17 2l5 5" stroke-width="1.65" data-part="detail5" pathLength="1" class="doc-plug-5" />
+  </g>
+</svg>

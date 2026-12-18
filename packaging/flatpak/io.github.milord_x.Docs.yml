@@ -1,0 +1,77 @@
+id: io.github.milord_x.Docs
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: docs
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --socket=pulseaudio
+  - --socket=cups
+  - --share=network
+  - --filesystem=home
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /lib/cmake
+  - /share/man
+  - /share/doc
+  - '*.a'
+  - '*.la'
+modules:
+  - name: mupdf
+    buildsystem: simple
+    build-commands:
+      - make -j$FLATPAK_BUILDER_N_JOBS build=release shared=yes HAVE_X11=no HAVE_GLUT=no HAVE_CURL=no HAVE_WEBVIEW=no prefix=/app install-libs
+      - |
+        mkdir -p /app/lib/pkgconfig
+        cat > /app/lib/pkgconfig/mupdf.pc <<PC
+        prefix=/app
+        libdir=\${prefix}/lib
+        includedir=\${prefix}/include
+        Name: mupdf
+        Description: Library for rendering PDF documents
+        Version: 1.28.5
+        Libs: -L\${libdir} -lmupdf
+        Cflags: -I\${includedir}
+        PC
+    sources:
+      - type: archive
+        url: https://mupdf.com/downloads/archive/mupdf-1.28.5-source.tar.gz
+        sha256: 98a5c10cda20c3992cdf76ff6b2a1149c32bd79cc796d3f703230b1185b7e934
+
+  - name: djvulibre
+    config-opts: [--disable-desktopfiles, --disable-xmltools]
+    cleanup: [/bin, /share/djvu]
+    sources:
+      - type: git
+        url: https://git.code.sf.net/p/djvu/djvulibre-git
+        tag: release.3.5.30.1
+        commit: af7431e5b024cc24eb04f8609c271ae68542fd5e
+
+  - name: md4c
+    buildsystem: cmake-ninja
+    config-opts: [-DCMAKE_BUILD_TYPE=Release, -DBUILD_MD2HTML_EXECUTABLE=OFF]
+    sources:
+      - type: git
+        url: https://github.com/mity/md4c
+        tag: v0.6.0
+        commit: 7fc1815a5eeba2af7d6120a76202bf59f3b6e6e4
+
+  - name: libgsf
+    config-opts: [--disable-introspection, --disable-gtk-doc, --without-gdk-pixbuf, --without-bonobo]
+    cleanup: [/bin, /share/thumbnailers]
+    sources:
+      - type: archive
+        url: https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.60.tar.xz
+        sha256: 83e12c36a099a8a7019bf425e2c24af66eeb2ef5874251e694431a07d9805dae
+
+  - name: docs
+    buildsystem: meson
+    config-opts: [-Dbuildtype=release]
+    sources:
+      - type: dir
+        path: ../..
+        skip: [packaging/docs-1.7.2-1-x86_64.pkg.tar.zst, build, .flatpak-builder]

@@ -1,0 +1,217 @@
+Заменить файл?	Replace the file?
+Подпись	Signature
+Не удалось поставить подпись	The signature could not be placed
+Переместить	Move
+Щёлкните там, где нужна подпись	Click where the signature should go
+Распознать текст	Recognise text
+Нет места для временного файла	There is no room for a temporary file
+Поле формы	Form field
+Часть полей считает сценарий, который Docs не запускает: проверьте итоги	Some fields are calculated by a script that Docs does not run: please check the totals
+Это поле не получилось изменить	This field could not be changed
+Дата нужна в виде %s	The date should look like %s
+Здесь нужно число	A number is needed here
+Docs не отправляет формы в сеть: сохраните файл и передайте его сами	Docs does not send forms over the network: save the file and send it yourself
+Автор файла запретил заполнять форму	The author of the file does not allow filling in the form
+Здесь уже есть цифровая подпись	There is a digital signature here already
+Очистить форму?	Clear the form?
+Все поля станут такими, как в пустом бланке. Это можно отменить: Ctrl+Z.	All fields go back to the way they are in the blank form. You can undo it with Ctrl+Z.
+Очистить форму	Clear the form
+%s (заполнено)	%s (filled in)
+Сохранить копию без полей	Save a copy without fields
+Копия сохранена: поля стали обычным текстом	Copy saved: the fields are plain text now
+В документе есть поля для заполнения	This document has fields to fill in
+В документе есть форма, но автор файла запретил её заполнять	This document has a form, but its author does not allow filling it in
+Заполнить	Fill in
+Копия без полей	Copy without fields
+Это форма XFA: она работает только в Adobe Acrobat. Здесь видна лишь страница-заглушка. Попросите у автора обычный PDF.	This is an XFA form: it only works in Adobe Acrobat. Here you see just a placeholder page. Ask the author for an ordinary PDF.
+Распишитесь здесь мышью или пером	Sign here with the mouse or a pen
+Картинка с подписью	Picture of a signature
+Картинки	Pictures
+Белый фон стал прозрачным	The white background is transparent now
+На картинке не видно подписи	No signature can be seen in this picture
+Удалить подпись?	Delete the signature?
+Файл с ней исчезнет с этого компьютера. В документах, где она уже стоит, ничего не изменится.	Its file will be gone from this computer. Nothing changes in documents that already have it.
+Чёрная	Black
+Синяя	Blue
+Поставить	Place
+Это картинка вашей подписи, а не заверенная цифровая подпись: она не доказывает, кто подписал файл.	This is a picture of your signature, not a certified digital signature: it does not prove who signed the file.
+Стереть	Erase
+Выбрать картинку	Choose a picture
+Фото или скан подписи на белой бумаге	A photo or scan of a signature on white paper
+Сохранённые	Saved
+Нарисовать	Draw
+Из картинки	From a picture
+Напечатать	Type
+Сохранить для следующих документов. Только на этом компьютере, в файле, который можете прочитать лишь вы.	Keep it for other documents. Only on this computer, in a file that only you can read.
+Подпись не удалось сохранить	The signature could not be saved
+%s, выбрано %d	%s, %d selected
+Готовлю… %d из %d	Working… %d of %d
+Готовлю…	Working…
+%s (страницы)	%s (pages)
+Сохранить выбранные страницы	Save the selected pages
+Этот файл сейчас открыт	This file is open now
+Выберите другое имя: страницы берутся из него.	Choose another name: the pages are taken from it.
+Сохранено: %s	Saved: %s
+Добавить страницы из файлов	Add pages from files
+PDF и картинки	PDF and pictures
+Получится файлов: %d	Files to be made: %d
+Выбрать папку…	Choose a folder…
+Поровну	Equal parts
+По номерам	By numbers
+По закладкам	By bookmarks
+Разделить на файлы	Split into files
+Открытый документ останется как есть.	The open document stays as it is.
+Страниц в каждом файле	Pages in each file
+Каждая глава верхнего уровня станет файлом со своим названием.	Every top-level chapter becomes a file with its own name.
+Куда сложить файлы	Where to put the files
+Разделить	Split
+Готово, файлов: %d	Done, files: %d
+В новый файл	To a new file
+Не применять	Discard
+Вернуться	Go back
+Закрыть без изменений?	Close without changes?
+То, что вы сделали со страницами, не попадёт в документ.	What you did with the pages will not go into the document.
+Программа Tesseract не справилась со страницей	The program Tesseract could not read the page
+Читаю страницу %d из %d	Reading page %d of %d
+Читаю страницу	Reading the page
+Текста на страницах не нашлось	No text was found on the pages
+Готово: текст можно искать, выделять и копировать	Done: you can search, select and copy the text
+Готово, страниц с текстом: %d. Его можно искать, выделять и копировать	Done, pages with text: %d. You can search, select and copy it
+Сохранить как PDF с текстом	Save as a PDF with text
+Сохраняю…	Saving…
+Пакет обычно называется tesseract или tesseract-ocr, языки ставятся отдельно.	The package is usually called tesseract or tesseract-ocr; languages are installed separately.
+Например, так, в терминале:	For example, like this, in a terminal:
+Распознавание уже идёт	Text is being recognised already
+Docs прочитает скан прямо на этом компьютере, в интернет ничего не уходит.	Docs reads the scan right on this computer, nothing goes to the internet.
+Программа Tesseract есть, но к ней не поставлено ни одного языка.	The program Tesseract is here, but no language is installed for it.
+Читать сканы умеет бесплатная программа Tesseract. На этом компьютере её пока нет.	Scans are read by the free program Tesseract. It is not on this computer yet.
+Распознать	Recognise
+Языки в документе	Languages in the document
+Язык «%s» к программе Tesseract ещё не поставлен.	The language “%s” is not installed for Tesseract yet.
+Только эта	Only this one
+Страницы, где текст уже есть, останутся как были.	Pages that have text already stay as they are.
+Похоже, это скан: текст в нём пока не выделить и не найти	This looks like a scan: its text cannot be selected or searched yet
+На этой странице нет текста, только картинка: искать в ней пока негде	This page has no text, only a picture: there is nothing to search in yet
+Другой цвет	Custom colour
+Другой цвет…	Custom colour…
+Скругление	Corner radius
+Тень	Shadow
+Рамка	Frame
+Шрифт	Font
+Выравнивание	Alignment
+Выровнять	Align
+Сгруппировать	Group
+Разгруппировать	Ungroup
+Отразить	Flip
+Без рамки	No frame
+Скруглённая	Rounded
+Распределить и отразить	Distribute and flip
+Значок	Icon
+Значок…	Icon…
+Значки	Icons
+Фон страницы	Page background
+Фон страницы…	Page background…
+Картинка для фона	Background picture
+Для всех страниц	For all pages
+Без фона	No background
+Фото в рамке…	Photo in a frame…
+Фото в круге…	Photo in a circle…
+Таблица…	Table…
+Выберите размер страницы и шаблон. Всё на странице можно менять в самом документе.	Choose a page size and a template. Everything on the page can be changed in the document itself.
+Шаблон	Template
+Контакты	Contact
+name@example.com\n+7 700 000 00 00\nАлматы	name@example.com\n+7 700 000 00 00\nAlmaty
+Навыки	Skills
+Дизайн интерфейсов\nИсследования\nПрототипы\nРабота в команде	Interface design\nResearch\nPrototypes\nTeamwork
+Языки	Languages
+Казахский\nРусский\nАнглийский	Kazakh\nRussian\nEnglish
+Анна Иванова	Anna Ivanova
+Дизайнер интерфейсов	Interface designer
+Опыт	Experience
+Образование	Education
+2021 — сейчас · Студия «Север»\nВела дизайн мобильного банка: от исследований до готовых экранов.\n\n2018 — 2021 · Агентство «Точка»\nСайты и приложения для магазинов и школ.	2021 – now · North Studio\nLed the design of a mobile bank, from research to finished screens.\n\n2018 – 2021 · Point Agency\nWebsites and apps for shops and schools.
+2014 — 2018 · Университет\nБакалавр, графический дизайн	2014 – 2018 · University\nBachelor’s degree, graphic design
+Летняя\nярмарка	Summer\nfair
+Еда, музыка и мастер-классы для всей семьи	Food, music and workshops for the whole family
+Когда	When
+20 июля, 12:00	20 July, 12:00
+Где	Where
+Центральный парк	Central Park
+Вход свободный	Free entry
+СЕРТИФИКАТ	CERTIFICATE
+настоящим подтверждается, что	this is to certify that
+Имя Фамилия	First Last
+успешно прошёл(а) курс «Основы дизайна» и освоил(а) все его темы	has completed the “Design Basics” course and mastered all of its topics
+СЧЁТ № 001	INVOICE No. 001
+от 1 июля 2026	1 July 2026
+ТОО «Ваша компания»\nг. Астана, ул. Примерная, 1\nБИН 000000000000	Your Company LLP\n1 Example Street, Astana\nBIN 000000000000
+Покупатель: ТОО «Клиент»	Bill to: Client LLP
+Наименование	Item
+Кол-во	Qty
+Цена	Price
+Сумма	Amount
+Дизайн логотипа	Logo design
+Фирменный стиль	Brand identity
+Печать визиток	Business card printing
+Итого: 430 000 ₸	Total: 430,000 ₸
+Оплата в течение 5 рабочих дней. Спасибо за работу с нами!	Payment due within 5 business days. Thank you for working with us!
+кофейня у дома	your local coffee shop
+Капучино	Cappuccino
+Латте	Latte
+Раф	Raf coffee
+Чай с травами	Herbal tea
+Чизкейк	Cheesecake
+Круассан	Croissant
+Приглашение	Invitation
+Айгерим и Тимур	Aigerim and Timur
+приглашают вас разделить с ними радость этого дня	invite you to share the joy of this day with them
+12 сентября 2026, 17:00\nРесторан «Сад», ул. Цветочная, 5	12 September 2026, 17:00\nGarden Restaurant, 5 Flower Street
+Пустой	Blank
+Резюме	Resume
+Флаер	Flyer
+Сертификат	Certificate
+Счёт	Invoice
+Заголовок, текст, картинка, таблица, значок, фигура или фон страницы	A title, text, picture, table, icon, shape or page background
+Мягкая тень под объектом	A soft shadow under the object
+Порядок и выравнивание	Order and alignment
+Выше или ниже других объектов, по краю или по центру, зеркально	Above or below other objects, by edge or centre, mirrored
+Выбранное двигается вместе. Ctrl+Shift+G — разгруппировать	The chosen objects move together. Ctrl+Shift+G ungroups
+Объект не сдвинется и не изменится случайно	The object cannot be moved or changed by accident
+Щёлкните по нужному цвету на странице	Click the colour you want on the page
+Взять со страницы	Pick from the page
+Переход цвета	Gradient
+Строки и столбцы	Rows and columns
+Границы ячеек можно тянуть мышью, Tab переходит к следующей ячейке	Drag the cell borders with the mouse; Tab goes to the next cell
+Одинаковые столбцы	Equal columns
+X %.0f  Y %.0f мм	X %.0f  Y %.0f mm
+%.0f мм	%.0f mm
+Ширина	Width
+Высота	Height
+Угол	Angle
+мм	mm
+Вставить сюда	Paste here
+Добавить текст	Add text
+Добавить картинку…	Add picture…
+Написать текст	Type text
+Размер и положение…	Size and position…
+Новая страница	New page
+Дублировать страницу	Duplicate page
+Переместить страницу	Move page
+Страница добавлена	Page added
+Страница скопирована	Page duplicated
+Страница перемещена	Page moved
+Переместить выше	Move up
+Переместить ниже	Move down
+Ничего не найдено	Nothing found
+Найти значок	Find an icon
+Все страницы…	All pages…
+Вынуть картинку из фигуры	Take picture out of shape
+Поместить картинку в фигуру	Put picture in shape
+Убрать фон	Remove background
+Восстановить фон	Restore background
+Допуск цвета	Colour tolerance
+Оставить	Keep
+Щёлкните по месту на картинке, чтобы оставить или стереть его	Click a spot on the picture to keep or erase it
+Фон этой картинки убрать нельзя	The background of this picture cannot be removed
+Любая фигура. Перетащите картинку на фигуру или вставьте её, когда фигура выбрана	Any shape. Drag a picture onto a shape or paste it while the shape is selected
+На этом компьютере, без сети. Щелчками по картинке можно поправить	On this computer, without the network. Click the picture to correct it

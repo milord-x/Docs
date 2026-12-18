@@ -1,0 +1,37 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-message-circle" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-message-circle-1{0%{opacity:0}32%{opacity:1}100%{opacity:1}}
+.doc-message-circle-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-message-circle-2{0%{transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4)}51%{transform:translate(0px,-1.65px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-message-circle-2{transform-origin:8px 12px;transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4);transition:transform 150ms ease-out}
+@keyframes doc-message-circle-3{0%{opacity:0}32%{opacity:1}100%{opacity:1}}
+.doc-message-circle-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-message-circle-4{0%{transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4)}51%{transform:translate(0px,-1.65px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-message-circle-4{transform-origin:12px 12px;transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4);transition:transform 150ms ease-out}
+@keyframes doc-message-circle-5{0%{opacity:0}32%{opacity:1}100%{opacity:1}}
+.doc-message-circle-5{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-message-circle-6{0%{transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4)}51%{transform:translate(0px,-1.65px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-message-circle-6{transform-origin:16px 12px;transform:translate(0px,1px) rotate(0deg) scale(0.4,0.4);transition:transform 150ms ease-out}
+.doc-message-circle-2{transition:opacity 150ms ease-out,transform 150ms ease-out}
+.doc-message-circle-4{transition:opacity 150ms ease-out,transform 150ms ease-out}
+.doc-message-circle-6{transition:opacity 150ms ease-out,transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-message-circle:hover .doc-message-circle-1,.i-message-circle.hover .doc-message-circle-1{animation:doc-message-circle-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:1;transition:none}
+.i-message-circle:hover .doc-message-circle-2,.i-message-circle.hover .doc-message-circle-2{animation:doc-message-circle-2 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-message-circle:hover .doc-message-circle-3,.i-message-circle.hover .doc-message-circle-3{animation:doc-message-circle-3 158ms cubic-bezier(.32,.06,.34,1) 42ms both;opacity:1;transition:none}
+.i-message-circle:hover .doc-message-circle-4,.i-message-circle.hover .doc-message-circle-4{animation:doc-message-circle-4 158ms cubic-bezier(.32,.06,.34,1) 42ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-message-circle:hover .doc-message-circle-5,.i-message-circle.hover .doc-message-circle-5{animation:doc-message-circle-5 116ms cubic-bezier(.32,.06,.34,1) 84ms both;opacity:1;transition:none}
+.i-message-circle:hover .doc-message-circle-6,.i-message-circle.hover .doc-message-circle-6{animation:doc-message-circle-6 116ms cubic-bezier(.32,.06,.34,1) 84ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-message-circle:hover .doc-message-circle-2,.i-message-circle.hover .doc-message-circle-2{animation:doc-message-circle-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-message-circle-2 200ms cubic-bezier(.32,.06,.34,1) 0ms both}
+.i-message-circle:hover .doc-message-circle-4,.i-message-circle.hover .doc-message-circle-4{animation:doc-message-circle-3 158ms cubic-bezier(.32,.06,.34,1) 42ms both,doc-message-circle-4 158ms cubic-bezier(.32,.06,.34,1) 42ms both}
+.i-message-circle:hover .doc-message-circle-6,.i-message-circle.hover .doc-message-circle-6{animation:doc-message-circle-5 116ms cubic-bezier(.32,.06,.34,1) 84ms both,doc-message-circle-6 116ms cubic-bezier(.32,.06,.34,1) 84ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" data-part="p0" />
+    <path d="M8 12h.01" stroke-width="2.65" data-part="detail2" class="doc-message-circle-1 doc-message-circle-2" />
+    <path d="M12 12h.01" stroke-width="2.65" data-part="detail3" class="doc-message-circle-3 doc-message-circle-4" />
+    <path d="M16 12h.01" stroke-width="2.65" data-part="detail4" class="doc-message-circle-5 doc-message-circle-6" />
+  </g>
+</svg>

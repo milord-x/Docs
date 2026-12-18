@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-folder" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-folder-1{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-folder-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-folder:hover .doc-folder-1,.i-folder.hover .doc-folder-1{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 0ms,stroke-dashoffset 200ms cubic-bezier(.36,.02,.4,1) 0ms}
+.i-folder:hover .doc-folder-2,.i-folder.hover .doc-folder-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 65ms,stroke-dashoffset 135ms cubic-bezier(.36,.02,.4,1) 65ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2" data-part="f" />
+    <path d="M4 18l3 -7H22l-2 7" stroke-width="1.8" data-part="detail2" pathLength="1" class="doc-folder-1" />
+    <path d="M9 9h7" stroke-width="1.25" data-part="detail3" pathLength="1" class="doc-folder-2" />
+  </g>
+</svg>

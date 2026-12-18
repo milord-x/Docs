@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questions · Docs</title>
+  <meta name="description" content="Is Docs free, which files it opens, does it work offline, does it need an AI: short answers before you download.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#e8e2d6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17181d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/fonts/docs-pixel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <script vite-ignore src="/theme.js"></script>
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="/src/legal.css">
+</head>
+<body class="legal-body">
+  <a class="skip" href="#doc" data-t>Skip to content</a>
+  <header class="legal-bar">
+    <a class="brand" href="/" translate="no"><img src="/logo.svg" alt="" width="28" height="28"><span>Docs</span></a>
+    <nav class="legal-switch" aria-label="Documents">
+      <a href="/faq" aria-current="page" data-t>Questions</a>
+      <a href="/privacy" data-t>Privacy</a>
+      <a href="/license" data-t>License</a>
+    </nav>
+    <button class="font-pick" type="button" data-font-pick aria-pressed="false" aria-label="Pixel or regular font" title="Pixel or regular font"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 10 3 L 14 3 L 15.17 6 L 15.17 6 L 21 21 L 17.1 21 L 15.15 16 L 8.85 16 L 6.9 21 L 3 21 L 8.833 6 L 8.833 6 Z M 12 6.9 L 12 6.9 L 14.25 12.8 L 9.75 12.8 Z"/></svg></button>
+    <label class="lang-pick"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6.371c0 4.418 -2.239 6.629 -5 6.629"/><path d="M4 6.371h7"/><path d="M5 9c0 2.144 2.252 3.908 6 4"/><path d="M12 20l4 -9l4 9"/><path d="M19.1 18h-6.2"/><path d="M6.694 3l.793 .582"/></svg><span class="vh">Language of this site</span><select id="lang"></select></label>
+    <a class="legal-back" href="/" data-t>Back to the site</a>
+  </header>
+
+  <div class="legal-wrap">
+    <aside class="toc" aria-labelledby="toc-title">
+      <p class="toc-title px" id="toc-title" data-t>contents</p>
+      <ol id="toc"></ol>
+    </aside>
+
+    <article class="sheet-doc" id="doc">
+      <header class="doc-head">
+        <p class="doc-kicker px" data-t>document</p>
+        <h1 class="doc-title px" data-t>Questions</h1>
+        <p class="doc-meta"><span data-t>Short answers about Docs, the program and this website.</span>
+          <span class="doc-date"><span data-t>Last updated:</span> <time datetime="2026-12-18" data-t>18 December 2026</time></span></p>
+      </header>
+
+      <section id="free">
+        <h2 data-t>Is Docs really free?</h2>
+        <p data-t>Yes. Docs is free and open source under the GNU AGPL 3.0. There is no account, no subscription, no ads and no paid version.</p>
+      </section>
+
+      <section id="systems">
+        <h2 data-t>Which systems does Docs run on?</h2>
+        <p data-t>Linux (any distribution with Flatpak), Windows 10 and 11, and macOS on Macs with Apple Silicon (M1 and later).</p>
+      </section>
+
+      <section id="linux">
+        <h2 data-t>How do I install Docs on Linux?</h2>
+        <p data-t>Download the file ending in <span translate="no">linux-x86_64.flatpak</span> from the <a data-repo-path="/releases/latest" href="https://github.com/milord-x/Docs/releases/latest" rel="noopener">releases page</a> and install it with <span translate="no">flatpak install --user</span> and the name of the file. It works on any distribution with Flatpak; the first time, Flatpak also downloads the GNOME runtime from Flathub.</p>
+        <p data-t>Arch Linux has its own package as well: install the <span translate="no">.pkg.tar.zst</span> file from the same page with <span translate="no">sudo pacman -U</span>.</p>
+      </section>
+
+      <section id="windows">
+        <h2 data-t>How do I install Docs on Windows?</h2>
+        <p data-t>Download the file ending in <span translate="no">windows-x64-setup.exe</span> and open it. Docs installs for your user account only, so no administrator rights are needed.</p>
+        <p data-t>Docs is not signed with a paid certificate, so Windows asks once before the first start: in the blue window, choose More info → Run anyway.</p>
+      </section>
+
+      <section id="mac">
+        <h2 data-t>How do I install Docs on a Mac?</h2>
+        <p data-t>Download the file ending in <span translate="no">macos-arm64.dmg</span>, open it and drag Docs to Applications.</p>
+        <p data-t>Docs is not signed with a paid certificate, so macOS asks once. On macOS 15 and later, open Docs once, then go to System Settings → Privacy &amp; Security → Open Anyway. On earlier versions, Control-click Docs in Applications and choose Open.</p>
+      </section>
+
+      <section id="needs">
+        <h2 data-t>What computer do I need?</h2>
+        <p data-t>A 64-bit computer with one of these systems:</p>
+        <ul>
+          <li data-t>Linux on x86_64 with Flatpak, or Arch Linux;</li>
+          <li data-t>Windows 10 (version 1809 or later) or Windows 11;</li>
+          <li data-t>macOS on a Mac with Apple Silicon (M1 or later).</li>
+        </ul>
+        <p data-t>Once installed, Docs needs no internet connection and no other office program.</p>
+      </section>
+
+      <section id="updates">
+        <h2 data-t>How do I update Docs?</h2>
+        <p data-t>Docs does not check for updates by itself: it goes online only for things you have turned on. New versions appear on the <a data-repo-path="/releases" href="https://github.com/milord-x/Docs/releases" rel="noopener">releases page</a>, with a list of what changed.</p>
+        <p data-t>To update, download the new file and install it the same way as the first time. Your settings and recent documents stay as they were.</p>
+      </section>
+
+      <section id="files">
+        <h2 data-t>Which files can Docs open?</h2>
+        <p data-t>Word (docx, doc, odt, rtf), Excel (xlsx, xls, ods, csv), PowerPoint (pptx, ppt, odp), PDF, DjVu, XPS, EPUB, FB2, MOBI, Markdown and plain text: 68 formats in all.</p>
+      </section>
+
+      <section id="edit">
+        <h2 data-t>Can I edit documents, or only read them?</h2>
+        <p data-t>Both. Write in Word files, keep formulas and charts working in spreadsheets, change slides, and highlight, sign or fill in PDF forms. Old and open formats are saved as their modern twin, so nothing is lost.</p>
+      </section>
+
+      <section id="save">
+        <h2 data-t>In which format does Docs save my file?</h2>
+        <p data-t>In its own format whenever it can. Word, Excel and PowerPoint files, OpenDocument spreadsheets, CSV, Markdown and text are saved in place, with their formatting kept.</p>
+        <p data-t>Older and some open formats are saved as their modern twin: doc, odt and rtf become docx, ppt becomes pptx, xlsb becomes xlsx. An old xls or a CSV file becomes xlsx only when it cannot hold what you added, such as a chart. Save as lets you choose another format at any time.</p>
+      </section>
+
+      <section id="alone">
+        <h2 data-t>Do I need Microsoft Office or LibreOffice installed?</h2>
+        <p data-t>No. Docs reads and writes these formats by itself. If LibreOffice happens to be installed, Docs uses it to read old doc and ppt files more exactly, but it is never required.</p>
+      </section>
+
+      <section id="password">
+        <h2 data-t>Can Docs open files protected by a password?</h2>
+        <p data-t>Yes. Word, Excel, PowerPoint, OpenDocument and PDF files ask for the password when you open them and are saved with the same one. Docx, xlsx and pptx are written with AES-256.</p>
+        <p data-t>To set, change or remove the password of a docx, xlsx or pptx file, open the menu and choose Password…; it takes effect when you save. A forgotten password cannot be recovered.</p>
+      </section>
+
+      <section id="recovery">
+        <h2 data-t>What happens if Docs or the computer crashes?</h2>
+        <p data-t>Your work is not lost. Docs puts unsaved changes aside every few seconds, and at the next start the home screen shows them under Not saved last time, with a Restore button.</p>
+        <p data-t>Before the first save of the day, Docs also keeps a copy of the original file for 30 days, so a save you regret can be undone. If Docs itself crashed, it shows a report you can copy into a bug report: it holds no file names and no text, and it is sent nowhere.</p>
+      </section>
+
+      <section id="print">
+        <h2 data-t>Can I print, or save as PDF?</h2>
+        <p data-t>Yes, from every kind of file. The print window has a preview that shows the sheets exactly as they come out, and lets you choose the pages, copies, paper, orientation, several pages per sheet, scale and printing on both sides.</p>
+        <p data-t>Save as PDF is in the same menu, and the text in the PDF stays selectable. Presentations can be printed as slides, slides with notes, or handouts.</p>
+      </section>
+
+      <section id="pdf">
+        <h2 data-t>What can I do with a PDF?</h2>
+        <p data-t>Much more than read it:</p>
+        <ul>
+          <li data-t>highlight, underline and strike out text, draw with a pen, add text and sticky notes;</li>
+          <li data-t>fill in forms and add a signature that you draw, type or take from a photo;</li>
+          <li data-t>change the text and pictures right on the page;</li>
+          <li data-t>reorder, rotate and delete pages, add pages from other PDFs and pictures, split a file or take pages out of it;</li>
+          <li data-t>create a new PDF from a template, such as a resume, flyer, certificate, invoice, menu or invitation.</li>
+        </ul>
+        <p data-t>Pages you did not touch are saved byte for byte. A signature is a picture, not a certified digital signature, and XFA forms only work in Adobe Acrobat.</p>
+      </section>
+
+      <section id="scans">
+        <h2 data-t>Can Docs find text in a scanned document?</h2>
+        <p data-t>Yes. A scan is only a picture, so Docs offers Recognise text. After that you can search and copy the text, and save a DjVu file or a picture as a PDF with text.</p>
+        <p data-t>Recognition happens on your computer, with the free program Tesseract. If it is not installed, Docs tells you how to install it.</p>
+      </section>
+
+      <section id="sheets">
+        <h2 data-t>How well does Docs handle spreadsheets?</h2>
+        <p data-t>Well enough for everyday work. Formulas recalculate, charts follow the numbers, and you can sort, filter, freeze rows and columns, merge cells, draw borders and set up the page for printing.</p>
+        <p data-t>Function names are written in English. Charts made in Docs open as ordinary charts in Excel and LibreOffice.</p>
+      </section>
+
+      <section id="slides">
+        <h2 data-t>Can I make and show presentations?</h2>
+        <p data-t>Yes. Start from a design or a blank slide, add text, pictures, shapes, diagrams, video and sound, and set transitions and animations. PowerPoint files are saved in place, ppt is saved as pptx, and odp opens for viewing.</p>
+        <p data-t>During a slide show, a second screen shows the slides while yours shows the presenter view: notes, the next slide and the time. With one screen, you can rehearse in the same view.</p>
+      </section>
+
+      <section id="ai">
+        <h2 data-t>Do I need an AI to use it?</h2>
+        <p data-t>No. The assistant stays off until you connect one: a model on your own computer, an agent program you already have, or a service with your own key. Every change it suggests waits for your yes.</p>
+      </section>
+
+      <section id="connect">
+        <h2 data-t>Which AI can I connect?</h2>
+        <p data-t>Docs has no AI and no account of its own. In Settings → AI assistant you can connect one of three kinds:</p>
+        <ul>
+          <li data-t><b>A model on your computer.</b> Ollama, LM Studio, Jan, llama.cpp and similar programs are found by themselves.</li>
+          <li data-t><b>An agent program you already have.</b> opencode, Codex, Claude Code, Gemini CLI and others talk to you in the side panel.</li>
+          <li data-t><b>An online service with your own key.</b> OpenAI, Anthropic, Google Gemini, OpenRouter, Mistral, DeepSeek and many more, or any compatible server by its address.</li>
+        </ul>
+        <p data-t>By default, every change the assistant suggests is shown first and waits for Apply or Reject. If you want no assistant at all, one switch in the same settings removes the chat and every AI button.</p>
+      </section>
+
+      <section id="data">
+        <h2 data-t>Where does my text go when I use the assistant?</h2>
+        <p data-t>With a model on your computer, nowhere: everything stays on the machine. With an online service, the text it needs goes to that service, and Docs warns you and asks once before the first time. An agent program sends text to the server of the model chosen in it.</p>
+        <p data-t>Keys are kept in the password store of your system. Chats are kept on your computer for 30 days, and keeping them can be turned off.</p>
+      </section>
+
+      <section id="offline">
+        <h2 data-t>Does Docs work without the internet?</h2>
+        <p data-t>Yes, everything works offline. Docs goes online only for an AI service you connect yourself, and for the weather outside the window on its home screen if you turn it on.</p>
+      </section>
+
+      <section id="safe">
+        <h2 data-t>Are my documents safe?</h2>
+        <p data-t>Docs collects nothing and sends your files nowhere. Macros and scripts inside files never run, and on Linux a new file opens in a sandbox first. Read the <a href="/privacy">privacy page</a> for the details.</p>
+      </section>
+
+      <section id="strangers">
+        <h2 data-t>What happens when I open a file from a stranger?</h2>
+        <p data-t>Macros and scripts inside documents never run, on any system. On Linux, a file Docs has never seen is first opened in a separate process with no network and no access to your other files, locked down with Landlock and seccomp. If that check fails, Docs asks before opening the file.</p>
+        <p data-t>If you find a file that gets around this, please report it privately on GitHub through <a data-repo-path="/security/advisories/new" href="https://github.com/milord-x/Docs/security/advisories/new" rel="noopener">Security → Report a vulnerability</a>, not in a public issue.</p>
+      </section>
+
+      <section id="look">
+        <h2 data-t>Which languages and themes are there?</h2>
+        <p data-t>The program and this website speak 15 languages: English, Russian, Kazakh, Ukrainian, Uzbek, Turkish, German, French, Spanish, Portuguese, Italian, Polish, Chinese, Japanese and Korean. By default, Docs follows the language of your computer.</p>
+        <p data-t>There are 8 themes: light, dark, black, sepia, dark sepia, blue, dark blue and high contrast. The theme can follow your system or change with day and night, and the interface can be scaled from 60 to 200%.</p>
+      </section>
+
+      <section id="office">
+        <h2 data-t>Can Docs replace Microsoft Office or LibreOffice?</h2>
+        <p data-t>For reading, everyday editing and work with PDF, yes: it opens their files the way they were made and saves them so they open there again. For large layouts and macros, a full office suite is still the better tool.</p>
+      </section>
+
+      <section id="limits">
+        <h2 data-t>What can Docs not do yet?</h2>
+        <p data-t>A few things are still better done in other programs:</p>
+        <ul>
+          <li data-t>macros never run, on purpose;</li>
+          <li data-t>ODP presentations, e-books, XPS, DjVu and comics open for viewing only;</li>
+          <li data-t>equations in presentations are shown, but not edited;</li>
+          <li data-t>signatures in PDF are pictures, not certified digital signatures, and XFA forms need Adobe Acrobat.</li>
+        </ul>
+        <p data-t>If you miss something, say so in an issue: the next question explains how.</p>
+      </section>
+
+      <section id="bugs">
+        <h2 data-t>How do I report a bug or ask for a feature?</h2>
+        <p data-t>Open an issue on <a data-repo-path="/issues" href="https://github.com/milord-x/Docs/issues" rel="noopener">GitHub</a>. For a bug, write the version of Docs (Settings → About) and your system, what you did, what you expected and what happened instead. A screenshot helps.</p>
+        <p data-t>Never attach a private document: make a small copy with nothing personal in it. For a feature, say what you want to do and why; a short real example helps more than a long list.</p>
+      </section>
+
+      <section id="help">
+        <h2 data-t>How can I help?</h2>
+        <p data-t>Report files that open wrongly, check the translation in your language, test Docs on your system, or fix a bug. The translations of the program are plain text files in <a data-repo-path="/tree/main/data/i18n" href="https://github.com/milord-x/Docs/tree/main/data/i18n" rel="noopener"><span translate="no">data/i18n</span></a>, and the website has its own in <span translate="no">site/src/i18n</span>.</p>
+        <p data-t>Before a larger change, read <a data-repo-path="/blob/main/CONTRIBUTING.md" href="https://github.com/milord-x/Docs/blob/main/CONTRIBUTING.md" rel="noopener"><span translate="no">CONTRIBUTING.md</span></a> and open an issue first, so we can agree on the way before you spend time on it.</p>
+      </section>
+
+      <section id="license">
+        <h2 data-t>Can I use Docs at work or in a company?</h2>
+        <p data-t>Yes. Docs is licensed under the GNU AGPL 3.0 or later: anyone may install it on any number of computers, use it for any purpose, also commercially, and study and change it.</p>
+        <p data-t>If you share a changed version, or let others use it over a network, you must share its source code under the same license. The AGPL comes from MuPDF, the library Docs uses for PDF and e-books. More on the <a href="/license">license page</a>.</p>
+      </section>
+
+      <footer class="doc-foot">
+        <p data-t>Questions? Open an issue on <a data-repo-path="/issues" href="https://github.com/milord-x/Docs/issues" rel="noopener">GitHub</a>.</p>
+        <a class="doc-print" href="/#download" data-t>Download</a>
+      </footer>
+    </article>
+  </div>
+
+  <script type="module" src="/src/legal.js"></script>
+</body>
+</html>

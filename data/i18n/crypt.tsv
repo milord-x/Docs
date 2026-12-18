@@ -1,0 +1,34 @@
+Пароль	Password
+Пароль не подходит. Проверьте раскладку и Caps Lock.	The password doesn't fit. Check the keyboard layout and Caps Lock.
+Проверяю пароль…	Checking the password…
+Без пароля документ не открыть.	The document can't be opened without its password.
+Пароли не совпадают	The passwords differ
+Сменить	Change
+Установить	Set
+Убрать пароль	Remove password
+«%s» открывается только с паролем. Изменения начнут действовать после сохранения.	“%s” opens only with a password. Changes take effect after saving.
+«%s» будет открываться только с паролем. Он начнёт действовать после сохранения.	“%s” will open only with a password. It takes effect after saving.
+Защитить документ паролем	Protect the document with a password
+Новый пароль	New password
+Пароль ещё раз	Repeat the password
+Запишите пароль в надёжном месте. Если его забыть, документ не откроет никто: восстановить пароль нельзя.	Write the password down in a safe place. If it is forgotten, nobody can open the document: a password can't be recovered.
+Пароль не подходит	The password doesn't fit
+Защищённый файл повреждён	The protected file is damaged
+Такая защита не поддерживается: %s	This protection isn't supported: %s
+Файл слишком большой, чтобы защитить его паролем	The file is too large to protect with a password
+Не удалось зашифровать файл	Couldn't encrypt the file
+Не хватает памяти	Not enough memory
+«%s» защищён паролем	“%s” is password protected
+У формата .%s нет защиты паролем: такой файл откроет любой.	The .%s format has no password protection: anyone can open such a file.
+Сохранить без пароля	Save without password
+Сохранить без пароля?	Save without the password?
+Пароль начнёт действовать после сохранения	The password takes effect after saving
+Пароль исчезнет после сохранения	The password goes away after saving
+Пароль…	Password…
+Ввести пароль	Enter password
+Двоичная книга Excel	Excel binary workbook
+Не хватает памяти, чтобы открыть книгу	Not enough memory to open the workbook
+листы макросов (останутся значения)	macro sheets (their values stay)
+сводные таблицы (останутся значения)	pivot tables (their values stay)
+спарклайны, срезы, элементы управления и подключения к данным	sparklines, slicers, controls and data connections
+В файл .xlsx не попадут: %s. Исходная книга .xlsb останется как есть.	The .xlsx file won't contain: %s. The original .xlsb workbook stays as it is.

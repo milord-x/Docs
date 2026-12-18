@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-color-picker" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-color-picker-1{transform-origin:4px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-color-picker-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-color-picker:hover .doc-color-picker-1,.i-color-picker.hover .doc-color-picker-1{transform:translate(0px,0px) rotate(-5deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-color-picker:hover .doc-color-picker-2,.i-color-picker.hover .doc-color-picker-2{fill-opacity:0.45;transition:fill-opacity 170ms cubic-bezier(.28,.52,.28,1) 30ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <g data-part="picker" class="doc-color-picker-1">
+      <path d="M6.2 15.8l6.6 -6.6l2 2l-6.6 6.6h-2z" fill="currentColor" stroke="none" data-part="ink" class="doc-color-picker-2" />
+      <path d="M11 7l6 6" data-part="cap" />
+      <path d="M4 16l11.7 -11.7a1 1 0 0 1 1.4 0l2.6 2.6a1 1 0 0 1 0 1.4l-11.7 11.7h-4v-4z" data-part="body" />
+    </g>
+  </g>
+</svg>

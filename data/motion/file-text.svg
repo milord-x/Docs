@@ -1,0 +1,38 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-file-text" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-file-text-1{0%{opacity:0.16}74%{opacity:0.16}100%{opacity:0}}
+.doc-file-text-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-file-text-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-file-text-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-file-text-3{0%{opacity:0.16}74%{opacity:0.16}100%{opacity:0}}
+.doc-file-text-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-file-text-4{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-file-text-4{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-file-text-5{0%{opacity:0.16}74%{opacity:0.16}100%{opacity:0}}
+.doc-file-text-5{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-file-text-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-file-text-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-file-text-7{d:path("M9 9l1 0");transition:d 150ms ease-out}
+.doc-file-text-7{transition:stroke-dashoffset 150ms ease-out,d 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-file-text:hover .doc-file-text-1,.i-file-text.hover .doc-file-text-1{animation:doc-file-text-1 160ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-file-text:hover .doc-file-text-2,.i-file-text.hover .doc-file-text-2{animation:doc-file-text-2 160ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-file-text:hover .doc-file-text-3,.i-file-text.hover .doc-file-text-3{animation:doc-file-text-3 160ms cubic-bezier(.32,.06,.34,1) 50ms both;opacity:0;transition:none}
+.i-file-text:hover .doc-file-text-4,.i-file-text.hover .doc-file-text-4{animation:doc-file-text-4 160ms cubic-bezier(.25,.05,.36,1) 50ms both;stroke-dashoffset:0;transition:none}
+.i-file-text:hover .doc-file-text-5,.i-file-text.hover .doc-file-text-5{animation:doc-file-text-5 160ms cubic-bezier(.32,.06,.34,1) 100ms both;opacity:0;transition:none}
+.i-file-text:hover .doc-file-text-6,.i-file-text.hover .doc-file-text-6{animation:doc-file-text-6 160ms cubic-bezier(.25,.05,.36,1) 100ms both;stroke-dashoffset:0;transition:none}
+.i-file-text:hover .doc-file-text-7,.i-file-text.hover .doc-file-text-7{d:path("M9 9l3 0");transition:d 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" data-part="ear" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" data-part="page" />
+    <path d="M9 9l1 0" stroke-width="2" data-part="guide6" class="doc-file-text-1" />
+    <path d="M9 9l1 0" data-part="t1" pathLength="1" class="doc-file-text-2 doc-file-text-7" />
+    <path d="M9 13l6 0" stroke-width="2" data-part="guide7" class="doc-file-text-3" />
+    <path d="M9 13l6 0" data-part="t2" pathLength="1" class="doc-file-text-4" />
+    <path d="M9 17l6 0" stroke-width="2" data-part="guide8" class="doc-file-text-5" />
+    <path d="M9 17l6 0" data-part="t3" pathLength="1" class="doc-file-text-6" />
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-border-radius" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-border-radius-1{d:path("M4 12v-1a7 7 0 0 1 7 -7h1");transition:d 150ms ease-out}
+@keyframes doc-border-radius-2{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-radius-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-border-radius-3{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-border-radius-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-border-radius-4{stroke-width:2;transition:stroke-width 150ms ease-out}
+.doc-border-radius-4{transition:d 150ms ease-out,stroke-width 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-border-radius:hover .doc-border-radius-1,.i-border-radius.hover .doc-border-radius-1{d:path("M4 12v-6a2 2 0 0 1 2 -2h6");transition:d 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-radius:hover .doc-border-radius-2,.i-border-radius.hover .doc-border-radius-2{animation:doc-border-radius-2 135ms cubic-bezier(.34,.06,.27,1) 65ms both;stroke-width:2;transition:none}
+.i-border-radius:hover .doc-border-radius-3,.i-border-radius.hover .doc-border-radius-3{animation:doc-border-radius-3 135ms cubic-bezier(.34,.06,.27,1) 65ms both;stroke-width:2;transition:none}
+.i-border-radius:hover .doc-border-radius-4,.i-border-radius.hover .doc-border-radius-4{stroke-width:2.6;transition:stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-border-radius:hover .doc-border-radius-4,.i-border-radius.hover .doc-border-radius-4{transition:d 200ms cubic-bezier(.28,.52,.28,1) 0ms,stroke-width 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 12v-1a7 7 0 0 1 7 -7h1" data-part="arc" class="doc-border-radius-1 doc-border-radius-4" />
+    <path d="M4 16v.01" data-part="d1" class="doc-border-radius-2" />
+    <path d="M4 20v.01" data-part="d2" />
+    <path d="M8 20v.01" data-part="d3" />
+    <path d="M12 20v.01" data-part="d4" />
+    <path d="M16 20v.01" data-part="d5" />
+    <path d="M20 20v.01" data-part="d6" />
+    <path d="M20 16v.01" data-part="d7" />
+    <path d="M20 12v.01" data-part="d8" />
+    <path d="M20 8v.01" data-part="d9" />
+    <path d="M20 4v.01" data-part="d10" />
+    <path d="M16 4v.01" data-part="d11" class="doc-border-radius-3" />
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-replace" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-replace-1{0%{fill-opacity:0}25%{fill-opacity:0}100%{fill-opacity:0.78}}
+.doc-replace-1{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-replace-2{0%{fill-opacity:0}25%{fill-opacity:0.78}100%{fill-opacity:0}}
+.doc-replace-2{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-replace-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}23%{transform:translate(0.85px,-0.45px) rotate(0deg) scale(1,1)}77%{transform:translate(-1.9px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(-1.3px,0px) rotate(0deg) scale(1,1)}}
+.doc-replace-3{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-replace-4{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}23%{transform:translate(-0.85px,0.45px) rotate(0deg) scale(1,1)}77%{transform:translate(1.9px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(1.3px,0px) rotate(0deg) scale(1,1)}}
+.doc-replace-4{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-replace:hover .doc-replace-1,.i-replace.hover .doc-replace-1{animation:doc-replace-1 220ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:0.78;transition:none}
+.i-replace:hover .doc-replace-2,.i-replace.hover .doc-replace-2{animation:doc-replace-2 220ms cubic-bezier(.32,.06,.34,1) 0ms both;fill-opacity:0;transition:none}
+.i-replace:hover .doc-replace-3,.i-replace.hover .doc-replace-3{animation:doc-replace-3 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(-1.3px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-replace:hover .doc-replace-4,.i-replace.hover .doc-replace-4{animation:doc-replace-4 220ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(1.3px,0px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 3m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" data-part="boxa" fill="currentColor" class="doc-replace-1" />
+    <path d="M15 15m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z" data-part="boxb" fill="currentColor" class="doc-replace-2" />
+    <path d="M21 11v-3a2 2 0 0 0 -2 -2h-6l3 3m0 -6l-3 3" data-part="arrowr" class="doc-replace-3" />
+    <path d="M3 13v3a2 2 0 0 0 2 2h6l-3 -3m0 6l3 -3" data-part="arrowl" class="doc-replace-4" />
+  </g>
+</svg>

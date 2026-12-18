@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-lifebuoy" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-lifebuoy-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-lifebuoy-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-lifebuoy-3{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-lifebuoy-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-lifebuoy-5{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(0px,0px) rotate(0deg) scale(0.75,0.75)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-lifebuoy-5{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-lifebuoy-6{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+@media (prefers-reduced-motion:no-preference){
+.i-lifebuoy:hover .doc-lifebuoy-1,.i-lifebuoy.hover .doc-lifebuoy-1{transform:translate(0px,0px) rotate(65deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-lifebuoy:hover .doc-lifebuoy-2,.i-lifebuoy.hover .doc-lifebuoy-2{transform:translate(0px,0px) rotate(65deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-lifebuoy:hover .doc-lifebuoy-3,.i-lifebuoy.hover .doc-lifebuoy-3{transform:translate(0px,0px) rotate(65deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-lifebuoy:hover .doc-lifebuoy-4,.i-lifebuoy.hover .doc-lifebuoy-4{transform:translate(0px,0px) rotate(65deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-lifebuoy:hover .doc-lifebuoy-5,.i-lifebuoy.hover .doc-lifebuoy-5{animation:doc-lifebuoy-5 220ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-lifebuoy:hover .doc-lifebuoy-6,.i-lifebuoy.hover .doc-lifebuoy-6{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 94ms,stroke-dashoffset 126ms cubic-bezier(.36,.02,.4,1) 94ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" data-part="inner" class="doc-lifebuoy-5" />
+    <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" data-part="outer" />
+    <path d="M15 15l3.35 3.35" data-part="s1" class="doc-lifebuoy-1" />
+    <path d="M9 15l-3.35 3.35" data-part="s2" class="doc-lifebuoy-2" />
+    <path d="M5.65 5.65l3.35 3.35" data-part="s3" class="doc-lifebuoy-3" />
+    <path d="M18.35 5.65l-3.35 3.35" data-part="s4" class="doc-lifebuoy-4" />
+    <path d="M10 12l1.5 1.5 2.5 -3" stroke-width="1.25" data-part="detail7" pathLength="1" class="doc-lifebuoy-6" />
+  </g>
+</svg>

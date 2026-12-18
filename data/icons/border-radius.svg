@@ -1,0 +1,26 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-border-radius"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path id="arc" d="M4 12v-1a7 7 0 0 1 7 -7h1" />
+  <path id="d1" d="M4 16v.01" />
+  <path id="d2" d="M4 20v.01" />
+  <path id="d3" d="M8 20v.01" />
+  <path id="d4" d="M12 20v.01" />
+  <path id="d5" d="M16 20v.01" />
+  <path id="d6" d="M20 20v.01" />
+  <path id="d7" d="M20 16v.01" />
+  <path id="d8" d="M20 12v.01" />
+  <path id="d9" d="M20 8v.01" />
+  <path id="d10" d="M20 4v.01" />
+  <path id="d11" d="M16 4v.01" />
+</svg>

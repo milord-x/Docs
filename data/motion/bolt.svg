@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-bolt" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-bolt-1{0%{fill-opacity:0}33%{fill-opacity:0.9}67%{fill-opacity:0.3}100%{fill-opacity:0.85}}
+.doc-bolt-1{fill-opacity:0;transition:fill-opacity 140ms ease-out}
+@keyframes doc-bolt-2{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}33%{transform:translate(1px,-1px) rotate(0deg) scale(1,1)}67%{transform:translate(-1px,1px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-bolt-2{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+.doc-bolt-2{transition:fill-opacity 140ms ease-out,transform 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-bolt:hover .doc-bolt-1,.i-bolt.hover .doc-bolt-1{animation:doc-bolt-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;fill-opacity:0.85;transition:none}
+.i-bolt:hover .doc-bolt-2,.i-bolt.hover .doc-bolt-2{animation:doc-bolt-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-bolt:hover .doc-bolt-2,.i-bolt.hover .doc-bolt-2{animation:doc-bolt-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both,doc-bolt-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" data-part="p0" class="doc-bolt-1 doc-bolt-2" fill="currentColor" />
+  </g>
+</svg>

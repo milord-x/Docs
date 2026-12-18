@@ -1,0 +1,25 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-circle-dashed" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-circle-dashed-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-circle-dashed-2{stroke-dasharray:1.01 1.1;stroke-dashoffset:1.05;opacity:0;transition:opacity 115ms}
+.doc-circle-dashed-3{transform-origin:15px 8px;transform:scale(0);opacity:0;transition:all 125ms}
+@media (prefers-reduced-motion:no-preference){
+.i-circle-dashed:hover .doc-circle-dashed-1,.i-circle-dashed.hover .doc-circle-dashed-1{transform:translate(0px,0px) rotate(45deg) scale(1,1);transition:transform 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-circle-dashed:hover .doc-circle-dashed-2,.i-circle-dashed.hover .doc-circle-dashed-2{opacity:1;stroke-dashoffset:0;transition:opacity 50ms 0ms,stroke-dashoffset 220ms cubic-bezier(.36,.02,.4,1) 0ms}
+.i-circle-dashed:hover .doc-circle-dashed-3,.i-circle-dashed.hover .doc-circle-dashed-3{transform:scale(1);opacity:1;transition:transform 170ms cubic-bezier(.2,.8,.25,1.25) 50ms,opacity 80ms 50ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M8.56 3.69a9 9 0 0 0 -2.92 1.95" data-part="p0" class="doc-circle-dashed-1" />
+    <path d="M3.69 8.56a9 9 0 0 0 -.69 3.44" data-part="p1" />
+    <path d="M3.69 15.44a9 9 0 0 0 1.95 2.92" data-part="p2" />
+    <path d="M8.56 20.31a9 9 0 0 0 3.44 .69" data-part="p3" />
+    <path d="M15.44 20.31a9 9 0 0 0 2.92 -1.95" data-part="p4" />
+    <path d="M20.31 15.44a9 9 0 0 0 .69 -3.44" data-part="p5" />
+    <path d="M20.31 8.56a9 9 0 0 0 -1.95 -2.92" data-part="p6" />
+    <path d="M15.44 3.69a9 9 0 0 0 -3.44 -.69" data-part="p7" />
+    <path d="M6 16l4 -5 3 3 2 -2 3 4" stroke-width="1.45" data-part="detail9" pathLength="1" class="doc-circle-dashed-2" />
+    <path d="M15 8h.01" stroke-width="2.4" data-part="detail10" class="doc-circle-dashed-3" />
+  </g>
+</svg>

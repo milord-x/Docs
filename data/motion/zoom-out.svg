@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-zoom-out" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-zoom-out-1{transform-origin:10px 10px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-zoom-out-2{transform-origin:21px 21px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-zoom-out-3{transform-origin:10px 10px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-zoom-out:hover .doc-zoom-out-1,.i-zoom-out.hover .doc-zoom-out-1{transform:translate(0px,0px) rotate(0deg) scale(0.8,0.8);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-zoom-out:hover .doc-zoom-out-2,.i-zoom-out.hover .doc-zoom-out-2{transform:translate(0px,0px) rotate(0deg) scale(1.1666666666666667,1.1666666666666667);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-zoom-out:hover .doc-zoom-out-3,.i-zoom-out.hover .doc-zoom-out-3{transform:translate(0px,0px) rotate(0deg) scale(0.69,1);transition:transform 175ms cubic-bezier(.28,.52,.28,1.16) 25ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" data-part="glass" class="doc-zoom-out-1" />
+    <path d="M7 10l6 0" data-part="minus" class="doc-zoom-out-3" />
+    <path d="M21 21l-6 -6" data-part="handle" class="doc-zoom-out-2" />
+  </g>
+</svg>

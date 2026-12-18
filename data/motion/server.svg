@@ -1,0 +1,41 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-server" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-server-1{0%{stroke-width:2}50%{stroke-width:3.7}100%{stroke-width:2}}
+.doc-server-1{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-server-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-server-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-server-3{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-server-3{opacity:0;transition:opacity 150ms ease-out}
+.doc-server-4{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+@keyframes doc-server-5{0%{stroke-width:2}50%{stroke-width:3.7}100%{stroke-width:2}}
+.doc-server-5{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-server-6{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-server-6{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-server-7{0%{opacity:0}10%{opacity:1}100%{opacity:1}}
+.doc-server-7{opacity:0;transition:opacity 150ms ease-out}
+.doc-server-8{fill-opacity:0;transition:fill-opacity 150ms ease-out}
+.doc-server-3{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+.doc-server-7{transition:stroke-dashoffset 150ms ease-out,opacity 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-server:hover .doc-server-1,.i-server.hover .doc-server-1{animation:doc-server-1 260ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-server:hover .doc-server-2,.i-server.hover .doc-server-2{animation:doc-server-2 128ms cubic-bezier(.25,.05,.36,1) 35ms both;stroke-dashoffset:0;transition:none}
+.i-server:hover .doc-server-3,.i-server.hover .doc-server-3{animation:doc-server-3 128ms cubic-bezier(.32,.06,.34,1) 35ms both;opacity:1;transition:none}
+.i-server:hover .doc-server-4,.i-server.hover .doc-server-4{fill-opacity:0.1;transition:fill-opacity 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-server:hover .doc-server-5,.i-server.hover .doc-server-5{animation:doc-server-5 182ms cubic-bezier(.34,.06,.27,1) 78ms both;stroke-width:2;transition:none}
+.i-server:hover .doc-server-6,.i-server.hover .doc-server-6{animation:doc-server-6 128ms cubic-bezier(.25,.05,.36,1) 126ms both;stroke-dashoffset:0;transition:none}
+.i-server:hover .doc-server-7,.i-server.hover .doc-server-7{animation:doc-server-7 128ms cubic-bezier(.32,.06,.34,1) 126ms both;opacity:1;transition:none}
+.i-server:hover .doc-server-8,.i-server.hover .doc-server-8{fill-opacity:0.1;transition:fill-opacity 200ms cubic-bezier(.28,.52,.28,1) 60ms}
+.i-server:hover .doc-server-3,.i-server.hover .doc-server-3{animation:doc-server-2 128ms cubic-bezier(.25,.05,.36,1) 35ms both,doc-server-3 128ms cubic-bezier(.32,.06,.34,1) 35ms both}
+.i-server:hover .doc-server-7,.i-server.hover .doc-server-7{animation:doc-server-6 128ms cubic-bezier(.25,.05,.36,1) 126ms both,doc-server-7 128ms cubic-bezier(.32,.06,.34,1) 126ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" data-part="r1" fill="currentColor" class="doc-server-4" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" data-part="r2" fill="currentColor" class="doc-server-8" />
+    <path d="M7 8l0 .01" data-part="l1" class="doc-server-1" />
+    <path d="M7 16l0 .01" data-part="l2" class="doc-server-5" />
+    <path d="M12 8h5" stroke-width="1.75" data-part="detail5" pathLength="1" class="doc-server-2 doc-server-3" />
+    <path d="M12 16h5" stroke-width="1.75" data-part="detail6" pathLength="1" class="doc-server-6 doc-server-7" />
+  </g>
+</svg>

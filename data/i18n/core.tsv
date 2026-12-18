@@ -1,0 +1,127 @@
+Выделить	Select
+Маркер	Highlighter
+Перо	Pen
+Текст	Text
+Ластик	Eraser
+Удалить	Delete
+Поворот	Rotate
+Нельзя удалить единственную страницу	You can't delete the only page
+Удалить страницу	Delete page
+Страница удалена	Page deleted
+Здесь нет пометок	No annotations here
+Проведите по тексту	Drag across the text
+Нельзя заменить файл	Couldn't replace the file
+Ошибка записи PDF	Couldn't write the PDF
+Тонкое	Thin
+Среднее	Medium
+Толстое	Thick
+Повернуть	Rotate
+только что	just now
+%d мин назад	%d min ago
+сегодня, %s	today, %s
+вчера, %s	yesterday, %s
+Убрать из недавних	Remove from recent
+Документы, таблицы, презентации и книги	Documents, spreadsheets, presentations and books
+Открыть файл	Open file
+Создать	Create
+Документ	Document
+Таблица	Spreadsheet
+Презентация	Presentation
+Заметка	Note
+Недавние	Recent
+Скопировано	Copied
+%.0f × %.0f мм	%.0f × %.0f mm
+Этот формат нельзя сохранить	This format can't be saved
+Страницы	Pages
+Содержание	Outline
+Документ защищён паролем	This document is password protected
+%s  ·  ещё не сохранён	%s  ·  not saved yet
+Сохранить изменения в «%s»?	Save changes to “%s”?
+Сохранить	Save
+Не сохранять	Don't save
+Отмена	Cancel
+Если не сохранить, изменения будут потеряны.	Your changes will be lost if you don't save them.
+Не удалось открыть «%s»	Couldn't open “%s”
+Этот формат не поддерживается.	This format isn't supported.
+Новый документ	Untitled document
+Новая таблица	Untitled spreadsheet
+Новая презентация	Untitled presentation
+Новая заметка	Untitled note
+Все документы	All documents
+Все файлы	All files
+Открыть документ	Open document
+Открыть	Open
+Сохранить как	Save as
+Сохранено	Saved
+Не удалось сохранить	Couldn't save
+Не найдено	No results
+Режим правки	Edit mode
+Отменить	Undo
+Повторить	Redo
+Найти	Find
+Следующее совпадение	Next match
+Полный экран	Full screen
+Увеличить	Zoom in
+Уменьшить	Zoom out
+Реальный размер	Actual size
+По размеру окна	Fit to window
+Соседний файл	Previous / next file
+На главную	Home screen
+Закрыть окно	Close window
+Понятно	Got it
+Горячие клавиши	Keyboard shortcuts
+Версия %s	Version %s
+Построено на GTK, MuPDF, DjVuLibre и Pango.\nЛицензия AGPL-3.0. Иконки — Tabler (MIT).	Built with GTK, MuPDF, DjVuLibre and Pango.\nAGPL-3.0 license. Icons by Tabler (MIT).
+Закрыть	Close
+О программе	About Docs
+Настройки	Settings
+Язык	Language
+Готово	Done
+Открыть…	Open…
+Сохранить как…	Save as…
+Показать в папке	Show in folder
+Открыть в другой программе	Open with another app
+Найти в документе	Find in document
+Открыть другой файл	Open another file
+Отпустите, чтобы открыть	Drop to open
+Нет цвета	No color
+Не удалось открыть архив: %s	Couldn't open the archive: %s
+Файл повреждён или это не документ	The file is damaged or isn't a document
+Ошибка записи: %s	Write error: %s
+Нельзя записать файл: %s	Couldn't write the file: %s
+Нельзя заменить файл %s	Couldn't replace the file %s
+Для этого формата нужен LibreOffice	This format needs LibreOffice
+Файл не найден	File not found
+LibreOffice не смог преобразовать файл	LibreOffice couldn't convert the file
+Б	B
+КБ	KB
+МБ	MB
+ГБ	GB
+ТБ	TB
+Файл DjVu повреждён	The DjVu file is damaged
+Документ DjVu	DjVu document
+В документе нет страниц	The document has no pages
+Ссылка	Link
+текст ссылки	link text
+| Столбец 1 | Столбец 2 | Столбец 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n	| Column 1 | Column 2 | Column 3 |\n| --- | --- | --- |\n|  |  |  |\n|  |  |  |\n
+Строка %d, столбец %d  ·  %s  ·  %s	Line %d, column %d  ·  %s  ·  %s
+%d %s  ·  ≈ %d мин чтения	%d %s  ·  ≈ %d min read
+Обычный текст	Normal text
+Заголовок 1	Heading 1
+Заголовок 2	Heading 2
+Заголовок 3	Heading 3
+Просмотр	Preview
+Перенос строк	Word wrap
+Моноширинный	Monospace
+Файл слишком большой для текстового режима (%s)	The file is too large for text mode (%s)
+Документ Markdown	Markdown document
+Текстовый файл	Text file
+PDF документ	PDF document
+Книга EPUB	EPUB book
+Книга FB2	FB2 book
+Книга MOBI	MOBI book
+Документ XPS	XPS document
+Комикс CBZ	CBZ comic
+MuPDF не запустился	MuPDF failed to start
+Файл повреждён или формат не распознан (%s)	The file is damaged or its format wasn't recognized (%s)
+Часть оформления не сохранится	Some content won't be saved

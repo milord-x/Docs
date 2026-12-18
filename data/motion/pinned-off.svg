@@ -1,0 +1,38 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-pinned-off" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-pinned-off-1{0%{opacity:0.18}74%{opacity:0.18}100%{opacity:0}}
+.doc-pinned-off-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-pinned-off-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-pinned-off-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-pinned-off-3{opacity:1;transition:opacity 150ms ease-out}
+.doc-pinned-off-4{opacity:1;transition:opacity 150ms ease-out}
+.doc-pinned-off-5{opacity:1;transition:opacity 150ms ease-out}
+@keyframes doc-pinned-off-6{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}38%{transform:translate(0.8px,0.8px) rotate(0deg) scale(1,1)}100%{transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1)}}
+.doc-pinned-off-6{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-pinned-off-7{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}38%{transform:translate(0.8px,0.8px) rotate(0deg) scale(1,1)}100%{transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1)}}
+.doc-pinned-off-7{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-pinned-off-8{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}38%{transform:translate(0.8px,0.8px) rotate(0deg) scale(1,1)}100%{transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1)}}
+.doc-pinned-off-8{transform-origin:12px 12px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-pinned-off-6{transition:opacity 150ms ease-out,transform 150ms ease-out}
+.doc-pinned-off-8{transition:opacity 150ms ease-out,transform 150ms ease-out}
+.doc-pinned-off-7{transition:opacity 150ms ease-out,transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-pinned-off:hover .doc-pinned-off-1,.i-pinned-off.hover .doc-pinned-off-1{animation:doc-pinned-off-1 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-pinned-off:hover .doc-pinned-off-2,.i-pinned-off.hover .doc-pinned-off-2{animation:doc-pinned-off-2 200ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-pinned-off:hover .doc-pinned-off-3,.i-pinned-off.hover .doc-pinned-off-3{opacity:0.54;transition:opacity 146ms cubic-bezier(.28,.52,.28,1) 54ms}
+.i-pinned-off:hover .doc-pinned-off-4,.i-pinned-off.hover .doc-pinned-off-4{opacity:0.54;transition:opacity 146ms cubic-bezier(.28,.52,.28,1) 54ms}
+.i-pinned-off:hover .doc-pinned-off-5,.i-pinned-off.hover .doc-pinned-off-5{opacity:0.54;transition:opacity 146ms cubic-bezier(.28,.52,.28,1) 54ms}
+.i-pinned-off:hover .doc-pinned-off-6,.i-pinned-off.hover .doc-pinned-off-6{animation:doc-pinned-off-6 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1);transition:none}
+.i-pinned-off:hover .doc-pinned-off-7,.i-pinned-off.hover .doc-pinned-off-7{animation:doc-pinned-off-7 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1);transition:none}
+.i-pinned-off:hover .doc-pinned-off-8,.i-pinned-off.hover .doc-pinned-off-8{animation:doc-pinned-off-8 200ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(-0.9px,-0.9px) rotate(0deg) scale(1,1);transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M3 3l18 18" stroke-width="2" data-part="guide5" class="doc-pinned-off-1" />
+    <path d="M3 3l18 18" data-part="slash" pathLength="1" class="doc-pinned-off-2" />
+    <path d="M15 4.5l-3.249 3.249m-2.57 1.433l-2.181 .818l-1.5 1.5l7 7l1.5 -1.5l.82 -2.186m1.43 -2.563l3.25 -3.251" data-part="head" class="doc-pinned-off-3 doc-pinned-off-6" />
+    <path d="M9 15l-4.5 4.5" data-part="needle" class="doc-pinned-off-5 doc-pinned-off-8" />
+    <path d="M14.5 4l5.5 5.5" data-part="cap" class="doc-pinned-off-4 doc-pinned-off-7" />
+  </g>
+</svg>

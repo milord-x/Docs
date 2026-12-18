@@ -1,0 +1,29 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-message" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-message-1{0%{opacity:0.16}74%{opacity:0.16}100%{opacity:0}}
+.doc-message-1{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-message-2{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-message-2{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+@keyframes doc-message-3{0%{opacity:0.16}74%{opacity:0.16}100%{opacity:0}}
+.doc-message-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-message-4{0%{stroke-dashoffset:1.08}100%{stroke-dashoffset:0}}
+.doc-message-4{stroke-dasharray:1.03 1.22;stroke-dashoffset:0;transition:stroke-dashoffset 150ms ease-out}
+.doc-message-5{d:path("M8 13h6");transition:d 150ms ease-out}
+.doc-message-5{transition:stroke-dashoffset 150ms ease-out,d 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-message:hover .doc-message-1,.i-message.hover .doc-message-1{animation:doc-message-1 170ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:0;transition:none}
+.i-message:hover .doc-message-2,.i-message.hover .doc-message-2{animation:doc-message-2 170ms cubic-bezier(.25,.05,.36,1) 0ms both;stroke-dashoffset:0;transition:none}
+.i-message:hover .doc-message-3,.i-message.hover .doc-message-3{animation:doc-message-3 170ms cubic-bezier(.32,.06,.34,1) 50ms both;opacity:0;transition:none}
+.i-message:hover .doc-message-4,.i-message.hover .doc-message-4{animation:doc-message-4 170ms cubic-bezier(.25,.05,.36,1) 50ms both;stroke-dashoffset:0;transition:none}
+.i-message:hover .doc-message-5,.i-message.hover .doc-message-5{d:path("M8 13h8");transition:d 220ms cubic-bezier(.28,.52,.28,1) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M8 9h8" stroke-width="2" data-part="guide4" class="doc-message-1" />
+    <path d="M8 9h8" data-part="t1" pathLength="1" class="doc-message-2" />
+    <path d="M8 13h6" stroke-width="2" data-part="guide5" class="doc-message-3" />
+    <path d="M8 13h6" data-part="t2" pathLength="1" class="doc-message-4 doc-message-5" />
+    <path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12z" data-part="bubble" />
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-adjustments" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-adjustments-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-2{transform-origin:6px 4px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-3{transform-origin:6px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-4{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-5{transform-origin:12px 4px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-6{transform-origin:12px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-7{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-8{transform-origin:18px 4px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-adjustments-9{transform-origin:18px 20px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-adjustments:hover .doc-adjustments-1,.i-adjustments.hover .doc-adjustments-1{transform:translate(0px,4px) rotate(0deg) scale(1,1);transition:transform 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-adjustments:hover .doc-adjustments-2,.i-adjustments.hover .doc-adjustments-2{transform:translate(0px,0px) rotate(0deg) scale(1,2.0);transition:transform 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-adjustments:hover .doc-adjustments-3,.i-adjustments.hover .doc-adjustments-3{transform:translate(0px,0px) rotate(0deg) scale(1,0.5);transition:transform 260ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-adjustments:hover .doc-adjustments-4,.i-adjustments.hover .doc-adjustments-4{transform:translate(0px,-6px) rotate(0deg) scale(1,1);transition:transform 233ms cubic-bezier(.28,.52,.28,1) 27ms}
+.i-adjustments:hover .doc-adjustments-5,.i-adjustments.hover .doc-adjustments-5{transform:translate(0px,0px) rotate(0deg) scale(1,0.4);transition:transform 233ms cubic-bezier(.28,.52,.28,1) 27ms}
+.i-adjustments:hover .doc-adjustments-6,.i-adjustments.hover .doc-adjustments-6{transform:translate(0px,0px) rotate(0deg) scale(1,4.0);transition:transform 233ms cubic-bezier(.28,.52,.28,1) 27ms}
+.i-adjustments:hover .doc-adjustments-7,.i-adjustments.hover .doc-adjustments-7{transform:translate(0px,5px) rotate(0deg) scale(1,1);transition:transform 206ms cubic-bezier(.28,.52,.28,1) 54ms}
+.i-adjustments:hover .doc-adjustments-8,.i-adjustments.hover .doc-adjustments-8{transform:translate(0px,0px) rotate(0deg) scale(1,6.0);transition:transform 206ms cubic-bezier(.28,.52,.28,1) 54ms}
+.i-adjustments:hover .doc-adjustments-9,.i-adjustments.hover .doc-adjustments-9{transform:translate(0px,0px) rotate(0deg) scale(1,0.5454545454545454);transition:transform 206ms cubic-bezier(.28,.52,.28,1) 54ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" data-part="k1" class="doc-adjustments-1" />
+    <path d="M6 4v4" data-part="t1a" stroke-linecap="butt" class="doc-adjustments-2" />
+    <path d="M6 12v8" data-part="t1b" stroke-linecap="butt" class="doc-adjustments-3" />
+    <path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" data-part="k2" class="doc-adjustments-4" />
+    <path d="M12 4v10" data-part="t2a" stroke-linecap="butt" class="doc-adjustments-5" />
+    <path d="M12 18v2" data-part="t2b" stroke-linecap="butt" class="doc-adjustments-6" />
+    <path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" data-part="k3" class="doc-adjustments-7" />
+    <path d="M18 4v1" data-part="t3a" stroke-linecap="butt" class="doc-adjustments-8" />
+    <path d="M18 9v11" data-part="t3b" stroke-linecap="butt" class="doc-adjustments-9" />
+    <path d="M6 4h.01" stroke-width="2" data-part="detail10" />
+    <path d="M6 20h.01" stroke-width="2" data-part="detail11" />
+    <path d="M12 4h.01" stroke-width="2" data-part="detail12" />
+    <path d="M12 20h.01" stroke-width="2" data-part="detail13" />
+    <path d="M18 4h.01" stroke-width="2" data-part="detail14" />
+    <path d="M18 20h.01" stroke-width="2" data-part="detail15" />
+  </g>
+</svg>

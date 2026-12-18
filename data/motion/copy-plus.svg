@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-copy-plus" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-copy-plus-1{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-copy-plus-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-copy-plus-3{transform-origin:14px 14px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-copy-plus-4{transform-origin:14px 14px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-copy-plus:hover .doc-copy-plus-1,.i-copy-plus.hover .doc-copy-plus-1{transform:translate(-1.2px,-1.2px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-copy-plus:hover .doc-copy-plus-2,.i-copy-plus.hover .doc-copy-plus-2{transform:translate(1.3px,1.3px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-copy-plus:hover .doc-copy-plus-3,.i-copy-plus.hover .doc-copy-plus-3{transform:translate(1.3px,1.3px) rotate(0deg) scale(1.28,1.28);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+.i-copy-plus:hover .doc-copy-plus-4,.i-copy-plus.hover .doc-copy-plus-4{transform:translate(1.3px,1.3px) rotate(0deg) scale(1.28,1.28);transition:transform 200ms cubic-bezier(.28,.52,.28,1.16) 0ms}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" data-part="front" class="doc-copy-plus-2" />
+    <path d="M4.012 16.737a2 2 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" data-part="back" class="doc-copy-plus-1" />
+    <path d="M11 14h6" data-part="ph" class="doc-copy-plus-3" />
+    <path d="M14 11v6" data-part="pv" class="doc-copy-plus-4" />
+  </g>
+</svg>

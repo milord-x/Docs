@@ -1,0 +1,17 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-pointer" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-pointer-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}50%{transform:translate(-1.5px,-1.5px) rotate(0deg) scale(0.86,0.86)}100%{transform:translate(-1px,-1px) rotate(0deg) scale(1,1)}}
+.doc-pointer-1{transform-origin:4px 4px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 140ms ease-out}
+@keyframes doc-pointer-2{0%{opacity:0}50%{opacity:0}100%{opacity:1}}
+.doc-pointer-2{opacity:0;transition:opacity 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-pointer:hover .doc-pointer-1,.i-pointer.hover .doc-pointer-1{animation:doc-pointer-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;transform:translate(-1px,-1px) rotate(0deg) scale(1,1);transition:none}
+.i-pointer:hover .doc-pointer-2,.i-pointer.hover .doc-pointer-2{animation:doc-pointer-2 200ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:1;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563" data-part="p0" class="doc-pointer-1" />
+    <path d="M2 7h.01M7 2h.01M2 2h.01" stroke-width="1.55" data-part="detail2" class="doc-pointer-2" />
+  </g>
+</svg>

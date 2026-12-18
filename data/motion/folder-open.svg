@@ -1,0 +1,24 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-folder-open" xmlns="http://www.w3.org/2000/svg">
+  <style>
+.doc-folder-open-1{d:path("M5 19a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2");transition:d 150ms ease-out}
+.doc-folder-open-2{transform-origin:5px 19px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-folder-open-3{0%{opacity:0}18%{opacity:0}74%{opacity:1}100%{opacity:1}}
+.doc-folder-open-3{opacity:0;transition:opacity 150ms ease-out}
+@keyframes doc-folder-open-4{0%{transform:translate(0px,3px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-folder-open-4{transform-origin:12px 12px;transform:translate(0px,3px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+.doc-folder-open-4{transition:opacity 150ms ease-out,transform 150ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-folder-open:hover .doc-folder-open-1,.i-folder-open.hover .doc-folder-open-1{d:path("M5 19a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v5");transition:d 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-folder-open:hover .doc-folder-open-2,.i-folder-open.hover .doc-folder-open-2{transform:translate(0px,0px) rotate(0deg) scale(1,0.625);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-folder-open:hover .doc-folder-open-3,.i-folder-open.hover .doc-folder-open-3{animation:doc-folder-open-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both;opacity:1;transition:none}
+.i-folder-open:hover .doc-folder-open-4,.i-folder-open.hover .doc-folder-open-4{animation:doc-folder-open-4 166ms ease-out 34ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-folder-open:hover .doc-folder-open-4,.i-folder-open.hover .doc-folder-open-4{animation:doc-folder-open-3 200ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-folder-open-4 166ms ease-out 34ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M5 19a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2" data-part="folder" class="doc-folder-open-1" />
+    <path d="M5 19l2.757 -7.351a1 1 0 0 1 .936 -.649h12.307a1 1 0 0 1 .986 1.164l-.996 5.211a2 2 0 0 1 -1.964 1.625h-14.026" stroke-width="2" data-part="detail2" class="doc-folder-open-2" />
+    <path d="M8 14v-4h10v4" stroke-width="1.6" data-part="detail3" class="doc-folder-open-3 doc-folder-open-4" />
+  </g>
+</svg>

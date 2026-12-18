@@ -1,0 +1,20 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-list"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path id="l1" d="M9 6l11 0" />
+  <path id="l2" d="M9 12l11 0" />
+  <path id="l3" d="M9 18l11 0" />
+  <path id="b1" d="M5 6l0 .01" />
+  <path id="b2" d="M5 12l0 .01" />
+  <path id="b3" d="M5 18l0 .01" />
+</svg>

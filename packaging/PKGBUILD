@@ -1,0 +1,33 @@
+pkgname=docs
+pkgver=1.7.2
+pkgrel=1
+pkgdesc="Fast viewer and editor for documents, spreadsheets, presentations and books, works with your own AI"
+arch=('x86_64')
+license=('AGPL-3.0-or-later')
+depends=('gtk3' 'librsvg' 'libmupdf' 'djvulibre' 'libarchive' 'libxml2' 'md4c' 'libgsf' 'fontconfig'
+         'ffmpeg' 'libpulse' 'json-glib' 'libsoup3' 'libsecret' 'openssl' 'glib-networking' 'enchant' 'hunspell'
+         'ttf-carlito' 'ttf-caladea' 'ttf-croscore' 'ttf-liberation' 'ttf-dejavu' 'ttf-opensans' 'ttf-inconsolata')
+makedepends=('meson' 'ninja')
+provides=('oled-docs')
+conflicts=('oled-docs')
+replaces=('oled-docs')
+optdepends=('hunspell-en_us: spelling, English (hunspell-de, hunspell-es_any and others for more languages)'
+            'hunspell-ru: spelling, Russian'
+            'tesseract: makes scanned pages searchable'
+            'tesseract-data-eng: text recognition, English (tesseract-data-rus, tesseract-data-kaz and others for more languages)'
+            'noto-fonts-cjk: Chinese, Japanese and Korean interface and documents'
+            'cups: printing'
+            'libreoffice-fresh: exact rendering of legacy .doc and .ppt files'
+            'gnome-keyring: keeps the keys of AI services'
+            'ollama: a local AI for the assistant'
+            'opencode: an agent program for the assistant')
+options=('!debug')
+
+build() {
+  arch-meson "$startdir/.." build
+  meson compile -C build
+}
+
+package() {
+  meson install -C build --destdir "$pkgdir"
+}

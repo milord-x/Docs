@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-text-recognition" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-text-recognition-1{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+.doc-text-recognition-1{opacity:0;transition:opacity 140ms ease-out}
+.doc-text-recognition-2{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+@keyframes doc-text-recognition-3{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-text-recognition-3{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-text-recognition-4{0%{stroke-width:2}50%{stroke-width:3}100%{stroke-width:2}}
+.doc-text-recognition-4{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-text-recognition-2{transition:opacity 140ms ease-out,transform 150ms cubic-bezier(.3,0,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+.i-text-recognition:hover .doc-text-recognition-1,.i-text-recognition.hover .doc-text-recognition-1{animation:doc-text-recognition-1 200ms cubic-bezier(.34,.06,.27,1) 0ms both;opacity:0;transition:none}
+.i-text-recognition:hover .doc-text-recognition-2,.i-text-recognition.hover .doc-text-recognition-2{transform:translate(0px,12px) rotate(0deg) scale(1,1);transition:transform 200ms cubic-bezier(.28,.52,.28,1) 0ms}
+.i-text-recognition:hover .doc-text-recognition-3,.i-text-recognition.hover .doc-text-recognition-3{animation:doc-text-recognition-3 160ms cubic-bezier(.34,.06,.27,1) 40ms both;stroke-width:2;transition:none}
+.i-text-recognition:hover .doc-text-recognition-4,.i-text-recognition.hover .doc-text-recognition-4{animation:doc-text-recognition-4 124ms cubic-bezier(.34,.06,.27,1) 76ms both;stroke-width:2;transition:none}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M4 8v-2a2 2 0 0 1 2 -2h2" data-part="tl" />
+    <path d="M4 16v2a2 2 0 0 0 2 2h2" data-part="bl" />
+    <path d="M16 4h2a2 2 0 0 1 2 2v2" data-part="tr" />
+    <path d="M16 20h2a2 2 0 0 0 2 -2v-2" data-part="br" />
+    <path d="M12 16v-7" data-part="stem" class="doc-text-recognition-4" />
+    <path d="M9 9h6" data-part="bar" class="doc-text-recognition-3" />
+    <path d="M4 6h16" stroke-width="1.5" data-part="detail7" class="doc-text-recognition-1 doc-text-recognition-2" />
+  </g>
+</svg>

@@ -1,0 +1,719 @@
+# Function arguments and descriptions of src/sheet/func_list.c
+число	number
+Модуль числа.	Returns the absolute value of a number.
+Арккосинус в радианах.	Returns the arccosine in radians.
+Гиперболический арккосинус.	Returns the inverse hyperbolic cosine.
+Арккотангенс в радианах.	Returns the arccotangent in radians.
+Гиперболический арккотангенс.	Returns the inverse hyperbolic cotangent.
+номер_строки; номер_столбца; [тип_ссылки]; [a1]; [лист]	row_num, column_num, [abs_num], [a1], [sheet_text]
+Адрес ячейки в виде текста.	Returns a cell address as text.
+номер_функции; параметры; ссылка1; [ссылка2]; …	function_num, options, ref1, [ref2], …
+Итог по списку с пропуском ошибок и скрытых строк.	Aggregates a list, optionally ignoring errors and hidden rows.
+логическое1; [логическое2]; …	logical1, [logical2], …
+ИСТИНА, если выполнены все условия.	TRUE if all conditions are met.
+текст	text
+Переводит римское число в обычное.	Converts a Roman numeral to a number.
+ссылка	reference
+Количество областей в ссылке.	Returns the number of areas in a reference.
+Арксинус в радианах.	Returns the arcsine in radians.
+Гиперболический арксинус.	Returns the inverse hyperbolic sine.
+Арктангенс в радианах.	Returns the arctangent in radians.
+x; y	x, y
+Угол точки (x; y) в радианах.	Returns the angle of the point (x, y) in radians.
+Гиперболический арктангенс.	Returns the inverse hyperbolic tangent.
+число1; [число2]; …	number1, [number2], …
+Среднее абсолютных отклонений от среднего.	Returns the average of absolute deviations from the mean.
+Среднее арифметическое.	Returns the arithmetic mean.
+значение1; [значение2]; …	value1, [value2], …
+Среднее, где текст считается нулём, а ИСТИНА единицей.	Returns the mean, counting text as 0 and TRUE as 1.
+диапазон; условие; [диапазон_усреднения]	range, criteria, [average_range]
+Среднее ячеек, подходящих под условие.	Averages the cells that meet a condition.
+диапазон_усреднения; диапазон_условия1; условие1; …	average_range, criteria_range1, criteria1, …
+Среднее ячеек, подходящих под все условия.	Averages the cells that meet all conditions.
+число; основание; [мин_длина]	number, base, [min_length]
+Запись числа в заданной системе счисления.	Writes a number in the given base.
+x; альфа; бета; интегральная; [A]; [B]	x, alpha, beta, cumulative, [A], [B]
+Бета-распределение.	Returns the beta distribution.
+вероятность; альфа; бета; [A]; [B]	probability, alpha, beta, [A], [B]
+Обратное бета-распределение.	Returns the inverse of the beta distribution.
+x; альфа; бета; [A]; [B]	x, alpha, beta, [A], [B]
+Бета-распределение (старая функция).	Returns the beta distribution (legacy).
+Обратное бета-распределение (старая функция).	Returns the inverse of the beta distribution (legacy).
+Двоичное число в десятичное.	Converts a binary number to decimal.
+число; [разрядность]	number, [places]
+Двоичное число в шестнадцатеричное.	Converts a binary number to hexadecimal.
+Двоичное число в восьмеричное.	Converts a binary number to octal.
+успехи; испытания; вероятность; интегральная	number_s, trials, probability, cumulative
+Биномиальное распределение.	Returns the binomial distribution.
+испытания; вероятность; успехи; [успехи2]	trials, probability, number_s, [number_s2]
+Вероятность числа успехов в заданных пределах.	Returns the probability of a number of successes within limits.
+испытания; вероятность; альфа	trials, probability, alpha
+Наименьшее число успехов с вероятностью не ниже заданной.	Returns the smallest number of successes that reaches the given probability.
+Биномиальное распределение (старая функция).	Returns the binomial distribution (legacy).
+число1; число2	number1, number2
+Побитовое И.	Returns a bitwise AND.
+число; сдвиг	number, shift_amount
+Побитовый сдвиг влево.	Shifts the bits of a number left.
+Побитовое ИЛИ.	Returns a bitwise OR.
+Побитовый сдвиг вправо.	Shifts the bits of a number right.
+Побитовое исключающее ИЛИ.	Returns a bitwise exclusive OR.
+число; точность	number, significance
+Округляет вверх до кратного.	Rounds up to a multiple.
+число; [точность]; [режим]	number, [significance], [mode]
+Округляет вверх до кратного с учётом знака.	Rounds up to a multiple, with control over negative numbers.
+число; [точность]	number, [significance]
+Округляет вверх до кратного при любом знаке.	Rounds up to a multiple whatever the sign.
+тип_сведений; [ссылка]	info_type, [reference]
+Сведения о ячейке: адрес, строка, содержимое.	Returns information about a cell: address, row, contents.
+код	number
+Символ по коду Windows-1251.	Returns the character for a Windows-1251 code.
+x; степени_свободы	x, deg_freedom
+Правый хвост распределения хи-квадрат (старая функция).	Returns the right tail of the chi-squared distribution (legacy).
+вероятность; степени_свободы	probability, deg_freedom
+Обратное к правому хвосту хи-квадрат (старая функция).	Returns the inverse of the right tail of chi-squared (legacy).
+x; степени_свободы; интегральная	x, deg_freedom, cumulative
+Распределение хи-квадрат.	Returns the chi-squared distribution.
+Правый хвост распределения хи-квадрат.	Returns the right tail of the chi-squared distribution.
+Обратное распределение хи-квадрат.	Returns the inverse of the chi-squared distribution.
+Обратное к правому хвосту хи-квадрат.	Returns the inverse of the right tail of chi-squared.
+фактический_диапазон; ожидаемый_диапазон	actual_range, expected_range
+Критерий независимости хи-квадрат.	Returns the chi-squared test for independence.
+Критерий независимости хи-квадрат (старая функция).	Returns the chi-squared test for independence (legacy).
+номер; значение1; [значение2]; …	index_num, value1, [value2], …
+Выбирает значение по номеру.	Picks a value by its number.
+массив; столбец1; [столбец2]; …	array, col_num1, [col_num2], …
+Возвращает выбранные столбцы.	Returns the selected columns.
+массив; строка1; [строка2]; …	array, row_num1, [row_num2], …
+Возвращает выбранные строки.	Returns the selected rows.
+Удаляет непечатаемые символы.	Removes nonprintable characters.
+Код первого символа в Windows-1251.	Returns the Windows-1251 code of the first character.
+[ссылка]	[reference]
+Номер столбца.	Returns the column number.
+массив	array
+Количество столбцов.	Returns the number of columns.
+число; число_выбранных	number, number_chosen
+Число сочетаний без повторений.	Returns the number of combinations without repetition.
+Число сочетаний с повторениями.	Returns the number of combinations with repetition.
+текст1; [текст2]; …	text1, [text2], …
+Объединяет тексты и диапазоны.	Joins texts and ranges.
+Объединяет несколько текстов.	Joins several texts.
+альфа; стандартное_откл; размер	alpha, standard_dev, size
+Доверительный интервал среднего (старая функция).	Returns the confidence interval for a mean (legacy).
+Доверительный интервал по нормальному распределению.	Returns the confidence interval using a normal distribution.
+Доверительный интервал по распределению Стьюдента.	Returns the confidence interval using Student's t-distribution.
+массив1; массив2	array1, array2
+Коэффициент корреляции.	Returns the correlation coefficient.
+Косинус угла в радианах.	Returns the cosine of an angle in radians.
+Гиперболический косинус.	Returns the hyperbolic cosine.
+Котангенс угла в радианах.	Returns the cotangent of an angle in radians.
+Гиперболический котангенс.	Returns the hyperbolic cotangent.
+Количество чисел.	Counts the numbers.
+Количество непустых ячеек.	Counts the cells that are not empty.
+диапазон	range
+Количество пустых ячеек.	Counts the empty cells.
+диапазон; условие	range, criteria
+Количество ячеек, подходящих под условие.	Counts the cells that meet a condition.
+диапазон_условия1; условие1; …	criteria_range1, criteria1, …
+Количество строк, подходящих под все условия.	Counts the rows that meet all conditions.
+Ковариация совокупности (старая функция).	Returns the population covariance (legacy).
+Ковариация генеральной совокупности.	Returns the population covariance.
+Ковариация выборки.	Returns the sample covariance.
+Обратное биномиальное распределение (старая функция).	Returns the inverse of the binomial distribution (legacy).
+Косеканс угла в радианах.	Returns the cosecant of an angle in radians.
+Гиперболический косеканс.	Returns the hyperbolic cosecant.
+ставка; кол_пер; пс; нач_период; кон_период; тип	rate, nper, pv, start_period, end_period, type
+Сумма процентов между двумя платежами.	Returns the interest paid between two payments.
+Сумма погашения долга между двумя платежами.	Returns the principal paid between two payments.
+год; месяц; день	year, month, day
+Составляет дату.	Builds a date.
+нач_дата; кон_дата; единица	start_date, end_date, unit
+Разница дат в днях, месяцах или годах.	Returns the difference between dates in days, months or years.
+дата_как_текст	date_text
+Превращает текст в дату.	Converts text to a date.
+база_данных; поле; критерий	database, field, criteria
+Среднее по записям, подходящим под критерий.	Averages the records that match the criteria.
+дата	date
+День месяца.	Returns the day of the month.
+кон_дата; нач_дата	end_date, start_date
+Количество дней между датами.	Returns the number of days between dates.
+нач_дата; кон_дата; [метод]	start_date, end_date, [method]
+Дни между датами при годе в 360 дней.	Returns the days between dates in a 360-day year.
+нач_стоимость; ост_стоимость; срок; период; [месяцы]	cost, salvage, life, per, [month]
+Амортизация методом фиксированного остатка.	Returns depreciation by the fixed-declining balance method.
+Количество чисел в подходящих записях.	Counts the numbers in matching records.
+Количество непустых ячеек в подходящих записях.	Counts the nonempty cells in matching records.
+нач_стоимость; ост_стоимость; срок; период; [коэффициент]	cost, salvage, life, per, [factor]
+Амортизация методом двойного остатка.	Returns depreciation by the double-declining balance method.
+Десятичное число в двоичное.	Converts a decimal number to binary.
+Десятичное число в шестнадцатеричное.	Converts a decimal number to hexadecimal.
+Десятичное число в восьмеричное.	Converts a decimal number to octal.
+текст; основание	text, base
+Число из записи в другой системе счисления.	Converts text in another base to a number.
+угол	angle
+Радианы в градусы.	Converts radians to degrees.
+число1; [число2]	number1, [number2]
+1, если числа равны, иначе 0.	Returns 1 if the numbers are equal, otherwise 0.
+Сумма квадратов отклонений от среднего.	Returns the sum of squared deviations from the mean.
+Значение единственной подходящей записи.	Returns the value from the only matching record.
+Максимум по подходящим записям.	Returns the maximum of the matching records.
+Минимум по подходящим записям.	Returns the minimum of the matching records.
+число; [число_знаков]	number, [num_digits]
+Число как текст в денежном формате.	Returns a number as text in currency format.
+дробная_цена; знаменатель	fractional_dollar, denominator
+Цена с дробью в десятичную.	Converts a fractional price to a decimal one.
+десятичная_цена; знаменатель	decimal_dollar, denominator
+Десятичная цена в цену с дробью.	Converts a decimal price to a fractional one.
+Произведение по подходящим записям.	Multiplies the values of the matching records.
+массив; строки; [столбцы]	array, rows, [columns]
+Убирает строки или столбцы с края массива.	Removes rows or columns from the edge of an array.
+Стандартное отклонение выборки по записям.	Returns the sample standard deviation of the records.
+Стандартное отклонение совокупности по записям.	Returns the population standard deviation of the records.
+Сумма по подходящим записям.	Adds the values of the matching records.
+Дисперсия выборки по записям.	Returns the sample variance of the records.
+Дисперсия совокупности по записям.	Returns the population variance of the records.
+нач_дата; число_месяцев	start_date, months
+Дата через заданное число месяцев.	Returns the date a number of months away.
+номинальная_ставка; кол_пер	nominal_rate, nper
+Эффективная годовая ставка.	Returns the effective annual interest rate.
+Последний день месяца.	Returns the last day of a month.
+нижний_предел; [верхний_предел]	lower_limit, [upper_limit]
+Функция ошибок.	Returns the error function.
+Функция ошибок от 0 до x.	Returns the error function from 0 to x.
+Дополнительная функция ошибок.	Returns the complementary error function.
+ошибка	error_val
+Номер вида ошибки.	Returns the number of an error type.
+Округляет от нуля до чётного.	Rounds away from zero to an even number.
+текст1; текст2	text1, text2
+Сравнивает тексты с учётом регистра.	Compares texts, case-sensitive.
+Число e в заданной степени.	Raises e to a power.
+массив; строки; [столбцы]; [заполнение]	array, rows, [columns], [pad_with]
+Дополняет массив до заданного размера.	Pads an array to the given size.
+x; лямбда; интегральная	x, lambda, cumulative
+Экспоненциальное распределение.	Returns the exponential distribution.
+Экспоненциальное распределение (старая функция).	Returns the exponential distribution (legacy).
+x; степени_свободы1; степени_свободы2; интегральная	x, deg_freedom1, deg_freedom2, cumulative
+F-распределение.	Returns the F-distribution.
+x; степени_свободы1; степени_свободы2	x, deg_freedom1, deg_freedom2
+Правый хвост F-распределения.	Returns the right tail of the F-distribution.
+вероятность; степени_свободы1; степени_свободы2	probability, deg_freedom1, deg_freedom2
+Обратное F-распределение.	Returns the inverse of the F-distribution.
+Обратное к правому хвосту F-распределения.	Returns the inverse of the right tail of the F-distribution.
+F-тест равенства дисперсий.	Returns an F-test for equal variances.
+Факториал.	Returns the factorial.
+Двойной факториал.	Returns the double factorial.
+Логическое значение ЛОЖЬ.	Returns the logical value FALSE.
+Правый хвост F-распределения (старая функция).	Returns the right tail of the F-distribution (legacy).
+массив; включить; [если_пусто]	array, include, [if_empty]
+Оставляет строки, подходящие под условие.	Keeps the rows that meet a condition.
+искомый_текст; просматриваемый_текст; [нач_позиция]	find_text, within_text, [start_num]
+Позиция текста с учётом регистра.	Returns the position of a text, case-sensitive.
+Обратное F-распределение (старая функция).	Returns the inverse of the F-distribution (legacy).
+Преобразование Фишера.	Returns the Fisher transformation.
+Обратное преобразование Фишера.	Returns the inverse Fisher transformation.
+число; [число_знаков]; [без_разделителей]	number, [num_digits], [no_commas]
+Число как текст с заданным числом знаков.	Returns a number as text with a fixed number of decimals.
+Округляет вниз до кратного.	Rounds down to a multiple.
+Округляет вниз до кратного с учётом знака.	Rounds down to a multiple, with control over negative numbers.
+Округляет вниз до кратного при любом знаке.	Rounds down to a multiple whatever the sign.
+x; известные_y; известные_x	x, known_ys, known_xs
+Прогноз по линейной регрессии.	Returns a forecast by linear regression.
+Формула ячейки в виде текста.	Returns the formula of a cell as text.
+массив_данных; массив_интервалов	data_array, bins_array
+Сколько значений попало в каждый интервал.	Counts how many values fall into each interval.
+F-тест равенства дисперсий (старая функция).	Returns an F-test for equal variances (legacy).
+ставка; кпер; плт; [пс]; [тип]	rate, nper, pmt, [pv], [type]
+Будущая стоимость вклада.	Returns the future value of an investment.
+первичное; план_ставок	principal, schedule
+Будущая стоимость при переменной ставке.	Returns the future value with a variable rate.
+Гамма-функция.	Returns the gamma function.
+x; альфа; бета; интегральная	x, alpha, beta, cumulative
+Гамма-распределение.	Returns the gamma distribution.
+вероятность; альфа; бета	probability, alpha, beta
+Обратное гамма-распределение.	Returns the inverse of the gamma distribution.
+Гамма-распределение (старая функция).	Returns the gamma distribution (legacy).
+Обратное гамма-распределение (старая функция).	Returns the inverse of the gamma distribution (legacy).
+Логарифм гамма-функции.	Returns the logarithm of the gamma function.
+Вероятность отклонения от среднего до z.	Returns the probability of a value between the mean and z.
+Наибольший общий делитель.	Returns the greatest common divisor.
+Среднее геометрическое.	Returns the geometric mean.
+число; [порог]	number, [step]
+1, если число не меньше порога, иначе 0.	Returns 1 if the number reaches the step, otherwise 0.
+известные_y; [известные_x]; [новые_x]; [конст]	known_ys, [known_xs], [new_xs], [const]
+Значения экспоненциального тренда.	Returns values along an exponential trend.
+Среднее гармоническое.	Returns the harmonic mean.
+Шестнадцатеричное число в двоичное.	Converts a hexadecimal number to binary.
+Шестнадцатеричное число в десятичное.	Converts a hexadecimal number to decimal.
+Шестнадцатеричное число в восьмеричное.	Converts a hexadecimal number to octal.
+искомое; таблица; номер_строки; [интервальный_просмотр]	lookup_value, table_array, row_num, [range_lookup]
+Ищет значение в первой строке таблицы.	Looks for a value in the first row of a table.
+время	time
+Часы.	Returns the hour.
+массив1; [массив2]; …	array1, [array2], …
+Соединяет массивы по горизонтали.	Joins arrays side by side.
+адрес; [имя]	link_location, [friendly_name]
+Ссылка на страницу, файл или место в книге.	Links to a page, a file or a place in the book.
+успехи_в_выборке; выборка; успехи_в_совокупности; совокупность; интегральная	sample_s, sample_size, population_s, number_pop, cumulative
+Гипергеометрическое распределение.	Returns the hypergeometric distribution.
+успехи_в_выборке; выборка; успехи_в_совокупности; совокупность	sample_s, sample_size, population_s, number_pop
+Гипергеометрическое распределение (старая функция).	Returns the hypergeometric distribution (legacy).
+лог_выражение; если_истина; [если_ложь]	logical_test, value_if_true, [value_if_false]
+Выбирает значение по условию.	Chooses a value by a condition.
+значение; если_ошибка	value, value_if_error
+Заменяет любую ошибку другим значением.	Replaces any error with another value.
+значение; если_нд	value, value_if_na
+Заменяет ошибку #Н/Д другим значением.	Replaces #N/A with another value.
+лог_выражение1; если_истина1; [лог_выражение2; если_истина2]; …	logical_test1, value_if_true1, [logical_test2, value_if_true2], …
+Значение для первого выполненного условия.	Returns the value for the first condition that is met.
+массив; номер_строки; [номер_столбца]; [номер_области]	array, row_num, [column_num], [area_num]
+Значение на пересечении строки и столбца.	Returns the value at the given row and column.
+ссылка_на_текст; [a1]	ref_text, [a1]
+Ссылка, заданная текстом.	Returns a reference given as text.
+Округляет вниз до целого.	Rounds down to an integer.
+известные_y; известные_x	known_ys, known_xs
+Точка пересечения линии регрессии с осью Y.	Returns the point where the regression line crosses the y-axis.
+ставка; период; кпер; пс; [бс]; [тип]	rate, per, nper, pv, [fv], [type]
+Проценты в платеже за период.	Returns the interest part of a payment.
+значения; [предположение]	values, [guess]
+Внутренняя ставка доходности.	Returns the internal rate of return.
+значение	value
+ИСТИНА, если ячейка пуста.	TRUE if the cell is empty.
+ИСТИНА для любой ошибки, кроме #Н/Д.	TRUE for any error except #N/A.
+ИСТИНА для любой ошибки.	TRUE for any error.
+ИСТИНА, если число чётное.	TRUE if the number is even.
+ИСТИНА, если в ячейке формула.	TRUE if the cell holds a formula.
+ИСТИНА для логического значения.	TRUE for a logical value.
+ИСТИНА для ошибки #Н/Д.	TRUE for the #N/A error.
+ИСТИНА, если значение не текст.	TRUE if the value is not text.
+ИСТИНА, если значение число.	TRUE if the value is a number.
+ИСТИНА, если число нечётное.	TRUE if the number is odd.
+Номер недели по стандарту ISO.	Returns the ISO week number.
+ставка; период; кпер; пс	rate, per, nper, pv
+Проценты при равных долях погашения долга.	Returns the interest for a loan with equal principal payments.
+ИСТИНА, если значение ссылка.	TRUE if the value is a reference.
+ИСТИНА, если значение текст.	TRUE if the value is text.
+Эксцесс распределения.	Returns the kurtosis of a distribution.
+массив; k	array, k
+K-е по величине значение.	Returns the k-th largest value.
+Наименьшее общее кратное.	Returns the least common multiple.
+текст; [количество_знаков]	text, [num_chars]
+Первые символы текста.	Returns the first characters of a text.
+Длина текста.	Returns the length of a text.
+имя1; значение1; …; вычисление	name1, value1, …, calculation
+Даёт имена промежуточным результатам.	Gives names to intermediate results.
+известные_y; [известные_x]; [конст]; [статистика]	known_ys, [known_xs], [const], [stats]
+Параметры линейной регрессии.	Returns the parameters of a linear regression.
+Натуральный логарифм.	Returns the natural logarithm.
+число; [основание]	number, [base]
+Логарифм по заданному основанию.	Returns the logarithm to the given base.
+Десятичный логарифм.	Returns the base-10 logarithm.
+Параметры экспоненциальной регрессии.	Returns the parameters of an exponential regression.
+вероятность; среднее; стандартное_откл	probability, mean, standard_dev
+Обратное логнормальное распределение (старая функция).	Returns the inverse of the lognormal distribution (legacy).
+x; среднее; стандартное_откл; интегральная	x, mean, standard_dev, cumulative
+Логнормальное распределение.	Returns the lognormal distribution.
+Обратное логнормальное распределение.	Returns the inverse of the lognormal distribution.
+x; среднее; стандартное_откл	x, mean, standard_dev
+Логнормальное распределение (старая функция).	Returns the lognormal distribution (legacy).
+искомое; просматриваемый_вектор; [вектор_результатов]	lookup_value, lookup_vector, [result_vector]
+Ищет значение в упорядоченной строке или столбце.	Looks for a value in a sorted row or column.
+Все буквы строчные.	Converts all letters to lowercase.
+искомое; массив; [тип_сопоставления]	lookup_value, array, [match_type]
+Позиция значения в строке или столбце.	Returns the position of a value in a row or column.
+Наибольшее значение.	Returns the largest value.
+Наибольшее значение с учётом текста и логических.	Returns the largest value, including text and logical values.
+диапазон; диапазон_условия1; условие1; …	range, criteria_range1, criteria1, …
+Наибольшее значение, подходящее под все условия.	Returns the largest value that meets all conditions.
+Определитель матрицы.	Returns the determinant of a matrix.
+Медиана.	Returns the median.
+текст; нач_позиция; количество_знаков	text, start_num, num_chars
+Часть текста с заданной позиции.	Returns a part of a text from the given position.
+Наименьшее значение.	Returns the smallest value.
+Наименьшее значение с учётом текста и логических.	Returns the smallest value, including text and logical values.
+Наименьшее значение, подходящее под все условия.	Returns the smallest value that meets all conditions.
+Минуты.	Returns the minute.
+Обратная матрица.	Returns the inverse of a matrix.
+значения; ставка_финанс; ставка_реинвест	values, finance_rate, reinvest_rate
+Модифицированная ставка доходности.	Returns the modified internal rate of return.
+Произведение матриц.	Multiplies two matrices.
+число; делитель	number, divisor
+Остаток от деления.	Returns the remainder of a division.
+Самое частое число (старая функция).	Returns the most frequent number (legacy).
+Все самые частые числа.	Returns all the most frequent numbers.
+Самое частое число.	Returns the most frequent number.
+Номер месяца.	Returns the month number.
+число; кратное	number, multiple
+Округляет до ближайшего кратного.	Rounds to the nearest multiple.
+Мультиномиальный коэффициент.	Returns the multinomial coefficient.
+размерность	dimension
+Единичная матрица.	Returns an identity matrix.
+Превращает значение в число.	Converts a value to a number.
+Ошибка #Н/Д.	Returns the #N/A error.
+неудачи; успехи; вероятность; интегральная	number_f, number_s, probability, cumulative
+Отрицательное биномиальное распределение.	Returns the negative binomial distribution.
+неудачи; успехи; вероятность	number_f, number_s, probability
+Отрицательное биномиальное распределение (старая функция).	Returns the negative binomial distribution (legacy).
+нач_дата; кон_дата; [праздники]	start_date, end_date, [holidays]
+Количество рабочих дней между датами.	Returns the number of workdays between dates.
+нач_дата; кон_дата; [выходные]; [праздники]	start_date, end_date, [weekend], [holidays]
+Рабочие дни при заданных выходных.	Returns the workdays between dates with custom weekends.
+эффективная_ставка; кол_пер	effect_rate, nper
+Номинальная годовая ставка.	Returns the nominal annual interest rate.
+Нормальное распределение.	Returns the normal distribution.
+Обратное нормальное распределение.	Returns the inverse of the normal distribution.
+z; интегральная	z, cumulative
+Стандартное нормальное распределение.	Returns the standard normal distribution.
+вероятность	probability
+Обратное стандартное нормальное распределение.	Returns the inverse of the standard normal distribution.
+Нормальное распределение (старая функция).	Returns the normal distribution (legacy).
+Обратное нормальное распределение (старая функция).	Returns the inverse of the normal distribution (legacy).
+Стандартное нормальное распределение (старая функция).	Returns the standard normal distribution (legacy).
+Обратное стандартное нормальное распределение (старая функция).	Returns the inverse of the standard normal distribution (legacy).
+логическое	logical
+Меняет ИСТИНА на ЛОЖЬ и наоборот.	Turns TRUE into FALSE and back.
+Текущие дата и время.	Returns the current date and time.
+ставка; плт; пс; [бс]; [тип]	rate, pmt, pv, [fv], [type]
+Количество периодов выплат.	Returns the number of payment periods.
+ставка; значение1; [значение2]; …	rate, value1, [value2], …
+Чистая приведённая стоимость.	Returns the net present value.
+текст; [десятичный_разделитель]; [разделитель_групп]	text, [decimal_separator], [group_separator]
+Текст в число с заданными разделителями.	Converts text to a number using the given separators.
+Восьмеричное число в двоичное.	Converts an octal number to binary.
+Восьмеричное число в десятичное.	Converts an octal number to decimal.
+Восьмеричное число в шестнадцатеричное.	Converts an octal number to hexadecimal.
+Округляет от нуля до нечётного.	Rounds away from zero to an odd number.
+ссылка; смещ_по_строкам; смещ_по_столбцам; [высота]; [ширина]	reference, rows, cols, [height], [width]
+Ссылка, сдвинутая относительно исходной.	Returns a reference shifted from the given one.
+ИСТИНА, если выполнено хотя бы одно условие.	TRUE if at least one condition is met.
+ставка; пс; бс	rate, pv, fv
+Число периодов до заданной суммы.	Returns the number of periods needed to reach a value.
+Коэффициент корреляции Пирсона.	Returns the Pearson correlation coefficient.
+Процентиль от 0 до 1 (старая функция).	Returns a percentile from 0 to 1 (legacy).
+Процентиль без крайних значений.	Returns a percentile, excluding 0 and 1.
+Процентиль от 0 до 1.	Returns a percentile from 0 to 1.
+массив; x; [разрядность]	array, x, [places]
+Доля значений меньше x (старая функция).	Returns the share of values below x (legacy).
+Процентный ранг без крайних значений.	Returns the percentage rank, excluding 0 and 1.
+Процентный ранг значения.	Returns the percentage rank of a value.
+Число размещений без повторений.	Returns the number of permutations without repetition.
+Число размещений с повторениями.	Returns the number of permutations with repetition.
+Плотность стандартного нормального распределения.	Returns the density of the standard normal distribution.
+Число π.	Returns the number π.
+ставка; кпер; пс; [бс]; [тип]	rate, nper, pv, [fv], [type]
+Платёж по кредиту за период.	Returns the loan payment for one period.
+x; среднее; интегральная	x, mean, cumulative
+Распределение Пуассона (старая функция).	Returns the Poisson distribution (legacy).
+Распределение Пуассона.	Returns the Poisson distribution.
+число; степень	number, power
+Возводит в степень.	Raises a number to a power.
+Погашение долга в платеже за период.	Returns the principal part of a payment.
+интервал_x; интервал_вероятностей; нижний_предел; [верхний_предел]	x_range, prob_range, lower_limit, [upper_limit]
+Вероятность попадания в пределы.	Returns the probability that values fall within limits.
+Произведение чисел.	Multiplies numbers.
+Каждое слово с заглавной буквы.	Capitalizes each word.
+ставка; кпер; плт; [бс]; [тип]	rate, nper, pmt, [fv], [type]
+Приведённая стоимость.	Returns the present value.
+массив; часть	array, quart
+Квартиль (старая функция).	Returns a quartile (legacy).
+Квартиль без крайних значений.	Returns a quartile, excluding 0 and 1.
+Квартиль.	Returns a quartile.
+числитель; знаменатель	numerator, denominator
+Целая часть от деления.	Returns the integer part of a division.
+Градусы в радианы.	Converts degrees to radians.
+Случайное число от 0 до 1.	Returns a random number from 0 to 1.
+[строки]; [столбцы]; [минимум]; [максимум]; [целые]	[rows], [columns], [min], [max], [whole_number]
+Массив случайных чисел.	Returns an array of random numbers.
+нижн_граница; верхн_граница	bottom, top
+Случайное целое число в пределах.	Returns a random integer within limits.
+число; ссылка; [порядок]	number, reference, [order]
+Место числа в списке (старая функция).	Returns the rank of a number in a list (legacy).
+Место числа, среднее для равных.	Returns the rank of a number, averaged for ties.
+Место числа в списке.	Returns the rank of a number in a list.
+кпер; плт; пс; [бс]; [тип]; [прогноз]	nper, pmt, pv, [fv], [type], [guess]
+Процентная ставка за период.	Returns the interest rate per period.
+старый_текст; нач_позиция; число_знаков; новый_текст	old_text, start_num, num_digits, new_text
+Заменяет часть текста по позиции.	Replaces a part of a text by position.
+текст; число_повторений	text, number_times
+Повторяет текст.	Repeats a text.
+Последние символы текста.	Returns the last characters of a text.
+число; [форма]	number, [form]
+Число римскими цифрами.	Writes a number in Roman numerals.
+число; число_разрядов	number, num_digits
+Округляет до заданного числа знаков.	Rounds to the given number of digits.
+Округляет в сторону нуля.	Rounds toward zero.
+Округляет от нуля.	Rounds away from zero.
+Номер строки.	Returns the row number.
+Количество строк.	Returns the number of rows.
+кпер; пс; бс	nper, pv, fv
+Ставка роста от начальной суммы до конечной.	Returns the growth rate from the initial to the final amount.
+Квадрат коэффициента корреляции.	Returns the square of the correlation coefficient.
+Позиция текста без учёта регистра.	Returns the position of a text, ignoring case.
+Секанс угла в радианах.	Returns the secant of an angle in radians.
+Гиперболический секанс.	Returns the hyperbolic secant.
+Секунды.	Returns the second.
+строки; [столбцы]; [начало]; [шаг]	rows, [columns], [start], [step]
+Последовательность чисел.	Returns a sequence of numbers.
+x; n; m; коэффициенты	x, n, m, coefficients
+Сумма степенного ряда.	Returns the sum of a power series.
+[значение]	[value]
+Номер листа.	Returns the sheet number.
+Количество листов.	Returns the number of sheets.
+Знак числа: 1, 0 или -1.	Returns the sign of a number: 1, 0 or -1.
+Синус угла в радианах.	Returns the sine of an angle in radians.
+Гиперболический синус.	Returns the hyperbolic sine.
+Асимметрия распределения.	Returns the skewness of a distribution.
+Асимметрия генеральной совокупности.	Returns the skewness of a population.
+нач_стоимость; ост_стоимость; срок	cost, salvage, life
+Линейная амортизация за период.	Returns straight-line depreciation for one period.
+Наклон линии регрессии.	Returns the slope of the regression line.
+K-е по возрастанию значение.	Returns the k-th smallest value.
+массив; [индекс]; [порядок]; [по_столбцам]	array, [sort_index], [order], [by_col]
+Сортирует массив.	Sorts an array.
+массив; по_массиву1; [порядок1]; …	array, by_array1, [sort_order1], …
+Сортирует массив по другим столбцам.	Sorts an array by other columns.
+Квадратный корень.	Returns the square root.
+Корень из числа, умноженного на π.	Returns the square root of a number times π.
+Нормализованное значение.	Returns a normalized value.
+Стандартное отклонение выборки (старая функция).	Returns the sample standard deviation (legacy).
+Стандартное отклонение генеральной совокупности.	Returns the population standard deviation.
+Стандартное отклонение выборки.	Returns the sample standard deviation.
+Стандартное отклонение выборки с учётом текста.	Returns the sample standard deviation, including text.
+Стандартное отклонение совокупности (старая функция).	Returns the population standard deviation (legacy).
+Стандартное отклонение совокупности с учётом текста.	Returns the population standard deviation, including text.
+Стандартная ошибка регрессии.	Returns the standard error of the regression.
+текст; старый_текст; новый_текст; [номер_вхождения]	text, old_text, new_text, [instance_num]
+Заменяет один текст другим.	Replaces one text with another.
+номер_функции; ссылка1; [ссылка2]; …	function_num, ref1, [ref2], …
+Итог по видимым строкам списка.	Aggregates the visible rows of a list.
+Сумма чисел.	Adds numbers.
+диапазон; условие; [диапазон_суммирования]	range, criteria, [sum_range]
+Сумма ячеек, подходящих под условие.	Adds the cells that meet a condition.
+диапазон_суммирования; диапазон_условия1; условие1; …	sum_range, criteria_range1, criteria1, …
+Сумма ячеек, подходящих под все условия.	Adds the cells that meet all conditions.
+Сумма произведений элементов массивов.	Adds the products of matching array elements.
+Сумма квадратов.	Adds the squares of numbers.
+массив_x; массив_y	array_x, array_y
+Сумма разностей квадратов.	Adds the differences of squares.
+Сумма сумм квадратов.	Adds the sums of squares.
+Сумма квадратов разностей.	Adds the squares of differences.
+выражение; значение1; результат1; …; [по_умолчанию]	expression, value1, result1, …, [default]
+Результат для первого совпавшего значения.	Returns the result for the first matching value.
+нач_стоимость; ост_стоимость; срок; период	cost, salvage, life, per
+Амортизация по сумме чисел лет.	Returns sum-of-years' digits depreciation.
+Текст, если значение текст, иначе пустая строка.	Returns the value if it is text, otherwise an empty text.
+Распределение Стьюдента.	Returns Student's t-distribution.
+Двустороннее распределение Стьюдента.	Returns the two-tailed Student's t-distribution.
+Правый хвост распределения Стьюдента.	Returns the right tail of Student's t-distribution.
+Обратное распределение Стьюдента.	Returns the inverse of Student's t-distribution.
+Двустороннее обратное распределение Стьюдента.	Returns the two-tailed inverse of Student's t-distribution.
+массив1; массив2; хвосты; тип	array1, array2, tails, type
+Вероятность по критерию Стьюдента.	Returns the probability for Student's t-test.
+Берёт строки или столбцы с края массива.	Takes rows or columns from the edge of an array.
+Тангенс угла в радианах.	Returns the tangent of an angle in radians.
+Гиперболический тангенс.	Returns the hyperbolic tangent.
+x; степени_свободы; хвосты	x, deg_freedom, tails
+Распределение Стьюдента (старая функция).	Returns Student's t-distribution (legacy).
+значение; формат	value, format_text
+Число как текст в заданном формате.	Returns a number as text in the given format.
+текст; разделитель; [номер_вхождения]; [регистр]; [по_концу]; [если_не_найдено]	text, delimiter, [instance_num], [match_mode], [match_end], [if_not_found]
+Текст после разделителя.	Returns the text after a delimiter.
+Текст до разделителя.	Returns the text before a delimiter.
+разделитель; пропускать_пустые; текст1; …	delimiter, ignore_empty, text1, …
+Объединяет тексты через разделитель.	Joins texts with a delimiter.
+текст; разделитель_столбцов; [разделитель_строк]; [пропускать_пустые]; [регистр]; [заполнение]	text, col_delimiter, [row_delimiter], [ignore_empty], [match_mode], [pad_with]
+Делит текст по ячейкам.	Splits a text into cells.
+часы; минуты; секунды	hour, minute, second
+Составляет время.	Builds a time.
+время_как_текст	time_text
+Превращает текст во время.	Converts text to a time.
+Обратное распределение Стьюдента (старая функция).	Returns the inverse of Student's t-distribution (legacy).
+массив; [пропускать]; [по_столбцам]	array, [ignore], [by_col]
+Массив в один столбец.	Returns an array as one column.
+Сегодняшняя дата.	Returns today's date.
+Массив в одну строку.	Returns an array as one row.
+Меняет местами строки и столбцы.	Swaps rows and columns.
+Значения линейного тренда.	Returns values along a linear trend.
+Удаляет лишние пробелы.	Removes extra spaces.
+массив; доля	array, percent
+Среднее без крайних значений.	Returns the mean without the extreme values.
+Логическое значение ИСТИНА.	Returns the logical value TRUE.
+число; [число_разрядов]	number, [num_digits]
+Отбрасывает дробную часть.	Drops the fractional part.
+Вероятность по критерию Стьюдента (старая функция).	Returns the probability for Student's t-test (legacy).
+Номер типа значения.	Returns the number of a value type.
+Символ Юникода по номеру.	Returns the Unicode character for a number.
+Номер первого символа в Юникоде.	Returns the Unicode number of the first character.
+массив; [по_столбцам]; [один_раз]	array, [by_col], [exactly_once]
+Неповторяющиеся значения.	Returns the distinct values.
+Все буквы прописные.	Converts all letters to uppercase.
+Превращает текст в число.	Converts text to a number.
+Дисперсия выборки (старая функция).	Returns the sample variance (legacy).
+Дисперсия генеральной совокупности.	Returns the population variance.
+Дисперсия выборки.	Returns the sample variance.
+Дисперсия выборки с учётом текста.	Returns the sample variance, including text.
+Дисперсия совокупности (старая функция).	Returns the population variance (legacy).
+Дисперсия совокупности с учётом текста.	Returns the population variance, including text.
+нач_стоимость; ост_стоимость; срок; нач_период; кон_период; [коэффициент]; [без_переключения]	cost, salvage, life, start_period, end_period, [factor], [no_switch]
+Амортизация за часть срока.	Returns depreciation for a part of the life.
+искомое; таблица; номер_столбца; [интервальный_просмотр]	lookup_value, table_array, column_num, [range_lookup]
+Ищет значение в первом столбце таблицы.	Looks for a value in the first column of a table.
+Соединяет массивы по вертикали.	Stacks arrays vertically.
+дата; [тип]	date, [type]
+Номер дня недели.	Returns the number of the day of the week.
+Номер недели в году.	Returns the week number of the year.
+Распределение Вейбулла (старая функция).	Returns the Weibull distribution (legacy).
+Распределение Вейбулла.	Returns the Weibull distribution.
+нач_дата; число_дней; [праздники]	start_date, days, [holidays]
+Дата через заданное число рабочих дней.	Returns the date a number of workdays away.
+нач_дата; число_дней; [выходные]; [праздники]	start_date, days, [weekend], [holidays]
+Рабочая дата при заданных выходных.	Returns a workday with custom weekends.
+вектор; длина; [заполнение]	vector, wrap_count, [pad_with]
+Раскладывает ряд значений по столбцам.	Wraps a row or column of values into columns.
+Раскладывает ряд значений по строкам.	Wraps a row or column of values into rows.
+значения; даты; [предположение]	values, dates, [guess]
+Ставка доходности для платежей по датам.	Returns the rate of return for payments on given dates.
+искомое; просматриваемый_массив; возвращаемый_массив; [если_не_найдено]; [сопоставление]; [поиск]	lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode]
+Ищет значение и возвращает соответствующее ему.	Looks for a value and returns the matching one.
+искомое; массив; [сопоставление]; [поиск]	lookup_value, array, [match_mode], [search_mode]
+ставка; значения; даты	rate, values, dates
+Чистая приведённая стоимость для платежей по датам.	Returns the net present value for payments on given dates.
+ИСТИНА, если выполнено нечётное число условий.	TRUE if an odd number of conditions is met.
+Год.	Returns the year.
+нач_дата; кон_дата; [базис]	start_date, end_date, [basis]
+Доля года между датами.	Returns the fraction of a year between dates.
+массив; x; [сигма]	array, x, [sigma]
+Одностороннее P-значение z-теста.	Returns the one-tailed P-value of a z-test.
+Одностороннее P-значение z-теста (старая функция).	Returns the one-tailed P-value of a z-test (legacy).
+дата_выпуска; первый_доход; дата_соглашения; ставка; номинал; периодичность; [базис]; [способ]	issue; first_interest; settlement; rate; par; frequency; [basis]; [calc_method]
+Накопленный процент по ценной бумаге с периодической выплатой.	Returns the accrued interest of a security that pays periodic interest.
+дата_выпуска; дата_соглашения; ставка; номинал; [базис]	issue; settlement; rate; par; [basis]
+Накопленный процент по бумаге с выплатой при погашении.	Returns the accrued interest of a security that pays interest at maturity.
+стоимость; дата_приобр; первый_период; остаток; период; ставка; [базис]	cost; date_purchased; first_period; salvage; period; rate; [basis]
+Амортизация за период по французской системе с коэффициентом.	Returns the depreciation of a period by the French system with a coefficient.
+Амортизация за период по французской системе.	Returns the depreciation of a period by the French system.
+массив; [формат]	array; [format]
+Значения диапазона одной строкой текста.	Returns the values of a range as one text.
+Полноширинные знаки в полуширинные.	Changes full-width characters to half-width ones.
+Сумма в батах прописью на тайском языке.	Writes an amount of baht in Thai words.
+x; n	x; n
+Модифицированная функция Бесселя In(x).	Returns the modified Bessel function In(x).
+Функция Бесселя Jn(x).	Returns the Bessel function Jn(x).
+Модифицированная функция Бесселя Kn(x).	Returns the modified Bessel function Kn(x).
+Функция Бесселя Yn(x).	Returns the Bessel function Yn(x).
+массив; функция	array; function
+Применяет функцию к каждому столбцу.	Applies a function to each column.
+Применяет функцию к каждой строке.	Applies a function to each row.
+действительная; мнимая; [мнимая_единица]	real_num; i_num; [suffix]
+Комплексное число из двух частей.	Makes a complex number from its two parts.
+число; исходная_единица; конечная_единица	number; from_unit; to_unit
+Переводит число из одной единицы измерения в другую.	Converts a number from one unit of measurement to another.
+дата_соглашения; дата_погашения; периодичность; [базис]	settlement; maturity; frequency; [basis]
+Дней от начала купонного периода до даты соглашения.	Returns the days from the start of the coupon period to settlement.
+Дней в купонном периоде с датой соглашения.	Returns the days in the coupon period that contains settlement.
+Дней от даты соглашения до следующего купона.	Returns the days from settlement to the next coupon.
+Дата следующего купона после даты соглашения.	Returns the next coupon date after settlement.
+Число купонов до погашения.	Returns the number of coupons until maturity.
+Дата купона перед датой соглашения.	Returns the coupon date before settlement.
+Полуширинные знаки в полноширинные.	Changes half-width characters to full-width ones.
+дата_соглашения; дата_погашения; цена; погашение; [базис]	settlement; maturity; pr; redemption; [basis]
+Ставка дисконтирования ценной бумаги.	Returns the discount rate of a security.
+дата_соглашения; дата_погашения; купон; доходность; периодичность; [базис]	settlement; maturity; coupon; yld; frequency; [basis]
+Дюрация Маколея.	Returns the Macaulay duration.
+Кодирует текст для адреса в интернете.	Encodes a text for a web address.
+xml; xpath	xml; xpath
+Данные из XML по выражению XPath.	Returns data from XML by an XPath expression.
+дата; значения; шкала_времени; [сезонность]; [заполнение]; [агрегирование]	target_date; values; timeline; [seasonality]; [data_completion]; [aggregation]
+Прогноз методом экспоненциального сглаживания.	Forecasts by exponential smoothing.
+дата; значения; шкала_времени; [вероятность]; [сезонность]; [заполнение]; [агрегирование]	target_date; values; timeline; [confidence_level]; [seasonality]; [data_completion]; [aggregation]
+Доверительный интервал прогноза.	Returns the confidence interval of the forecast.
+значения; шкала_времени; [заполнение]; [агрегирование]	values; timeline; [data_completion]; [aggregation]
+Найденная длина сезона.	Returns the detected length of the season.
+значения; шкала_времени; вид; [сезонность]; [заполнение]; [агрегирование]	values; timeline; statistic_type; [seasonality]; [data_completion]; [aggregation]
+Показатель модели прогноза.	Returns a statistic of the forecast model.
+поля_строк; значения; функция; [заголовки]; [итоги]; [сортировка]; [фильтр]; [связь_полей]	row_fields; values; function; [field_headers]; [total_depth]; [sort_order]; [filter_array]; [field_relationship]
+Группирует строки и сводит значения функцией.	Groups rows and aggregates their values with a function.
+компл_число	inumber
+Модуль комплексного числа.	Returns the absolute value of a complex number.
+Мнимая часть комплексного числа.	Returns the imaginary part of a complex number.
+Аргумент комплексного числа в радианах.	Returns the argument of a complex number in radians.
+Комплексно-сопряжённое число.	Returns the complex conjugate.
+Косинус комплексного числа.	Returns the cosine of a complex number.
+Гиперболический косинус комплексного числа.	Returns the hyperbolic cosine of a complex number.
+Котангенс комплексного числа.	Returns the cotangent of a complex number.
+Косеканс комплексного числа.	Returns the cosecant of a complex number.
+Гиперболический косеканс комплексного числа.	Returns the hyperbolic cosecant of a complex number.
+компл_число1; компл_число2	inumber1; inumber2
+Частное комплексных чисел.	Returns the quotient of two complex numbers.
+Экспонента комплексного числа.	Returns the exponential of a complex number.
+Натуральный логарифм комплексного числа.	Returns the natural logarithm of a complex number.
+Десятичный логарифм комплексного числа.	Returns the base-10 logarithm of a complex number.
+Двоичный логарифм комплексного числа.	Returns the base-2 logarithm of a complex number.
+компл_число; число	inumber; number
+Комплексное число в степени.	Raises a complex number to a power.
+компл_число1; [компл_число2]; …	inumber1; [inumber2]; …
+Произведение комплексных чисел.	Returns the product of complex numbers.
+Действительная часть комплексного числа.	Returns the real part of a complex number.
+Секанс комплексного числа.	Returns the secant of a complex number.
+Гиперболический секанс комплексного числа.	Returns the hyperbolic secant of a complex number.
+Синус комплексного числа.	Returns the sine of a complex number.
+Гиперболический синус комплексного числа.	Returns the hyperbolic sine of a complex number.
+Квадратный корень комплексного числа.	Returns the square root of a complex number.
+Разность комплексных чисел.	Returns the difference of two complex numbers.
+Сумма комплексных чисел.	Returns the sum of complex numbers.
+Тангенс комплексного числа.	Returns the tangent of a complex number.
+тип	type_text
+Сведения о среде.	Returns information about the environment.
+дата_соглашения; дата_погашения; инвестиция; погашение; [базис]	settlement; maturity; investment; redemption; [basis]
+Процентная ставка полностью инвестированной бумаги.	Returns the interest rate of a fully invested security.
+аргумент	argument
+ИСТИНА, если аргумент LAMBDA не передан.	Returns TRUE if an argument of a LAMBDA was left out.
+[параметр1]; …; вычисление	[parameter1]; …; calculation
+Создаёт свою функцию.	Creates a function of your own.
+строки; столбцы; функция	rows; cols; function
+Массив, значения которого вычисляет функция.	Makes an array whose values a function calculates.
+массив1; [массив2]; …; функция	array1; [array2]; …; function
+Применяет функцию к каждому значению.	Applies a function to each value.
+Модифицированная дюрация.	Returns the modified duration.
+дата_соглашения; дата_погашения; дата_выпуска; первый_купон; ставка; доходность; погашение; периодичность; [базис]	settlement; maturity; issue; first_coupon; rate; yld; redemption; frequency; [basis]
+Цена бумаги с нерегулярным первым периодом.	Returns the price of a security with an odd first period.
+дата_соглашения; дата_погашения; дата_выпуска; первый_купон; ставка; цена; погашение; периодичность; [базис]	settlement; maturity; issue; first_coupon; rate; pr; redemption; frequency; [basis]
+Доходность бумаги с нерегулярным первым периодом.	Returns the yield of a security with an odd first period.
+дата_соглашения; дата_погашения; последний_купон; ставка; доходность; погашение; периодичность; [базис]	settlement; maturity; last_interest; rate; yld; redemption; frequency; [basis]
+Цена бумаги с нерегулярным последним периодом.	Returns the price of a security with an odd last period.
+дата_соглашения; дата_погашения; последний_купон; ставка; цена; погашение; периодичность; [базис]	settlement; maturity; last_interest; rate; pr; redemption; frequency; [basis]
+Доходность бумаги с нерегулярным последним периодом.	Returns the yield of a security with an odd last period.
+часть; все	data_subset; data_all
+Доля части в общей сумме.	Returns the share of a part in the whole.
+Текст ячейки.	Returns the text of a cell.
+поля_строк; поля_столбцов; значения; функция; [заголовки]; [итоги_строк]; [сортировка_строк]; [итоги_столбцов]; [сортировка_столбцов]; [фильтр]; [относительно]	row_fields; col_fields; values; function; [field_headers]; [row_total_depth]; [row_sort_order]; [col_total_depth]; [col_sort_order]; [filter_array]; [relative_to]
+Сводная таблица по строкам и столбцам.	Groups by rows and columns and aggregates the values.
+дата_соглашения; дата_погашения; ставка; доходность; погашение; периодичность; [базис]	settlement; maturity; rate; yld; redemption; frequency; [basis]
+Цена бумаги с периодической выплатой процентов.	Returns the price of a security that pays periodic interest.
+дата_соглашения; дата_погашения; скидка; погашение; [базис]	settlement; maturity; discount; redemption; [basis]
+Цена бумаги, проданной со скидкой.	Returns the price of a discounted security.
+дата_соглашения; дата_погашения; дата_выпуска; ставка; доходность; [базис]	settlement; maturity; issue; rate; yld; [basis]
+Цена бумаги с процентами при погашении.	Returns the price of a security that pays interest at maturity.
+дата_соглашения; дата_погашения; инвестиция; скидка; [базис]	settlement; maturity; investment; discount; [basis]
+Сумма, полученная при погашении.	Returns the amount received at maturity.
+[начало]; массив; функция	[initial_value]; array; function
+Сворачивает массив в одно значение.	Reduces an array to one value.
+текст; шаблон; [режим]; [регистр]	text; pattern; [return_mode]; [case_sensitivity]
+Части текста по регулярному выражению.	Returns the parts of a text that match a regular expression.
+текст; шаблон; замена; [вхождение]; [регистр]	text; pattern; replacement; [occurrence]; [case_sensitivity]
+Замена по регулярному выражению.	Replaces text by a regular expression.
+текст; шаблон; [регистр]	text; pattern; [case_sensitivity]
+ИСТИНА, если текст подходит под регулярное выражение.	Returns TRUE if a text matches a regular expression.
+Как REDUCE, но со всеми промежуточными значениями.	Like REDUCE, with all values on the way.
+дата_соглашения; дата_погашения; скидка	settlement; maturity; discount
+Доходность казначейского векселя как у облигации.	Returns the bond-equivalent yield of a Treasury bill.
+Цена казначейского векселя за 100 номинала.	Returns the price of a Treasury bill per 100 face value.
+дата_соглашения; дата_погашения; цена	settlement; maturity; pr
+Доходность казначейского векселя.	Returns the yield of a Treasury bill.
+диапазон; [строки]; [столбцы]	range; [trim_rows]; [trim_cols]
+Диапазон без пустых краёв.	Returns a range without its empty edges.
+значение; [формат]	value; [format]
+Значение в виде текста.	Returns a value as text.
+дата_соглашения; дата_погашения; ставка; цена; погашение; периодичность; [базис]	settlement; maturity; rate; pr; redemption; frequency; [basis]
+Доходность бумаги с периодической выплатой процентов.	Returns the yield of a security that pays periodic interest.
+Годовая доходность бумаги, проданной со скидкой.	Returns the annual yield of a discounted security.
+дата_соглашения; дата_погашения; дата_выпуска; ставка; цена; [базис]	settlement; maturity; issue; rate; pr; [basis]
+Годовая доходность бумаги с процентами при погашении.	Returns the annual yield of a security that pays interest at maturity.

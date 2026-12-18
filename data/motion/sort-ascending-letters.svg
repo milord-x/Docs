@@ -1,0 +1,33 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-sort-ascending-letters" xmlns="http://www.w3.org/2000/svg">
+  <style>
+@keyframes doc-sort-ascending-letters-1{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(-2px,0px) rotate(0deg) scale(1.11,1.11)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-sort-ascending-letters-1{transform-origin:17px 6.5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-sort-ascending-letters-2{0%{stroke-width:2}50%{stroke-width:2.48}100%{stroke-width:2}}
+.doc-sort-ascending-letters-2{stroke-width:2;transition:stroke-width 140ms ease-out}
+@keyframes doc-sort-ascending-letters-3{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}42%{transform:translate(-2px,0px) rotate(0deg) scale(1.11,1.11)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
+.doc-sort-ascending-letters-3{transform-origin:17px 17.5px;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:transform 150ms ease-out}
+@keyframes doc-sort-ascending-letters-4{0%{stroke-width:2}50%{stroke-width:2.48}100%{stroke-width:2}}
+.doc-sort-ascending-letters-4{stroke-width:2;transition:stroke-width 140ms ease-out}
+.doc-sort-ascending-letters-5{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-ascending-letters-6{transform-origin:12px 12px;transition:transform 150ms cubic-bezier(.3,0,.25,1)}
+.doc-sort-ascending-letters-2{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+.doc-sort-ascending-letters-4{transition:transform 150ms ease-out,stroke-width 140ms ease-out}
+@media (prefers-reduced-motion:no-preference){
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-1,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-1{animation:doc-sort-ascending-letters-1 240ms cubic-bezier(.32,.06,.34,1) 0ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-2,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-2{animation:doc-sort-ascending-letters-2 240ms cubic-bezier(.34,.06,.27,1) 0ms both;stroke-width:2;transition:none}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-3,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-3{animation:doc-sort-ascending-letters-3 168ms cubic-bezier(.32,.06,.34,1) 72ms both;transform:translate(0px,0px) rotate(0deg) scale(1,1);transition:none}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-4,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-4{animation:doc-sort-ascending-letters-4 168ms cubic-bezier(.34,.06,.27,1) 72ms both;stroke-width:2;transition:none}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-5,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-5{transform:translate(0px,2.45px) rotate(0deg) scale(1,1);transition:transform 215ms cubic-bezier(.28,.52,.28,1.16) 25ms}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-6,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-6{transform:translate(0px,2.45px) rotate(0deg) scale(1,1);transition:transform 215ms cubic-bezier(.28,.52,.28,1.16) 25ms}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-2,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-2{animation:doc-sort-ascending-letters-1 240ms cubic-bezier(.32,.06,.34,1) 0ms both,doc-sort-ascending-letters-2 240ms cubic-bezier(.34,.06,.27,1) 0ms both}
+.i-sort-ascending-letters:hover .doc-sort-ascending-letters-4,.i-sort-ascending-letters.hover .doc-sort-ascending-letters-4{animation:doc-sort-ascending-letters-3 168ms cubic-bezier(.32,.06,.34,1) 72ms both,doc-sort-ascending-letters-4 168ms cubic-bezier(.34,.06,.27,1) 72ms both}
+}
+</style>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" pointer-events="all" />
+  <g data-part="icon">
+    <path d="M15 10v-5c0 -1.38 .62 -2 2 -2s2 .62 2 2v5m0 -3h-4" data-part="a" class="doc-sort-ascending-letters-1 doc-sort-ascending-letters-2" />
+    <path d="M19 21h-4l4 -7h-4" data-part="z" class="doc-sort-ascending-letters-3 doc-sort-ascending-letters-4" />
+    <path d="M4 15l3 3l3 -3" data-part="head" class="doc-sort-ascending-letters-5" />
+    <path d="M7 6v12" data-part="shaft" class="doc-sort-ascending-letters-6" />
+  </g>
+</svg>
